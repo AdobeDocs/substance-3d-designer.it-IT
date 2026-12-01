@@ -2,7 +2,7 @@
 title: Conoscenze essenziali
 description: Designer > Hub dell’apprendimento > Conoscenze essenziali
 hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -14,14 +14,14 @@ Questa sezione contiene una raccolta di pagine con nozioni di base da tenere a p
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Concetti chiave](essentials.resources/essentials-key-concepts-card.png)](key-concepts/substance-graph-key-concepts.md)
 
 Per lavorare con successo in Designer è necessario comprendere a fondo alcuni concetti fondamentali, quali grafici secondari, ereditarietà ed esposizione dei parametri.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Procedure consigliate](essentials.resources/essentials-best-practices-card.png)](best-practices/best-practices.md)
 
@@ -33,16 +33,16 @@ Ottimizzate le prestazioni e l&#39;efficienza, semplificate la lettura e la manu
 
 <table style="border: 0; table-layout: fixed">
 <tr style="border: 0">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Glossario](essentials.resources/essentials-glossary-card.png)](glossary/glossary.md)
 
 Raccolta di termini e definizioni pertinenti per l&#39;utilizzo in Designer.
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
-[![Guida PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/it/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![Guida PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Acquisite una conoscenza approfondita del rendering basato su dati fisici (PBR) e scoprite come applicarne i principi durante la creazione dei materiali.
 
