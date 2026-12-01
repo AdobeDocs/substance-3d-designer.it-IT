@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer supporta l&#39;estrazione dell&#39;area di lavoro e dei livelli dei file Adobe Photoshop (`.psd`) in [risorse bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-[I livelli](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sono il singolo componente di un disegno in un file Photoshop. Ogni livello viene estratto in una risorsa bitmap separata.
+[I livelli](https://helpx.adobe.com/it/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sono il singolo componente di un disegno in un file Photoshop. Ogni livello viene estratto in una risorsa bitmap separata.
 
 </td>
 </tr>

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Scopri come utilizzare Substance 3D Designer per creare materiali procedurali, texture e risorse 3D con flussi di lavoro basati sui nodi.
 helpx_creative_field: ""
@@ -30,7 +30,7 @@ ht-degree: 48%
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
-[Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) è un software di authoring dei materiali che consente di **generare texture** da pattern e rumori procedurali utilizzando un **grafico a nodi**. Comprendeva anche potenti soluzioni per visualizzare scene 3D e **eseguire i baking texture**.
+[Substance 3D Designer](https://www.adobe.com/it/products/substance3d-designer.html) è un software di authoring dei materiali che consente di **generare texture** da pattern e rumori procedurali utilizzando un **grafico a nodi**. Comprendeva anche potenti soluzioni per visualizzare scene 3D e **eseguire i baking texture**.
 
 </td>
 </tr>

@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer supporta l&#39;estrazione delle tavole da disegno dei file Adobe Illustrator (`.ai`) in [risorse bitmap](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Le tavole da disegno](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sono le singole aree di lavoro in un file Illustrator. Ogni tavola da disegno viene estratta in una risorsa bitmap separata.
+[Le tavole da disegno](https://helpx.adobe.com/it/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sono le singole aree di lavoro in un file Illustrator. Ogni tavola da disegno viene estratta in una risorsa bitmap separata.
 
 </td>
 </tr>
