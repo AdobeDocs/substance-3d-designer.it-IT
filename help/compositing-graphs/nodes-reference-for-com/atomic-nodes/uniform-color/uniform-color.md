@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/uniform-color.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/uniform-color.html"
 breadcrumb-title: ""
-description: Utilizzate il nodo Colore uniforme per generare texture di colore uniformi per la creazione di riempimenti di colore uniforme e livelli base.
+description: Utilizzate il nodo Colore uniforme per generare texture di colore uniforme per la creazione di riempimenti in tinta unita e livelli di base.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Uniform color
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Colore uniforme
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '179'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: colore uniforme](uniform-color.resources/comp_uniform_1.png "Nodo atomico: colore uniforme"){width="100%"}
+![Nodo atomico: Colore uniforme](../atomic-nodes.resources/comp_uniform.png "Nodo atomico: Colore uniforme"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -62,7 +63,7 @@ Si tratta di un nodo semplice che viene utilizzato molto spesso come punto di pa
 |  |  |
 | --- | --- |
 | <b>Metodo colore</b> *Booleano* | Alterna tra un’immagine in scala di grigio e un’immagine a colori in output. |
-| <b>Colore di output</b> *Float/Float4* | Seleziona il colore piatto da usare nell’immagine di output.   Quando si utilizza il metodo colore, il canale di Alpha viene usato per l’opacità, dove 0 è completamente trasparente e 1 è completamente opaco. |
+| <b>Colore di output</b> *Virgola mobile/Virgola mobile4* | Seleziona il colore piatto da usare nell’immagine di output.   Quando si utilizza il metodo colore, il Canale alfa viene utilizzato per l&#39;opacità in cui 0 è completamente trasparente e 1 è completamente opaco. |
 
 
 ## Esempi

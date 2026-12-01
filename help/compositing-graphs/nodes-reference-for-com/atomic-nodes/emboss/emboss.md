@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/emboss.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/emboss.html"
 breadcrumb-title: ""
 description: Usate il nodo Effetto rilievo per creare effetti in rilievo sulle texture e aggiungere profondità e rilievo ai dettagli delle superfici.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Effetto rilievo
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '258'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: Effetto rilievo](emboss.resources/comp_emboss_1.png "Nodo atomico: Effetto rilievo"){width="100%"}
+![Nodo atomico: Effetto rilievo](../atomic-nodes.resources/comp_emboss.png "Nodo atomico: Effetto rilievo"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 

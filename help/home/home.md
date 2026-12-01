@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Scopri come utilizzare Substance 3D Designer per creare materiali procedurali, texture e risorse 3D con flussi di lavoro basati sui nodi.
 helpx_creative_field: ""
@@ -10,98 +10,146 @@ helpx_tags: ""
 title: Guida utente di Substance 3D Designer
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: 2932a9f9faa178cfeb1391fcf6701568c87d1302
 workflow-type: tm+mt
-source-wordcount: '650'
-ht-degree: 89%
+source-wordcount: '345'
+ht-degree: 48%
 ---
 
 # Guida utente di Substance 3D Designer
 
-![Finestra principale di Substance 3D Designer](home.resources/sdsummerinterface.jpg "Finestra principale di Substance 3D Designer")
+![Finestra principale di Substance 3D Designer](home.resources/ds-main-window.png "Finestra principale di Substance 3D Designer")
 
-[Substance 3D Designer](https://www.adobe.com/it/products/substance3d-designer.html) è un software per la creazione di materiali. Consente di utilizzare un grafico a nodi per generare texture da pattern e rumori procedurali, nonché per manipolare le bitmap.
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td width="15%" style="border: 0;" valign="top">
 
-Una parola o un concetto utilizzato in Designer non è familiare? Per ulteriori informazioni, consultate il nostro [Glossario](../glossary/glossary.md).
+![Icona Substance 3D Designer](../assets/icons/ds-icon.png)
+
+</td>
+<td width="85%" style="border: 0;" valign="top">
+
+[Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) è un software di authoring dei materiali che consente di **generare texture** da pattern e rumori procedurali utilizzando un **grafico a nodi**. Comprendeva anche potenti soluzioni per visualizzare scene 3D e **eseguire i baking texture**.
+
+</td>
+</tr>
+</table>
+
+Una parola o un concetto utilizzato in Designer non è familiare? Per ulteriori informazioni, consultate il nostro [glossario](../learning-tutorials/essentials/glossary/glossary.md).
 
 In caso di domande a cui non ha risposto questo manuale, è possibile scrivere nel [forum di supporto della community](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer). È possibile anche scaricare la nostra [Guida al rendering basato su dati fisici](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1) per ulteriori informazioni su PBR.
 
-<table>
+<table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-## Guida introduttiva
+[![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
-* [Attivazione e licenze](../getting-started/activation-and-licenses/activation-and-licenses.md): questa pagina contiene informazioni su come attivare e gestire le licenze per iniziare a utilizzare Designer.
-* [Requisiti di sistema](../getting-started/system-requirements/system-requirements.md): questa pagina elenca i requisiti di sistema e le informazioni sulla compatibilità hardware.
-* [Panoramica](../getting-started/overview/overview.md): in questa pagina viene fornita una panoramica di Substance 3D Designer https://www.adobe.com/it/products/substance3d-designer.html, del confronto con le altre applicazioni nell&#39;ecosistema Substance e del tipo di file e di risorse utilizzati.
-* [Panoramica del flusso di lavoro](../getting-started/workflow-overview/workflow-overview.md): questa pagina spiega il concetto di flussi di lavoro basati su nodi e fornisce un riepilogo dei tre tipi principali di grafici che è possibile creare in Designer.
-* [Scelte rapide](../getting-started/shortcuts/shortcuts.md): in questa pagina è disponibile una panoramica di tutte le scelte rapide per Substance 3D Designer.
-* [Tutorial e apprendimento](../getting-started/tutorials-learning/tutorials-learning.md): se preferite immergervi con video e altro materiale di apprendimento più mirato, questi tutorial sono utili per iniziare.
+* [Attivazione e licenze](../before-you-start/activation-and-licenses/activation-and-licenses.md)
+* [Requisiti di sistema](../before-you-start/system-requirements/system-requirements.md)
+* [Panoramica](../before-you-start/overview/overview.md)
+* [Panoramica del flusso di lavoro](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-## Interfaccia
+[![Hub dell’apprendimento](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
-* [Schermata Home](../interface/home-screen/home-screen.md): la schermata Home accoglie all&#39;avvio di Substance 3D Designer. È qui per aiutare a iniziare a lavorare con il software e accedere ai collegamenti più utili.
-* [Personalizzazione dell&#39;area di lavoro](../interface/customizing-your-wor/customizing-your-workspace.md): questa pagina presenta i modi per disporre i pannelli nell&#39;interfaccia utente https://www.adobe.com/it/products/substance3d-designer.html di Adobe Substance 3D Designer e sfruttare le loro funzionalità per migliorare i flussi di lavoro.
-* [Barra degli strumenti principale](../interface/the-main-toolbar/the-main-toolbar.md): questa pagina descrive la barra degli strumenti principale e il menu di Adobe Substance 3D Designer, visualizzati in alto a sinistra nella finestra principale.
-* [Preferenze](../interface/preferences-window/preferences-window.md): questa pagina presenta la finestra Preferenze e tutte le relative impostazioni.
-* [Esplora risorse](../interface/the-explorer-window/the-explorer-window.md): questa pagina descrive il dock di Esplora risorse in Adobe Substance 3D Designer. Questo dock consente di gestire i pacchetti e le relative risorse.
-* [Visualizzazione grafico](../interface/the-graph-view/the-graph-view.md): questa pagina presenta la visualizzazione Grafico di Substance 3D Designer.
-* [Libreria](../interface/the-library/the-library.md): questa pagina presenta il pannello Libreria di Substance 3D Designer, il relativo layout e gli strumenti disponibili per la ricerca e il filtraggio dei contenuti.
-* [Proprietà](../interface/properties/properties.md): questa pagina presenta il pannello Proprietà di Substance 3D Designer, il relativo layout, i diversi rollout, le categorie e i parametri presenti. Si concentra sulle proprietà per i grafici Substance. I grafici a funzioni Substance e FX-Map sono più semplici da usare.
-* [Vista 2D](../interface/2d-view/2d-view.md): in queste pagine vengono descritte l&#39;interfaccia utente e le funzionalità del pannello Vista 2D di Substance 3D Designer.
-* [Vista 3D](../interface/3d-view/3d-view.md): la vista 3D consente di visualizzare e comprendere i materiali con trame personalizzate e materiali PBR renderizzati.
-* [Gestione dipendenze](../interface/dependency-manager/dependency-manager.md)
+* [Guida introduttiva](../learning-tutorials/getting-started/getting-started.md)
+* [Conoscenze essenziali](../learning-tutorials/essentials/essentials.md)
+* [Nuove funzioni](../release-notes/version-16-1/version-16-1.md)
+* [Campioni](../learning-tutorials/all-samples/all-samples.md)
+* [Guide al flusso di lavoro](../learning-tutorials/workflows/workflows.md)
+
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-## Grafici Substance
+[![Interfaccia](home.resources/home-interface-card.png)](../interface/interface.md)
 
-* [Concetti fondamentali del grafico Substance](../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
-* [Creazione di un grafico Substance](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
-* [Esposizione di un parametro](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
-* [Parametri del grafico](../compositing-graphs/graph-parameters/graph-parameters.md)
-* [Ereditarietà nei grafici Substance](../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
-* [Dimensioni output](../compositing-graphs/output-size/output-size.md)
-* [Valori nei grafici Substance](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
-* [Pubblicazione di file di risorse Substance 3D (SBSAR)](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
-* [Esportazione di bitmap](../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
-* [Esportazione di file PSD](../compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-* [Grafici Substance di esempio](../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
-* [Avvertenze nei grafici Substance](../compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
-* [Nodi di riferimento per i grafici Substance](../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+* [Schermata Home](../interface/home-screen/home-screen.md)
+* [Disposizione dell’area di lavoro](../interface/customizing-your-wor/customizing-your-workspace.md)
+* [Barra degli strumenti principale](../interface/the-main-toolbar/the-main-toolbar.md)
+* [Preferenze](../interface/preferences-window/preferences-window.md)
+* [Explorer](../interface/the-explorer-window/the-explorer-window.md)
+* [Vista Grafico](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-## Risorse
+* [Libreria](../interface/the-library/the-library.md)
+* [Proprietà](../interface/properties/properties.md)
+* [Vista 2D](../interface/2d-view/2d-view.md)
+* [Visualizzazione 3D](../interface/3d-view/3d-view.md)
+* [Gestione dipendenze](../interface/dependency-manager/dependency-manager.md)
+* [Scelte rapide da tastiera](../interface/shortcuts/shortcuts.md)
+
+</td>
+</tr>
+</table>
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+[![Substance grafici](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+* [Concetti chiave](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+* [Creazione di un grafico](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
+* [Esposizione di un parametro](../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)
+* [Parametri del grafico](../compositing-graphs/graph-parameters/graph-parameters.md)
+* [Ereditarietà](../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
+* [Dimensioni output](../compositing-graphs/output-size/output-size.md)
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+* [Valori](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
+* [Pubblicazione su SBSAR](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
+* [Esportazione di bitmap](../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+* [Esportazione di file PSD](../compositing-graphs/exporting-psd-files/exporting-psd-files.md)
+* [Avvertenze](../compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
+* [Riferimento nodi](../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+[![Risorse](home.resources/home-resources-card.png)](../resources/resources.md)
 
 * [Importazione, collegamento e nuove risorse](../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
-* [Risorsa bitmap](../resources/bitmap-resource/bitmap-resource.md)
-* [Risorsa grafici vettoriali (SVG)](../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
-* [Risorsa scena 3D](../resources/3d-scene-resource/3d-scene-resource.md)
-* [AxF (Appearance eXchange Format)](../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
-* [Risorsa font](../resources/font-resource/font-resource.md)
+* [Bitmap](../resources/bitmap-resource/bitmap-resource.md)
+* [Grafiche vettoriali (SVG)](../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
+* [Scene 3D](../resources/3d-scene-resource/3d-scene-resource.md)
+* [AxF](../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
+* [Font](../resources/font-resource/font-resource.md)
 * [Avvisi da dipendenze](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-</tr>
-</table>
+<td width="50%" style="border: 0;" valign="top">
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-## Configurazione della pipeline e del progetto
+[![Configurazione della pipeline e del progetto](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
 * [File di configurazione del progetto - SBSPRJ](../pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)
 * [Elenco di configurazione - SBSCFG](../pipeline-and-project-con/configuration-list-sbscfg/configuration-list-sbscfg.md)
@@ -110,9 +158,14 @@ In caso di domande a cui non ha risposto questo manuale, è possibile scrivere n
 * [Variabili di ambiente](../pipeline-and-project-con/environment-variables/environment-variables.md)
 
 </td>
-<td style="border: 0;" valign="top">
+</tr>
+</table>
 
-## Problemi tecnici
+<table style="border: 0; table-layout: fixed;">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+[![Problemi tecnici](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
 * [Avvertenze ed errori](../technical-issues/warnings-and-errors/warnings-and-errors.md)
 * [Impossibile creare/caricare un progetto](../technical-issues/cannot-create-load-pro/cannot-create-load-a-project.md)
@@ -122,6 +175,19 @@ In caso di domande a cui non ha risposto questo manuale, è possibile scrivere n
 * [Output immagine errato](../technical-issues/incorrect-image-output/incorrect-image-output.md)
 * [Problemi della vista 3D](../technical-issues/3d-view-issues/3d-view-issues.md)
 * [Problemi dell&#39;interfaccia utente](../technical-issues/user-interface-issues/user-interface-issues.md)
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+![La nostra community](home.resources/home-our-community-card.png)
+
+* [Forum](https://community.adobe.com/substance-3d-designer-47)
+* [Discord](https://discord.com/invite/adobe-substance-3d-179919948569640960)
+* [Reddit](https://www.reddit.com/r/Substance3D/)
+* [YouTube](https://www.youtube.com/substance3d)
+* [Instagram](https://www.instagram.com/substance3dart)
+* [X.com](https://x.com/Substance3D?lang=en)
+* [Behance](https://www.behance.net/galleries/substance-3d-designer)
 
 </td>
 </tr>

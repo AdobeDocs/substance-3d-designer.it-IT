@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: Utilizzate il nodo Sfocatura direzionale per applicare gli effetti di sfocatura in una direzione specifica per la creazione di effetti di sfocatura movimento e di striatura.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Sfocatura direzionale
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: sfocatura direzione](directional-blur.resources/comp_dirmotionblur_1.png "Nodo atomico: sfocatura direzione"){width="100%"}
+![Nodo atomico: sfocatura direzione](../atomic-nodes.resources/comp_dirmotionblur.png "Nodo atomico: sfocatura direzione"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -83,7 +84,7 @@ Le immagini seguenti mostrano la sfocatura direzionale e la [sfocatura anisotrop
 
 |  |  |
 | --- | --- |
-| <b>Input</b> *Scala di grigi/Colore* [PRIMARIO](../../../../glossary/glossary.md) | Immagine da elaborare. |
+| <b>Input</b> *Scala di grigi/Colore* [PRIMARIO](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | Immagine da elaborare. |
 
 
 ## Esempi

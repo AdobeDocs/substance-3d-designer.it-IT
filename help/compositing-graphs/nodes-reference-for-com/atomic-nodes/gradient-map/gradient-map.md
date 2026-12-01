@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
 description: Utilizzate il nodo Mappa sfumatura per mappare i valori della scala di grigio ai colori utilizzando le sfumature per la colorizzazione e gli effetti.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Mappa sfumatura
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: mappa sfumatura](gradient-map.resources/comp_gradient_1.png "Nodo atomico: mappa sfumatura"){width="100%"}
+![Nodo atomico: mappa sfumatura](../atomic-nodes.resources/comp_gradient.png "Nodo atomico: mappa sfumatura"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -59,14 +60,14 @@ Il nodo offre un editor delle sfumature avanzato e ricco di funzionalità per ma
 
 Questa finestra offre controlli per modificare la sfumatura di riferimento utilizzata dal nodo Mappa sfumatura per mappare i valori della scala di grigio ai colori.
 
-Può essere aperto dalle <b>Proprietà</b> del nodo Mappa sfumatura nei modi seguenti:
+È possibile aprirlo dalle <b>Proprietà</b> del nodo della Mappa sfumatura nei modi seguenti:
 
 * Fai clic su LMB sul pulsante <b>Editore sfumatura</b>.
-* Fate doppio clic su LMB su una puntina nella barra della sfumatura. La puntina su cui hai fatto clic verrà selezionata automaticamente in Editore sfumatura, così potrai modificarne direttamente i valori.
+* Fate doppio clic su LMB su un segnaposto nella barra della sfumatura. Il segnaposto su cui si fa clic verrà selezionato automaticamente in Editore sfumatura, per consentirvi di modificarne direttamente i valori.
 
 ![Editore sfumatura](gradient-map.resources/image2017-2-17-16-13-5.png "Editore sfumatura")
 
-### Modifica delle puntine della sfumatura
+### Modifica dei segnaposti delle sfumature
 
 I colori e la loro posizione lungo la sfumatura sono controllati dai segnaposti posizionati lungo la barra della sfumatura.
 
@@ -163,7 +164,7 @@ Riflette le posizioni dei segnaposti selezionati sulla sfumatura.
 
 <b>Cancella tutto</b>
 
-Rimuove tutti i perni dalla barra della sfumatura.
+Rimuove tutti i segnaposti dalla barra della sfumatura.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -176,23 +177,23 @@ Rimuove tutti i perni dalla barra della sfumatura.
 
 <b>Invertire i colori</b>
 
-Questo pulsante consente di passare da un colore all&#39;altro dei perni selezionati.
+Questo pulsante consente di impostare i colori negativi per i segnaposti selezionati.
 
 <b>Togli saturazione</b>
 
-Questo pulsante desatura i colori impostati sui perni selezionati.
+Questo pulsante desatura i colori impostati sui segnaposti selezionati.
 
 ### Modalità di interpolazione
 
-Una volta impostati i perni, puoi controllare la transizione dei colori da un perno all’altro utilizzando le modalità di interpolazione disponibili:
+Una volta impostati i segnaposti, puoi controllare la transizione dei colori da un segnaposto all’altro utilizzando le modalità di interpolazione disponibili:
 
 +++Lineare
-Modalità di interpolazione predefinita: applica una semplice interpolazione lineare tra ogni perno, in modo che la sfumatura avanzi in modo uniforme.
+Modalità di interpolazione predefinita: applica una semplice interpolazione lineare tra ciascun segnaposto, in modo che la sfumatura avanzi in modo uniforme.
 
 +++
 
 +++Tangenti piatte
-Quando si pensa alla transizione tra sfumature come curve di Bezier in cui i perni sono punti della curva, questa modalità imposta questi punti in modo che abbiano tangenti orizzontali.
+Quando si pensa alla transizione tra sfumature come curve di Bezier in cui i segnaposti sono punti della curva, questa modalità imposta questi punti in modo che abbiano tangenti orizzontali.
 
 In questo modo si ottiene una transizione che evoca l’interpolazione a gradino arrotondato.
 
@@ -208,9 +209,9 @@ Quando questa modalità è selezionata, il parametro <b>Smoothness</b> è abilit
 +++
 
 +++Nessuna interpolazione
-Il colore cambia solo in corrispondenza della posizione dei perni e rimane costante fino al perno successivo lungo la barra della sfumatura.
+Il colore cambia solo nella posizione di un segnaposto e rimane costante fino al segnaposto successivo lungo la barra della sfumatura.
 
-Questo comporta passaggi difficili tra i colori e solo i colori impostati dai perni sono presenti sulla sfumatura.
+In questo modo si ottengono passaggi graduali tra i colori e sulla sfumatura sono presenti solo i colori impostati dai segnaposti.
 
 +++
 
