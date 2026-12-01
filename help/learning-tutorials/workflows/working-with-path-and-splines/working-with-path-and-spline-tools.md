@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Scopri come lavorare con tracciati e strumenti spline per creare pattern procedurali e forme organiche nei tuoi grafici.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: Utilizzo degli Strumenti spline di tracciato
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ Percorso e strumenti spline richiedono calcoli intensivi, al punto che è necess
 
 Quando impostate una di queste due impostazioni sullo stato consigliato, notate un miglioramento significativo delle prestazioni.
 
-![Strumenti di tracciato nella libreria](working-with-path-and-spline-tools.resources/PathsTools.jpg "Strumenti di tracciato nella libreria")
+![Strumenti di tracciato nella libreria](working-with-path-and-spline-tools.resources/PathsTools.jpg "Strumenti di tracciato nella libreria"){align="center" width="80%" zoomable="yes"}
 
 ## Strumenti percorso
 
@@ -96,7 +96,7 @@ Il [poligono dei tracciati](../../../compositing-graphs/nodes-reference-for-com/
 In alternativa, è possibile estrarre i tracciati da un&#39;immagine in scala di grigio utilizzando il nodo [Maschera in tracciati](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md).\
 Questo è attualmente l&#39;unico modo per produrre forme complesse e consente di sfruttare l&#39;intera libreria di [nodi del grafico a Substance](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) per produrre le forme che verranno infine convertite in tracciati.
 
-![Nodi di generazione dei percorsi](working-with-path-and-spline-tools.resources/paths_generation.png "Nodi di generazione dei percorsi"){width="600px"}
+![Nodi di generazione dei percorsi](working-with-path-and-spline-tools.resources/paths_generation.png "Nodi di generazione dei percorsi"){align="center" width="80%" zoomable="yes"}
 
 ### Modifica dei tracciati
 
@@ -136,7 +136,7 @@ Una combinazione molto utile per sfruttare il set di strumenti spline attraverso
 
 <b>Maschera > Maschera su tracciati > Tracciati su spline</b>
 
-![Tracciati da spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Tracciati da spline")
+![Tracciati da spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Tracciati da spline"){align="center" width="80%" zoomable="yes"}
 
 ### Specifiche del formato del tracciato
 
@@ -145,7 +145,7 @@ Questa codifica segue una specifica descritta nella pagina [Specifiche formato t
 
 È possibile utilizzare questa specifica per produrre nodi personalizzati utilizzando questo formato e sfruttare al meglio i nodi [Paths Vertex Processor](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
 
-![Strumenti spline nella libreria](working-with-path-and-spline-tools.resources/SplineTools.jpg "Strumenti spline nella libreria")
+![Strumenti spline nella libreria](working-with-path-and-spline-tools.resources/SplineTools.jpg "Strumenti spline nella libreria"){align="center" width="80%" zoomable="yes"}
 
 ## Strumenti spline
 
@@ -184,7 +184,7 @@ Pertanto, è molto importante considerare l&#39;ordine in cui si aggiungono spli
 
 Ciò influisce sui nodi che devono combinare spline, ad esempio [Spline Bridge (List)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) e [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Aggiunta di spline con modalità di creazione del collegamento](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Aggiunta di spline con modalità di creazione del collegamento")
+![Aggiunta di spline con modalità di creazione del collegamento](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Aggiunta di spline con modalità di creazione del collegamento"){align="center" width="80%" zoomable="yes"}
 
 ### Ingressi e uscite spline
 
@@ -211,7 +211,7 @@ Questa anteprima può essere modificata nei parametri del nodo, utilizzando i pa
 </td>
 <td style="border: 0;" valign="top">
 
-![Anteprima output su nodo spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Anteprima output su nodo spline")
+![Anteprima output su nodo spline](working-with-path-and-spline-tools.resources/spline_preview_output.png "Anteprima output su nodo spline"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Questa anteprima può essere modificata nei parametri del nodo, utilizzando i pa
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Rendering come segmenti
 
@@ -228,7 +228,7 @@ Le spline sono curve senza risoluzione intrinseca, il che significa che possono 
 Per disegnare una spline come pixel, il set di strumenti li semplifica in linee o segmenti disegnati lungo la traiettoria delle spline.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline sottoposta a rendering come segmenti](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline sottoposta a rendering come segmenti")
 

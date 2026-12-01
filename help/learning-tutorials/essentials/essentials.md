@@ -2,7 +2,7 @@
 title: Conoscenze essenziali
 description: Designer > Hub dell’apprendimento > Conoscenze essenziali
 hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -42,12 +42,10 @@ Raccolta di termini e definizioni pertinenti per l&#39;utilizzo in Designer.
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![Guida PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/it/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![Guida PBR](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Acquisite una conoscenza approfondita del rendering basato su dati fisici (PBR) e scoprite come applicarne i principi durante la creazione dei materiali.
 
 </td>
 </tr>
 </table>
-
-
