@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Fusione
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: Fusione](blend.resources/comp_blend_1.png "Nodo atomico: Fusione"){width="100%"}
+![Nodo atomico: Fusione](../atomic-nodes.resources/comp_blend.png "Nodo atomico: Fusione"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -58,9 +59,9 @@ La sua funzionalità è simile a quella di due livelli sovrapposti in [Substance
 |  |  |
 | --- | --- |
 | <b>Opacità</b> *Virgola mobile* | Opacità del livello di primo piano che si fonde con lo sfondo. Funziona indipendentemente dall’input Opacità e funge da moltiplicatore aggiuntivo. |
-| <b>Metodo fusione</b> *Intero* [Statico](../../../../glossary/glossary.md) | Imposta l&#39;operazione di fusione da utilizzare.   Consulta la [pagina dedicata sui metodi di fusione](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
-| <b>Fusione alfa</b> *Intero* [Statico](../../../../glossary/glossary.md) | Determina il comportamento di fusione quando gli input di colore hanno Canali alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Usa alfa sorgente</li> <li data-preserve-html="true">Ignora alfa</li> <li data-preserve-html="true">Fusione alfa semplice</li> <li data-preserve-html="true">Fusione alfa premoltiplicata</li> </ul> |
-| <b>Area di ritaglio</b> *Virgola mobile 4* [Statico](../../../../glossary/glossary.md) | Consente di impostare un’area di ritaglio personalizzata che si comporti come una maschera di opacità aggiuntiva. Qualsiasi area ritagliata mostra solo lo sfondo. |
+| <b>Metodo fusione</b> *Intero* [Statico](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Imposta l&#39;operazione di fusione da utilizzare.   Consulta la [pagina dedicata sui metodi di fusione](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
+| <b>Fusione alfa</b> *Intero* [Statico](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Determina il comportamento di fusione quando gli input di colore hanno Canali alfa:<ul data-preserve-html="true"> <li data-preserve-html="true">Usa alfa sorgente</li> <li data-preserve-html="true">Ignora alfa</li> <li data-preserve-html="true">Fusione alfa semplice</li> <li data-preserve-html="true">Fusione alfa premoltiplicata</li> </ul> |
+| <b>Area di ritaglio</b> *Virgola mobile 4* [Statico](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Consente di impostare un’area di ritaglio personalizzata che si comporti come una maschera di opacità aggiuntiva. Qualsiasi area ritagliata mostra solo lo sfondo. |
 
 ## Connettori di ingresso
 

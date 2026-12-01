@@ -10,7 +10,8 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: SVG](svg.resources/comp_svg_1.png "Nodo atomico: SVG"){width="100%"}
+![Nodo atomico: SVG](../atomic-nodes.resources/comp_svg.png "Nodo atomico: SVG"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -57,12 +58,12 @@ Potete creare il nodo da zero o rilasciando un file SVG nella vista Grafico.
 > Questo nodo dipende da una risorsa esterna, pertanto è necessario tenere presente alcuni punti quando si lavora con tali risorse:
 > 
 > * I nodi SVG possono restituire colore o scala di grigi, ma per impostazione predefinita il colore viene applicato anche se la risorsa è un vettore in scala di grigi. Questo può influire sulle prestazioni e sulla complessità del grafico, quindi assicuratevi sempre di passare al [metodo colore](#parameters) in scala di grigi, se necessario.
-> * L&#39;eliminazione di un nodo SVG non comporta l&#39;eliminazione della [risorsa SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) nel [pacchetto](../../../../glossary/glossary.md). È necessario eseguire questa operazione manualmente in [Esplora risorse](../../../../interface/the-explorer-window/the-explorer-window.md).
-> * Le forme SVG sono [tassellate](../../../../glossary/glossary.md) in geometria/poligoni, quindi *rasterizzate* per essere utilizzate nei grafici a Substance come bitmap. La tecnologia utilizzata per queste operazioni non supporta diverse proprietà vettoriali, ad esempio i contorni. Ulteriori informazioni su queste limitazioni [qui](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
+> * L&#39;eliminazione di un nodo SVG non comporta l&#39;eliminazione della [risorsa SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) nel [pacchetto](../../../../learning-tutorials/essentials/glossary/glossary.md#p). È necessario eseguire questa operazione manualmente in [Esplora risorse](../../../../interface/the-explorer-window/the-explorer-window.md).
+> * Le forme SVG sono [tassellate](../../../../learning-tutorials/essentials/glossary/glossary.md#t) in geometria/poligoni, quindi *rasterizzate* per essere utilizzate nei grafici a Substance come bitmap. La tecnologia utilizzata per queste operazioni non supporta diverse proprietà vettoriali, ad esempio i contorni. Ulteriori informazioni su queste limitazioni [qui](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
 
 >[!WARNING]
 >
-> Le forme SVG sono [tassellate](../../../../glossary/glossary.md) in geometria/poligoni, quindi *rasterizzate* per essere utilizzate nei grafici a Substance come bitmap.
+> Le forme SVG sono [tassellate](../../../../learning-tutorials/essentials/glossary/glossary.md#t) in geometria/poligoni, quindi *rasterizzate* per essere utilizzate nei grafici a Substance come bitmap.
 > 
 > La tecnologia utilizzata per queste operazioni non supporta diverse proprietà vettoriali, ad esempio i contorni.
 > 

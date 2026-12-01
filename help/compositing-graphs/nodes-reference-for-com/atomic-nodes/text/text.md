@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Testo
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 1%
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: Testo](text.resources/comp_text_1.png "Nodo atomico: Testo"){width="100%"}
+![Nodo atomico: Testo](../atomic-nodes.resources/comp_text.png "Nodo atomico: Testo"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -58,12 +59,12 @@ Quando un grafico che utilizza il testo viene pubblicato per sbsar, il font vien
 | <b>Metodo colore</b> *Booleano* | Alterna tra un’immagine in scala di grigio e un’immagine a colori in output. |
 | <b>Testo</b> *Stringa* | Determina la descrizione del testo. |
 | <b>Carattere</b> *Stringa* | Risorsa font utilizzata per il rendering del testo. |
-| <b>Dimensione font</b> *Mobile* | Dimensione del carattere per il testo in punti. |
+| <b>Dimensione font</b> *Virgola mobile* | Dimensione del carattere per il testo in punti. |
 | <b>Allineamento</b> *Numero intero* | Consente di impostare l’allineamento del testo a sinistra, al centro (impostazione predefinita) o a destra. |
-| <b>Trasformazione</b> *Float4* | Matrice di trasformazione 2x2 applicata al testo sottoposto a rendering. |
-| <b>Posizione</b> *Float2* | Posizione del testo nell’immagine di output. |
-| <b>Sfondo</b> *Float/Float4* | Il colore di sfondo dell&#39;immagine di output. |
-| <b>Colore carattere</b> *Float/Float4* | Colore del testo. |
+| <b>Trasformazione</b> *Virgola mobile 4* | Matrice di trasformazione 2x2 applicata al testo sottoposto a rendering. |
+| <b>Posizione</b> *Virgola mobile 2* | Posizione del testo nell’immagine di output. |
+| <b>Sfondo</b> *Virgola mobile/Virgola mobile4* | Il colore di sfondo dell&#39;immagine di output. |
+| <b>Colore carattere</b> *Virgola mobile/Virgola mobile4* | Colore del testo. |
 
 ## Connettori di ingresso
 

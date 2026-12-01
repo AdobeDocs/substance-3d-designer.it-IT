@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Nodi atomici
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 12%
@@ -22,18 +23,18 @@ I nodi atomici sono gli elementi costitutivi fondamentali dei grafici delle Subs
 
 Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface/the-library/the-library.md) sono costituiti da nodi atomici, nel caso in cui vengano suddivisi al livello più basso.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: Bitmap](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Nodo atomico: Bitmap](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [Bitmap](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: fusione](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
+[![Nodo atomico: Fusione](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
 [Fusione](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
@@ -62,7 +63,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -73,7 +74,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: Rilievo](atomic-nodes.resources/comp_emboss.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
+[![Nodo atomico: Effetto rilievo](atomic-nodes.resources/comp_emboss.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
 
 [Effetto rilievo](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/emboss/emboss.md)
 
@@ -102,7 +103,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -174,7 +175,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: processore pixel](atomic-nodes.resources/comp_pixelprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
+[![Nodo atomico: Elaboratore pixel](atomic-nodes.resources/comp_pixelprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
 
 [Elaboratore pixel](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)
 
@@ -182,7 +183,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: slittamento canali](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Nodo atomico: slittamento canali](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [Spostamento casuale canali](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -214,7 +215,7 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: trasformazione 2D](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
+[![Nodo atomico: Trasformazione 2D](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
 [Trasformazione 2D](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
@@ -222,18 +223,18 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: colore uniforme](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
+[![Nodo atomico: Colore uniforme](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 
 [Colore uniforme](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-[![Nodo atomico: processore valori](atomic-nodes.resources/comp_valueprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)
+[![Nodo atomico: Processore di valori](atomic-nodes.resources/comp_valueprocessor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)
 
 [Elaboratore valori](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)
 
@@ -247,12 +248,8 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -262,28 +259,28 @@ Tutti gli altri nodi del grafico a Substance nella [libreria](../../../interface
 
 Esistono diversi modi per creare nodi atomici nei grafici a Substance:
 
-### <b>La palette dei nodi</b>
+### La palette dei nodi
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 La palette dei nodi si trova nella [barra degli strumenti Visualizzazione grafico](../../../interface/the-graph-view/the-graph-view.md) e consente di accedere facilmente ai nodi atomici: è sufficiente fare clic su un nodo o trascinarlo nel grafico.
 
 La tavolozza è stata attivata utilizzando questo pulsante: ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>Menu nodo</b>
+### Il menu Nodo
 
 Per impostazione predefinita, premete *Barra spaziatrice* o *Scheda* nella vista Grafico per visualizzare un elenco ricercabile di nodi e elencare tutti i nodi atomici.
 
 Il campo di ricerca consente di sfogliare [tutti gli altri nodi della libreria](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md), inclusi [i tuoi contenuti](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) (se aggiunti).
 
-### <b>Menu contestuale del grafico</b>
+### Menu contestuale del grafico
 
 Fate clic con il pulsante destro del mouse nel grafico e selezionate il sottomenu &quot;Aggiungi nodo&quot; per accedere a un elenco di nodi atomici.
 
-### <b>Libreria</b>
+### La libreria
 
 La categoria &#39;Nodi atomici&#39; della [Libreria](../../../interface/the-library/the-library.md) ospita tutti i nodi atomici. Possono essere trascinati e rilasciati in un grafico a Substance.
 
-### <b>Scelte rapide da tastiera</b>
+### Scelte rapide da tastiera
 
 Puoi definire [le tue scelte rapide da tastiera](../../../interface/preferences-window/preferences-window.md) per creare istantaneamente qualsiasi nodo in un grafico, inclusi i nodi atomici.

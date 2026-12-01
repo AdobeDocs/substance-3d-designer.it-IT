@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Elaboratore pixel
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: Elaboratore pixel](pixel-processor.resources/comp_pixelprocessor_1.png "Nodo atomico: Elaboratore pixel"){width="100%"}
+![Nodo atomico: Elaboratore pixel](../atomic-nodes.resources/comp_pixelprocessor.png "Nodo atomico: Elaboratore pixel"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -51,18 +52,16 @@ Analogamente a [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md), richiede 
 
 L&#39;Elaboratore pixel è simile al [Processore di valori](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), che viene eseguito solo su valori singoli e può fornire una buona ottimizzazione rispetto all&#39;Elaboratore pixel.
 
-Per tutti gli utenti abituati a creare le funzioni [shader](../../../../glossary/glossary.md) in editor basati su nodi, l&#39;Elaboratore pixel deve offrire un ambiente familiare.
-
+Per tutti gli utenti abituati a creare le funzioni [shader](../../../../learning-tutorials/essentials/glossary/glossary.md#s) in editor basati su nodi, l&#39;Elaboratore pixel deve offrire un ambiente familiare.
 
 >[!TIP]
 >
-> Nella sezione [Grafici di Substance di esempio](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) di questa documentazione è disponibile un file di progetto annotato che illustra gli usi semplici del nodo di Elaboratore pixel.
+> Consulta la sezione [Progetti di esempio](#sample-projects) riportata di seguito per iniziare con Elaboratori pixel e [Substance grafici di funzione](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> L&#39;utilizzo di questo tipo di grafico e l&#39;esecuzione di operazioni matematiche sono obbligatori per ottenere informazioni da questo nodo.
+>
+> Anche il nodo [Processore di valori](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) è un buon punto di partenza per imparare a conoscere.
 > 
-> Il nodo [Processore di valori](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) è un buon punto di partenza per conoscere i [grafici delle funzioni Substance](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Tenete inoltre presente che l&#39;utilizzo di questo tipo di grafico e l&#39;esecuzione di operazioni matematiche sono obbligatori per ottenere qualsiasi risultato da questo nodo.
-> 
-> Ti consigliamo inoltre di familiarizzare con il concetto di [UV](../../../../glossary/glossary.md), [campionamento della texture](../../../../glossary/glossary.md) e vettori.
+> Ti consigliamo inoltre di familiarizzare con il concetto di [UV](../../../../learning-tutorials/essentials/glossary/glossary.md#u), [campionamento della texture](../../../../learning-tutorials/essentials/glossary/glossary.md#t) e vettori.
 
 
 ## Parametri
@@ -70,7 +69,7 @@ Per tutti gli utenti abituati a creare le funzioni [shader](../../../../glossary
 |  |  |
 | --- | --- |
 | <b>Metodo colore</b> *Booleano* | Alterna tra un’immagine in scala di grigio e un’immagine a colori in output. |
-| <b>Funzione per pixel</b> *Virgola mobile/Virgola mobile4* | [Grafico a funzioni Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) valutato per pixel nell&#39;immagine di output.   Utilizzare il nodo [Get Virgola mobile2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) impostato sulla variabile <b>$pos</b> per accedere alla posizione [normalizzata](../../../../glossary/glossary.md) del pixel corrente. |
+| <b>Funzione per pixel</b> *Virgola mobile/Virgola mobile4* | [Grafico a funzioni Substance](../../../../function-graphs/the-function-graph/the-function-graph.md) valutato per pixel nell&#39;immagine di output.   Utilizzare il nodo [Get Virgola mobile2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) impostato sulla variabile <b>$pos</b> per accedere alla posizione [normalizzata](../../../../learning-tutorials/essentials/glossary/glossary.md#n) del pixel corrente. |
 
 ## Connettori di ingresso
 
@@ -82,3 +81,13 @@ Per tutti gli utenti abituati a creare le funzioni [shader](../../../../glossary
 ## Esempi
 
 *Disponibile a breve.*
+
+
+## Progetti di esempio
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-graphs}}
+</table>

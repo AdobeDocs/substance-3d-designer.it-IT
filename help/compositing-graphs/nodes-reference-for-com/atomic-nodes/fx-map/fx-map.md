@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Nodo atomico: FX-Map](fx-map.resources/fxmap.png "Nodo atomico: FX-Map"){width="100%"}
+![Nodo atomico: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Nodo atomico: FX-Map"){width="200px"}
 
 <b>In:</b> Nodi Atomici
 
@@ -65,7 +66,7 @@ Tenete presente che, a differenza di altri nodi, la maggior parte del comportame
 | <b>Sfondo</b> *Virgola mobile/Virgola mobile4* | Imposta il colore iniziale dello sfondo su cui comporre i risultati. |
 | <b>Area di rendering</b> *Virgola mobile 4* | Consente di impostare l’intervallo di pixel iniziale per ciascun lato dell’FX-Map, ottenendo così un effetto allungamento. |
 | <b>Area Affiancamento</b> *Virgola mobile 4* | Consente di scostare la distanza di Affiancamento dell’FX-Map. |
-| <b>Cull all&#39;esterno</b> *Booleano* | Esegue un&#39;ottimizzazione [eliminando](../../../../glossary/glossary.md) modelli che non rientrano nell&#39;intervallo normale. |
+| <b>Cull all&#39;esterno</b> *Booleano* | Esegue un&#39;ottimizzazione [eliminando](../../../../learning-tutorials/essentials/glossary/glossary.md#c) modelli che non rientrano nell&#39;intervallo normale. |
 | <b>Rugosità</b> *Virgola mobile* | Funge da moltiplicatore di profondità e opacità. Applica una distorsione al processo di fusione FX-map. |
 | <b>Opacità globale</b> *Virgola mobile* | Imposta l’opacità globale dell’output di FX-map. |
 
@@ -84,3 +85,10 @@ Tenete presente che, a differenza di altri nodi, la maggior parte del comportame
 ## Esempi
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Progetti di esempio
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
