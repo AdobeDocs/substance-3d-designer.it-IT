@@ -172,7 +172,7 @@ Per disegnare un elemento di base, tenete premuto LMB in un punto qualsiasi dell
 
 ![Strumento Penna](vector-editing-tools.resources/2dview-vectorediting-pen.png "Strumento Penna"){zoomable="yes"}
 
-![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) Lo strumento **Penna** (P) consente di disegnare una nuova forma personalizzata utilizzando il colore corrente di *riempimento*. Sono disponibili due modalità: **Percorso** e ****.
+![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) Lo strumento **Penna** (P) consente di disegnare una nuova forma personalizzata utilizzando il colore corrente di *riempimento*. Sono disponibili due modalità: **Percorso** e **&#x200B;**.
 
 **PERCORSO**
 
@@ -188,7 +188,7 @@ La forma viene disegnata con un vertice alla volta. Sono disponibili i seguenti 
 | **Chiudi forma al vertice successivo** | Tieni premuto Ctrl |
 | **Chiudi forma nel vertice corrente** | Premi Invio o fai clic su LMB sul *primo vertice* della forma corrente |
 
-****
+**&#x200B;**
 
 Consente di disegnare le forme direttamente trascinando la penna sull&#39;area di lavoro tenendo premuto LMB.
 
