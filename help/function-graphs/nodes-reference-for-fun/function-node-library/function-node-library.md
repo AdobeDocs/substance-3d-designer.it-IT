@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
 description: Accesso a grafici preconfigurati delle funzioni Substance come nodi di istanza per velocizzare il flusso di lavoro e migliorare le funzionalità.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Libreria nodo di funzione
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -22,17 +22,15 @@ Oltre ai [nodi atomici](../../../function-graphs/nodes-reference-for-fun/atomic-
 
 Questi strumenti sono suddivisi in diverse categorie:
 
-<a name="sdf-functions"></a>
-
 ## Funzioni SDF
 
 Questi nodi consentono di creare Funzioni SDF che possono essere utilizzate per generare forme 3D nei nodi [Splatter forme v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) e [Visualizzatore 3D](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md), utilizzando i relativi parametri **Funzione SDF** dedicati.
 
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -148,14 +146,14 @@ Questi nodi consentono di creare Funzioni SDF che possono essere utilizzate per 
 [Imposta ruvidezza](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
-
-<a name="comparison"></a>
 
 ## Confronto
 
@@ -177,8 +175,6 @@ Diverso float4
 
 </td>
 <td style="border: 0;" valign="top">
-
-<a name="conversion"></a>
 
 ## Conversione
 
@@ -209,15 +205,11 @@ Ruota a gradi
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
-
 ## Costante
 
 2 Pi
 
 Pi
-
-<a name="parity"></a>
 
 ## Parità
 
@@ -228,14 +220,14 @@ Conteggio dispari
 Test di parità
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## Matematica
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -312,14 +304,14 @@ Passaggio
 Tronca float
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## Colore
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -398,14 +390,14 @@ Tonemapper Agx (circa)
 Carattere alfabeto hejl
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## Trasformazione
 
@@ -430,13 +422,11 @@ Scala matrice
 Matrice porzioni
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## Casuale
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -463,29 +453,29 @@ Globale casuale
 
 Distribuzione normale
 
-Uniforme casuale &lbrack;-1, 1&lbrack;
+Uniforme casuale [-1, 1[
 
-Uniforme casuale &lbrack;a, b&lbrack;
+Uniforme casuale [a, b[
 
-Variabile casuale uniforme 2 &lbrack;a, b&lbrack;
+Variabile casuale uniforme 2 [a, b[
 
-Variabile casuale uniforme 3 &lbrack;a, b&lbrack;
+Variabile casuale uniforme 3 [a, b[
 
-Variabile casuale uniforme 4 &lbrack;a, b&lbrack;
-
-</td>
-</tr>
-</table>
+Variabile casuale uniforme 4 [a, b[
 
 </td>
 </tr>
 </table>
 
-<table>
+</td>
+<td style="border: 0;" valign="top">
+</td>
+</tr>
+</table>
+
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="easings"></a>
+<td style="border: 0;" valign="top">
 
 ## Interpolazioni
 
@@ -532,13 +522,11 @@ Uscita graduale quint
 Andamento in uscita sinusoidale
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="various"></a>
+<td style="border: 0;" valign="top">
 
 ## Varie
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -603,6 +591,8 @@ Switch integer4 8 ingressi
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

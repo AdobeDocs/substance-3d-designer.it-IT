@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/application-does-not-start.html"
+breadcrumb-title: ""
 description: Risoluzione dei problemi che impediscono l’avvio di Substance 3D Designer e ricerca di soluzioni per l’avvio dell’applicazione.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: L'applicazione non viene avviata
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # L&#39;applicazione non viene avviata
 
 In questa pagina sono elencate le cause più comuni di errori di avvio di Substance 3D Designer e sono disponibili i passaggi per la risoluzione dei problemi per ogni gruppo, raggruppati per sistema operativo:
 
-[Designer 15.0 e versioni successive](#version-15-0)
+[Designer 15.0 e versioni successive](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Puoi provare a sostituire la libreria con una *versione aggiornata*, ad esempio 
 >
 > Configurazione non supportata
 > 
-> Windows 10 non è supportato. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../getting-started/system-requirements/system-requirements.md).
+> Windows 10 non è supportato. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md).
 > 
 > Le versioni di Designer fuori dal periodo di manutenzione non sono supportate. Queste versioni potrebbero non funzionare più in modo affidabile se vengono apportate modifiche significative al sistema, ad esempio gli aggiornamenti del sistema operativo.
 
@@ -82,7 +80,7 @@ Se l&#39;aggiornamento a Windows 10 non è possibile, *non aggiornare* l&#39;ins
 >
 > Configurazione non supportata
 > 
-> Nota: Windows 7, Windows 8 e Windows 8.1 sono *non supportati ufficialmente*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../getting-started/system-requirements/system-requirements.md).
+> Nota: Windows 7, Windows 8 e Windows 8.1 sono *non supportati ufficialmente*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Linux
 
@@ -125,7 +123,7 @@ L&#39;edizione Steam di Designer non si avvia con e non genera messaggi di error
 
 È possibile acquisire messaggi di errore registrando l&#39;applicazione Steam.
 
-Come consigliato [qui](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260), chiudi completamente Steam, quindi esegui il comando seguente da un terminale (o crea una scelta rapida per questo comando):
+Come consigliato [qui](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260), chiudi completamente Steam, quindi esegui il comando seguente da un terminale (o crea una scelta rapida da tastiera per questo comando):
 
 ```
 steam 2>&1 | tee /path/to/logfile
@@ -210,4 +208,4 @@ Tenere presente che `progl` potrebbe essere instabile. Questo tentativo deve per
 
 >[!WARNING]
 >
-> Si noti che le distribuzioni basate su Arch di Linux sono *non supportate*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../getting-started/system-requirements/system-requirements.md).
+> Si noti che le distribuzioni basate su Arch di Linux sono *non supportate*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md).

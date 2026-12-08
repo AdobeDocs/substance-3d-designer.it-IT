@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
+breadcrumb-title: ""
 description: Usate il nodo Alterazione tracciati per alterare le texture lungo le curve dei tracciati per creare pattern curvi e organici.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Warp
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Alterazione tracciati
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '215'
 ht-degree: 2%
-
 ---
-
 
 # Alterazione tracciati
 

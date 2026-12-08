@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>Tessuto ornato</h3>
-        <p>Questo progetto utilizzato nella nostra serie di esercitazioni </a> "Guida introduttiva" di <a href="../getting-started/getting-started.md"> illustra come creare un materiale di struttura con un motivo decorato utilizzando varie tecniche.<br>Il modello è compilato in un <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">grafico secondario</a>.</p>
+        <p>Questo progetto utilizzato nella nostra serie di esercitazioni </a> "Guida introduttiva" di <a href="/help/learning-tutorials/getting-started/getting-started.md"> illustra come creare un materiale di struttura con un motivo decorato utilizzando varie tecniche.<br>Il modello è compilato in un <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">grafico secondario</a>.</p>
         <p><i>Versione minima: 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

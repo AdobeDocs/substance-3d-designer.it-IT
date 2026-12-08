@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blend/blending-modes-description.html"
 breadcrumb-title: ""
 description: Scoprite i metodi di fusione disponibili in Substance 3D Designer per combinare la texture con diversi effetti di composizione.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Metodi fusione
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '555'
 ht-degree: 2%
@@ -99,7 +98,7 @@ Il metodo di fusione *Dividi* dividerà il valore dei pixel di input dello sfond
 
 Il metodo di fusione *Sovrapposizione* combina i metodi di fusione Moltiplica e Scherma:
 
-* &#x200B;
+* 
   * Se il valore del pixel del livello inferiore è inferiore a 0,5, viene applicata una fusione di tipo *Moltiplica*
   * Se il valore del pixel del livello inferiore è superiore a 0,5, viene applicata una fusione di tipo *Schermo*
 

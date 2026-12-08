@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/mdl-graphs/substance-compositing-graphs-and-mdl-materials.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Scoprite come lavorare insieme su grafici di composizione Substance e materiali MDL in Substance 3D Designer per la creazione di materiali.
 helpx_creative_field: ""
 helpx_description: Designer > MDL graphs > Substance graphs and MDL materials
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Substance grafici e materiali MDL
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '713'
 ht-degree: 1%
-
 ---
-
 
 # Substance grafici e materiali MDL
 
@@ -52,7 +50,7 @@ Le singole texture di un grafico a Substance possono essere collegate a uno qual
 
 
 
-*[Substance istanza grafico](../../compositing-graphs/substance-compositing-graphs.md) da [file Substance 3D](../../getting-started/overview/overview.md) (SBS) nel grafico MDL*
+*[Substance istanza grafico](../../compositing-graphs/substance-compositing-graphs.md) da [file Substance 3D](../../before-you-start/overview/overview.md) (SBS) nel grafico MDL*
 
 +++
 
@@ -61,7 +59,7 @@ Le singole texture di un grafico a Substance possono essere collegate a uno qual
 
 
 
-*[Substance istanza del grafico](../../compositing-graphs/substance-compositing-graphs.md) da [risorsa Substance 3D](../../getting-started/overview/overview.md) (SBSAR) nel grafico MDL*
+*[Substance istanza del grafico](../../compositing-graphs/substance-compositing-graphs.md) da [risorsa Substance 3D](../../before-you-start/overview/overview.md) (SBSAR) nel grafico MDL*
 
 +++
 
@@ -69,10 +67,10 @@ Quando viene creata, l&#39;istanza di un grafico a Substance viene visualizzata 
 
 * Connettore *di output digitato* per ogni output del grafico. I dati di output vengono digitati come segue:
   * Bitmap RGBA: colore (variabile)
-  * Bitmap in scala di grigio: fluttuante (variabile)
+  * Bitmap in scala di grigi: Virgola mobile (variabile)
   * Valori: corrisponde al tipo di valore (variabile)
-* Un *input* di tipo coordinate UV per specificare le coordinate UV da utilizzare per mappare le texture generate dal grafico a Substance. Se non è collegata, il valore predefinito è una classica sfumatura lineare 0-1 in X e Y nello spazio UV
-* Il nodo è *etichettato* dopo l&#39;etichetta del grafico a Substance, o l&#39;identificatore se non è definita alcuna etichetta, e il suo primo output bitmap come miniatura
+* Un *input* di tipo coordinate UV per specificare le coordinate UV da utilizzare per mappare l&#39;output texture dal grafico a Substance. Se non è collegata, il valore predefinito è una classica sfumatura lineare 0-1 in X e Y nello spazio UV
+* Il nodo è *etichettato* dopo l&#39;etichetta del grafico a Substance oppure, se non è definita alcuna etichetta, dopo l&#39;identificatore del primo output bitmap come miniatura
 
 Le proprietà del nodo consentono di modificare *tutte le proprietà dinamiche* del grafico della Substance:
 
@@ -81,7 +79,7 @@ Le proprietà del nodo consentono di modificare *tutte le proprietà dinamiche* 
 * Parametri di input
 * ...
 
-Le proprietà del nodo consentono inoltre di impostare i parametri specifici per il modo in cui le texture vengono *mappate* nel materiale MDL:
+Le proprietà del nodo consentono inoltre di impostare parametri specifici per la modalità di *mappatura delle texture* nel materiale MDL:
 
 * Affiancamento
 * Usa Dimensioni fisiche
@@ -94,4 +92,4 @@ Si noti che la modifica di qualsiasi parametro nella sezione <b>Parametri di bas
 
 >[!WARNING]
 >
-> Quando si utilizza un grafico a Substance in un grafico MDL, l’esportazione del grafico MDL comporta la suddivisione degli output del grafico a Substance in bitmap che verranno esportate come texture incluse nel file MDL esportato. Ciò significa che la natura parametrica del grafico della Substance è *persa* nel file MDL esportato.
+> Quando si utilizza un grafico a Substance in un grafico MDL, l’esportazione del grafico MDL comporta la esegue i baking degli output del grafico a Substance in bitmap che verranno esportati come texture incluse nel file MDL esportato. Ciò significa che la natura parametrica del grafico della Substance è *persa* nel file MDL esportato.

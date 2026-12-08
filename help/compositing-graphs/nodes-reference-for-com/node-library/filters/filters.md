@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
+breadcrumb-title: ""
 description: Accedere ai nodi dei filtri in Substance 3D Designer per applicare effetti, regolazioni, Trasforma e operazioni di elaborazione alle texture.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Filtri
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # Filtri
 
@@ -36,11 +34,13 @@ I filtri sono una delle categorie principali più utilizzate. A parte la categor
   Effetti di immagine orientati alla creazione di texture ed effetti di tipo &quot;Stile livello&quot;.
 * [Mappa normale](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
   Operazioni mirate alle mappe normali.
-* [Affiancatura](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
+* [Affiancamento](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
   I nodi si sono concentrati sulla correzione e il miglioramento degli Affiancamenti.
 * [Trasforma](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   Operazioni di trasformazione dello spazio 2D avanzate (matematiche).
 
->[!NOTE]
->
-> Nella sezione [Grafici di composizione Substance di esempio](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) di questa documentazione è disponibile un file di progetto che illustra una configurazione semplice per un filtro *personalizzato*.
+## Progetto di esempio per filtri personalizzati
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

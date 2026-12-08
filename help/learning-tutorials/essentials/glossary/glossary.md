@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/glossary.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/glossary.html"
 breadcrumb-title: ""
 description: Accedere al glossario di Substance 3D Designer per trovare definizioni di termini, concetti e terminologia tecnica.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Glossario
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '4579'
 ht-degree: 1%
@@ -23,7 +22,7 @@ ht-degree: 1%
 
 | | |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Scena 3D** | Insieme di oggetti e dati coinvolti nella rappresentazione e nell&#39;animazione di una visualizzazione di uno spazio 3D:<ul data-preserve-html="true"> <li data-preserve-html="true">[Trame](#m)</li> <li data-preserve-html="true">[Materiali](#m)</li> <li data-preserve-html="true">Videocamere</li> <li data-preserve-html="true">Luci</li> <li data-preserve-html="true">Animazione</li> <li data-preserve-html="true">Simulazioni</li> <li data-preserve-html="true">...</li> </ul>[I formati di file più diffusi](https://www.adobe.com/it/products/substance3d/discover/3d-files-formats.html) per archiviare scene 3D includono [USD](#u) di Pixar e FBX di Autodesk. Tutti i formati di file non supportano tutti questi componenti |
+| **Scena 3D** | Insieme di oggetti e dati coinvolti nella rappresentazione e nell&#39;animazione di una visualizzazione di uno spazio 3D:<ul data-preserve-html="true"> <li data-preserve-html="true">[Trame](#m)</li> <li data-preserve-html="true">[Materiali](#m)</li> <li data-preserve-html="true">Videocamere</li> <li data-preserve-html="true">Luci</li> <li data-preserve-html="true">Animazione</li> <li data-preserve-html="true">Simulazioni</li> <li data-preserve-html="true">...</li> </ul>[I formati di file più diffusi](https://www.adobe.com/products/substance3d/discover/3d-files-formats.html) per archiviare scene 3D includono [USD](#u) di Pixar e FBX di Autodesk. Tutti i formati di file non supportano tutti questi componenti |
 
 ## A
 
@@ -149,7 +148,7 @@ ht-degree: 1%
 |-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Modulo di rendering** | Programma che elabora informazioni 3D quali luci, [trame](#m) e [materiali](#m) per creare immagini 2D. |
 | **Rendering** (vista 3D) | Processo di elaborazione di un&#39;immagine in base ai dati di input, utilizzando un programma quale un [modulo di rendering](#r). |
-| **Risoluzione** | La quantità di pixel orizzontali e verticali che formano una [bitmap](#b). Un numero maggiore di pixel consente di rappresentare dettagli più fini.<br><br>Nei grafici a Substance, la risoluzione di una bitmap calcolata da un [nodo](#n) è controllata dal [parametro base](#b) delle dimensioni di output[&#128279;](#o) del nodo. |
+| **Risoluzione** | La quantità di pixel orizzontali e verticali che formano una [bitmap](#b). Un numero maggiore di pixel consente di rappresentare dettagli più fini.<br><br>Nei grafici a Substance, la risoluzione di una bitmap calcolata da un [nodo](#n) è controllata dal [parametro base](#b) delle dimensioni di output](#o) del nodo.[ |
 | **Rugosità** | Canale di un [materiale](#m) definito utilizzando il modello [ombreggiatura](#s) della Rugosità metallica PBR. Rugosità specifica la rugosità di una superficie, ovvero le variazioni microscopiche del height, dette anche *microsfaccettature*.<br><br>L&#39;elevata ruvidezza dà un aspetto opaco, mentre la bassa ruvidezza dà un aspetto uniforme e lucido.<br><br>È l&#39;inverso di [Lucentezza](#g). |
 
 ## S

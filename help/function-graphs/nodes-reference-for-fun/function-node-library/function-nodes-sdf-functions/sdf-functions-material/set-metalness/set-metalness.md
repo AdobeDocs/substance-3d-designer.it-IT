@@ -1,24 +1,24 @@
 ---
 title: Imposta metallizzazione
 description: Impostate la metallicità del materiale di una scena SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 2%
+source-wordcount: '86'
+ht-degree: 4%
 ---
 
 # Imposta metallizzazione
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Imposta icona metallizzazione](set-metalness.png "Imposta metallizzazione")
 
-<b>Ingresso:</b> Funzioni 3D > Materiale
+**Ingresso:** Funzioni 3D > Materiale
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -32,18 +32,11 @@ Questo valore può quindi essere recuperato per tutte le forme SDF scheggiate ne
 
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|                          |                             |
+| Nome | Descrizione |
 |--------------------------|-----------------------------|
-| <b>Scena SDF</b> *Virgola mobile* | Scena SDF di input. |
-| <b>Metallicità</b> *Virgola mobile* | Valore di metallizzazione da impostare. |
-
-
-
-
-
-
-
+| **Scena SDF** *Virgola mobile* | Scena SDF di input. |
+| **Metallicità** *Virgola mobile* | Valore di metallizzazione da impostare. |

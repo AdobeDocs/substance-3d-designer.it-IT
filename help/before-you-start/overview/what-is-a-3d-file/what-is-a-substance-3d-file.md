@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview/what-is-a-substance-3d-file.html"
 breadcrumb-title: ""
 description: Scopri i formati di file Substance 3D e come archiviano materiali e texture procedurali da utilizzare in tutte le applicazioni.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Che cos’è un file Substance 3D
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '210'
 ht-degree: 0%
@@ -25,7 +24,7 @@ I grafici a Substance sono dinamici perché, a differenza di un file bitmap clas
 
 Ad esempio, è possibile modificare in tempo reale la quantità di dust di un oggetto, il colore di una maglia della squadra di calcio o il motivo di un pavimento in pietra tagliata. La vostra immaginazione è virtualmente l&#39;unico limite.
 
-Un pacchetto può essere *pubblicato* in un **file di archivio di Substance 3D** (`*.sbsar`) compilato e autonomo in modo che il grafico in esso contenuto possa essere utilizzato in applicazioni esterne per le quali esiste una [integrazione Substance](https://www.adobe.com/it/products/substance3d/plugins.html).
+Un pacchetto può essere *pubblicato* in un **file di archivio di Substance 3D** (`*.sbsar`) compilato e autonomo in modo che il grafico in esso contenuto possa essere utilizzato in applicazioni esterne per le quali esiste una [integrazione Substance](https://www.adobe.com/products/substance3d/plugins.html).
 
 I grafici a Substance possono produrre texture che sono **100% procedurali**, con conseguenti dimensioni dei file del pacchetto molto leggere.
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: Utilizzare il nodo FX-Map per applicare grafici a texture per la creazione di pattern ed effetti procedurali.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '331'
+source-wordcount: '341'
 ht-degree: 1%
 ---
 
@@ -84,7 +83,14 @@ Tenete presente che, a differenza di altri nodi, la maggior parte del comportame
 
 ## Esempi
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
+
+## Progetti di esempio
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
 
 ## Progetti di esempio
 

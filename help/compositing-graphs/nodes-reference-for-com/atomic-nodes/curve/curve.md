@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: Utilizza il nodo Curva per regolare i valori della texture utilizzando curve personalizzabili per un controllo preciso del colore e della luminosità.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Curva
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ Per ottenere risultati precisi, i nodi della curva offrono diverse modalità per
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png) Reimpostare la modalità punto sul valore predefinito.
+![](curve.resources/reset.png){width="20px"} Reimpostare la modalità punto sul valore predefinito.
 
-![](curve.resources/image2017-2-17-14-12-6.png) Bloccare e sbloccare i due gestori Bezier in modo che l&#39;utente possa spostarli insieme o in modo indipendente.
+![](curve.resources/lock.png){width="20px"} Bloccare e sbloccare i due gestori Bezier in modo che l&#39;utente possa spostarli insieme o in modo indipendente.
 
-![](curve.resources/image2017-2-17-14-14-0.png) Entrambi i lati del punto sono controllati da un gestore di Bezier.
+![](curve.resources/bezier_both.png){width="20px"} Entrambi i lati del punto sono controllati da un gestore di Bezier.
 
-![](curve.resources/image2017-2-17-14-16-22.png) Il lato destro del punto è controllato da un gestore di Bezier mentre il lato sinistro rimane piatto.
+![](curve.resources/bezier_r.png){width="20px"} Il lato destro del punto è controllato da un gestore di Bezier mentre il lato sinistro rimane piatto.
 
-![](curve.resources/image2017-2-17-14-18-25.png) Il lato sinistro del punto è controllato da un gestore di Bezier mentre il lato destro rimane piatto.
+![](curve.resources/bezier_l.png){width="20px"} Il lato sinistro del punto è controllato da un gestore di Bezier mentre il lato destro rimane piatto.
 
-![](curve.resources/image2017-2-17-14-19-32.png) I lati dei punti rimangono piatti
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} I lati dei punti rimangono piatti
 
 ### Mostra istogramma di input
 
-Puoi mostrare/nascondere l&#39;istogramma del tuo input semplicemente facendo clic su ![](curve.resources/image2017-2-17-14-50-13.png)
+È possibile visualizzare o nascondere l&#39;istogramma dell&#39;input facendo clic su ![](curve.resources/histogram.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### Controllo individuale di ciascun canale (input colore)
 
@@ -118,44 +115,26 @@ Seleziona la curva da regolare nell’elenco a discesa in alto a destra:
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-Nella modalità Curva RGB puoi nascondere/mostrare le singole curve dei canali premendo/depremendo ![](curve.resources/image2017-2-17-14-55-0.png):
+In modalità Curva RGB, puoi attivare e disattivare le singole curve dei canali facendo clic su ![](curve.resources/channels.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### Allineamento, specchiatura e capovolgimento
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 Se fate clic con il pulsante destro del mouse sulla vista curva, verranno visualizzate altre opzioni.
 
-<b>Allinea in alto:</b> Allinea orizzontalmente i punti selezionati a quello più alto.
-
-<b>Allinea al centro:</b> Allinea orizzontalmente i punti selezionati al height medio della selezione.
-
-<b>Allinea in basso:</b> Allinea orizzontalmente i punti selezionati con quello più basso.
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>Distribuisci orizzontalmente/verticalmente:</b> Distribuisci i punti sull&#39;asse selezionato
-
-<b>Capovolgi in orizzontale/verticale:</b> capovolgi i punti selezionati in base all&#39;asse selezionato.
-
-<b>Specchiatura orizzontale/verticale:</b> Specchiatura dell&#39;intera curva, in base all&#39;asse selezionato
+* **Allinea in alto:** Allinea orizzontalmente i punti selezionati a quello più alto.
+* **Allinea al centro:** Allinea orizzontalmente i punti selezionati al height medio della selezione.
+* **Allinea in basso:** Allinea orizzontalmente i punti selezionati con quello più basso.
+* **Distribuisci orizzontalmente/verticalmente:** Distribuisci i punti sull&#39;asse selezionato
+* **Capovolgi in orizzontale/verticale:** capovolgi i punti selezionati in base all&#39;asse selezionato.
+* **Specchiatura orizzontale/verticale:** Specchiatura dell&#39;intera curva, in base all&#39;asse selezionato
 
 ### Scelte rapide da tastiera
 
@@ -170,7 +149,7 @@ Disegnate una casella di selezione.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ Vincola lo spostamento sull’asse X o Y.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ Interrompi temporaneamente le maniglie per spostarle in modo indipendente.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### Regolare l’inquadratura della curva
 
 Durante l’ottimizzazione dei gestori, potreste trovarvi in un caso in cui un gestore si trova sopra la vista curva.
 
-In tal caso, è possibile utilizzare il pulsante ![](curve.resources/image2017-2-20-19-11-53.png) per adattare le dimensioni al contenuto.
+In tal caso, è possibile utilizzare il pulsante ![](curve.resources/fit.png){width="20px"} per adattare le dimensioni al contenuto.
 
-Il pulsante ![](curve.resources/image2017-2-20-19-12-45.png) ripristina il livello di zoom su 1
+Il pulsante ![](curve.resources/frame.png){width="20px"} consente di ripristinare il livello di zoom su 1.
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## Connettori di ingresso
 

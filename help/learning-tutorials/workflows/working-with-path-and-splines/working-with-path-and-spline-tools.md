@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Scopri come lavorare con tracciati e strumenti spline per creare pattern procedurali e forme organiche nei tuoi grafici.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Utilizzo degli Strumenti spline di tracciato
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ Ognuno può creare forme chiuse o aperte.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Uscita nodo
 
@@ -43,7 +42,7 @@ I nodi generano immagini che contengono <b>dati codificati</b> che rappresentano
 Ad esempio, l&#39;immagine a destra rappresenta l&#39;output dell&#39;immagine da un nodo [Poligono percorsi](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Output poligono tracciati](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Output poligono tracciati")
 
@@ -57,7 +56,7 @@ Mentre lavorate con tracciati e spline, potete visualizzare in anteprima questi 
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Interazione con vista 2D
 
@@ -66,7 +65,7 @@ Un numero significativo di nodi nel set di strumenti offre la possibilità di es
 Ad esempio, i nodi di generazione della spline come [Spline (Cubic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) o [Spline (Poly Quadratic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) consentono di spostare i punti di controllo delle spline. Per i percorsi, [La Trasforma quadrupla nel percorso](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) dispone di controlli simili quando è selezionata.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Spline Cubic in vista 2D](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Spline Cubic in vista 2D")
 
@@ -108,7 +107,7 @@ L&#39;elaborazione più complessa può essere eseguita su ogni punto di un perco
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Nodo di anteprima tracciati
 
@@ -118,7 +117,7 @@ Il nodo non dispone di output. Fare doppio clic su LMB sul nodo per visualizzare
 I tracciati separati hanno un colore unico nell&#39;anteprima per distinguere facilmente ogni tracciato.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Nodo di anteprima tracciati](working-with-path-and-spline-tools.resources/paths_preview_node.png "Nodo di anteprima tracciati")
 

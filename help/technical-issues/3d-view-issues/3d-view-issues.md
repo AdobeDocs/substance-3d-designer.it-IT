@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Risoluzione dei problemi di vista 3D in Substance 3D Designer, inclusi problemi di rendering, visualizzazione e prestazioni.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Problemi di vista 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,13 +41,13 @@ Ad esempio, gli utenti con una <b>Nvidia dGPU</b> possono effettuare le seguenti
 
 >[!WARNING]
 >
-> Le GPU integrate (iGPU) sono *non supportate*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../getting-started/system-requirements/system-requirements.md).
+> Le GPU integrate (iGPU) sono *non supportate*. Ulteriori informazioni sono disponibili nella pagina [Requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Prestazioni ridotte: Spostamento su trame poly alte
 
 ![(errore)](3d-view-issues.resources/error.svg) **Problema**
 
-Quando si utilizzano i nuovi moduli di rendering 3D (rasterizzatore e Pathtracer GPU), la vista 3D potrebbe presentare prestazioni ridotte se si utilizza lo spostamento su trame a poli elevato.
+Quando si utilizzano i nuovi moduli di rendering 3D (Rasterizzatore e Tracciatore percorso GPU), la vista 3D potrebbe avere prestazioni ridotte quando si utilizza lo spostamento su trame a poli elevati.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Passaggi consigliati**
 
@@ -102,7 +102,7 @@ Versione 15.0 e successive
 
 In Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) sono stati introdotti nuovi [moduli di rendering 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) interni, che utilizzano tecnologie moderne e non sono pertanto supportati dalle GPU meno recenti.
 
-Le GPU supportate includono NVIDIA RTX 20 Series (Turing) o versioni successive, in base ai [requisiti di sistema](../../getting-started/system-requirements/system-requirements.md) di Designer.
+Le GPU supportate includono NVIDIA RTX 20 Series (Turing) o versioni successive, in base ai [requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md) di Designer.
 
 Per impostazione predefinita, potete continuare a utilizzare il modulo di rendering OpenGL utilizzando la [nuova opzione nelle impostazioni del progetto](../../interface/preferences-window/project-settings/project-settings.md):
 
@@ -126,13 +126,13 @@ Ora tutti i nuovi vista 3D useranno il modulo di rendering OpenGL per impostazio
 
 ![(errore)](3d-view-issues.resources/error.svg) **Problema**
 
-Nelle versioni 15.0.0 e successive, il messaggio &quot;Modulo di rendering non supportato&quot; viene visualizzato nell’angolo inferiore destro della finestra della vista quando si utilizzano i nuovi moduli di rendering 3D (Rasterizzatore, Tracciatore percorso GPU). La scena 3D non è visibile.
+Nelle versioni 15.0.0 e successive, il messaggio &quot;Modulo di rendering non supportato&quot; viene visualizzato nell’angolo inferiore destro della finestra della vista quando si utilizzano i nuovi moduli di rendering 3D (Rasterizzatore, Tracciamento percorso GPU). La scena 3D non è visibile.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Passaggi consigliati**
 
 In Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) sono stati introdotti nuovi [moduli di rendering 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) interni, che utilizzano tecnologie moderne e non sono pertanto supportati dalle GPU meno recenti.
 
-Le GPU supportate includono NVIDIA RTX 20 Series (Turing) o versioni successive, in base ai [requisiti di sistema](../../getting-started/system-requirements/system-requirements.md) di Designer.
+Le GPU supportate includono NVIDIA RTX 20 Series (Turing) o versioni successive, in base ai [requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md) di Designer.
 
 In base alle impostazioni predefinite, il vista 3D tornerà automaticamente al modulo di rendering OpenGL se l’opzione &quot;Modulo di rendering predefinito&quot; è impostata su &quot;Predefinito (modulo di rendering predefinito)&quot; nelle [Impostazioni progetto](../../interface/preferences-window/project-settings/project-settings.md).
 
@@ -213,13 +213,13 @@ Dopo aver aggiornato Designer alla versione 15.0.0, non è possibile trovare il 
 
 ![(tick)](3d-view-issues.resources/check.svg) **Passaggi consigliati**
 
-Quando si utilizzano nuovi moduli di rendering (rasterizzatore e Pathtracer GPU), il &quot;fattore di tassellatura&quot; si trova nelle proprietà di questi moduli di rendering. Nel vista 3D, vai a <b>Modulo di rendering > Modifica impostazioni</b>. La proprietà verrà elencata nel Dock proprietà.
+Quando si utilizzano nuovi moduli di rendering (Rasterizzatore e Tracciatore percorso GPU), il &quot;Fattore di tassellatura&quot; si trova nelle proprietà di questi moduli di rendering. Nel vista 3D, vai a <b>Modulo di rendering > Modifica impostazioni</b>. La proprietà verrà elencata nel Dock proprietà.
 
 >[!NOTE]
 >
 > L’ambito della tassellatura varia a seconda del modulo di rendering:
 > 
-> * Rasterizzatore/Pathtracer GPU: valore univoco applicato globalmente all’intera scena.
+> * Tracciatore percorso rasterizzatore/GPU: valore univoco applicato globalmente all’intera scena.
 > * OpenGL: un valore per materiale.
 > * Matrice: un valore per trama.
 
@@ -231,7 +231,7 @@ L’ombreggiatura degli oggetti si basa sui loro vettori normali, tangenti e bin
 
 Ad esempio, una scala pari a 2 e una distorsione pari a -1 adattano il valore x da `[0, 1]` a `[-1, 1]` in modo uniforme: `x * 2 - 1`.
 
-Designer non applica una scala e una distorsione normali a meno che non siano specificate da una trama 3D. Se tali informazioni mancano, verrà generato un avviso nella console quando [si sostituisce uno dei materiali](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+Designer non applica una scala e una distorsione normali a meno che non siano specificate da una trama 3D. Se tali informazioni mancano, verrà generato un avviso nella console quando [si sostituisce uno dei materiali](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer non applica una scala e una distorsione normali a meno che non siano sp
 
 Per le scene esportate nei formati USD qualche tempo fa: riesporta la scena utilizzando una versione recente dell’USD, che includerà i dati necessari. Presta attenzione alle proprietà relative alla scala normale e ai pregiudizi, se presenti, che dipenderanno dal software utilizzato per esportare la scena.
 
-Quando [si esegue l&#39;override di un materiale](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), Designer elabora la trama e calcola eventuali dati mancanti relativi alle sue normali, tangenti e binormali. Se la scala e la distorsione predefinite di Designer corrispondono a quelle richieste per la trama, quest’ultima avrà un aspetto corretto quando viene sostituita.
+Quando [si esegue l&#39;override di un materiale](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer elabora la trama e calcola eventuali dati mancanti relativi alle sue normali, tangenti e binormali. Se la scala e la distorsione predefinite di Designer corrispondono a quelle richieste per la trama, quest’ultima avrà un aspetto corretto quando viene sostituita.
 
 ## Arresto anomalo all&#39;avvio del vista 3D
 
@@ -252,7 +252,7 @@ Designer arresto anomalo al momento dell’avvio del vista 3D, durante la creazi
 
 ![(tick)](3d-view-issues.resources/check.svg) **Passaggi consigliati**
 
-Per prima cosa, assicurati che il tuo sistema soddisfi i [requisiti di sistema](../../getting-started/system-requirements/system-requirements.md) di Designer.
+Per prima cosa, assicurati che il tuo sistema soddisfi i [requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md) di Designer.
 
 Quindi, aggiorna i driver di grafica. Per trovare i driver più recenti per la GPU, segui questi collegamenti: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

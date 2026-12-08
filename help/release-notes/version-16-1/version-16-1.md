@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Versione 16.1
 description: Consulta le note sulla versione per Substance 3D Designer versione 16.1 per informazioni sulle nuove funzioni, i miglioramenti e le correzioni di bug.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 Questa versione 16.1 introduce un nuovissimo design grafico per una migliore leggibilità, un’esportazione nativa di MaterialX per utilizzare i materiali in qualsiasi pipeline compatibile e l’importazione di file Illustrator per riutilizzare la grafica vettoriale direttamente nei grafici. Vengono inoltre introdotte nuove opzioni di ridimensionamento per le bitmap.
 
-*Data di pubblicazione: 20 novembre*
+*Data di pubblicazione: 8 dicembre 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Banner per Substance 3D Designer versione 16.1" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ Le icone dei grafici vengono ora generate con i nostri nuovi [moduli di renderin
 
 ### 16.1.0
 
-*(Rilasciato il 20 novembre)*
+*(Rilasciato L&#39;8 Dicembre 2026)*
 
 ### Aggiunto
 
@@ -194,6 +193,7 @@ Le icone dei grafici vengono ora generate con i nostri nuovi [moduli di renderin
 * [vista 3D] Rinominare &quot;Pathtracer GPU&quot; in &quot;Tracciatore percorso GPU&quot;
 * [Bitmap] Aggiungi opzioni di ridimensionamento al nodo Bitmap (metodo di ridimensionamento, allineamento, colore di riempimento)
 * [Bitmap] Aggiornamento delle descrizioni dei parametri dei nodi bitmap
+* [Engine] Aggiornamento alla versione 9.7.0
 * [Esporta] Esporta grafici Substance come MaterialX
 * [Esporta] Nascondi casella combinata spazio colore
 * [Esporta] Rinomina la scheda &quot;Batch&quot; in &quot;texture batch&quot;
@@ -223,7 +223,7 @@ Le icone dei grafici vengono ora generate con i nostri nuovi [moduli di renderin
 * [Proprietà] Genera icone di grafici con il nuovo modulo di rendering vista 3D
 * [Properties] Rinominare l&#39;attributo Spazio colore &#39;NormalXYZ&#39; in &#39;DirectX/OpenGL&#39;
 * [Cerca] Rendi gli strumenti di ricerca sempre visibili nel grafico
-* [SVG] Aggiungi il vocabolario della penna di costruzione cosmetica e reintegra i modificatori di forma e tracciato
+* [SVG] Feedback sul cursore per il gizmo della trasformazione
 * [SVG] Generatore di percorsi avanzato
 * [SVG] Generatore di forme avanzato
 * [SVG] Supporto completo per il blocco delle proporzioni delle forme
@@ -252,6 +252,7 @@ Le icone dei grafici vengono ora generate con i nostri nuovi [moduli di renderin
 * [Importazione] Le miniature non sono centrate nella finestra di dialogo &quot;Seleziona immagini&quot; (solo macOS)
 * [Library] arresto anomalo casuale durante il calcolo delle miniature dei grafici
 * [PSD] I file con estensione .PSD (maiuscolo) non vengono importati come file .psd
+* [Risorse] Il collegamento di un pacchetto come risorsa collega anche il contenuto
 * [Cerca] Risolvere i problemi di ricerca fuzzy
 * [SVG] L&#39;anteprima del disegno di forme e tracciati ignora i colori di riempimento e traccia correnti
 * [UI] La finestra di dialogo &quot;Gestione plug-in&quot; non contiene la barra del titolo e non può essere spostata (solo macOS)

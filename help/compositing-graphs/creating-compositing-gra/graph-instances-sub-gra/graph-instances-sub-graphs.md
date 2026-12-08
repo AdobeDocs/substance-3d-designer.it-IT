@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/creating-a-substance-compositing-graph/graph-instances-sub-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/creating-a-substance-compositing-graph/graph-instances-sub-graphs.html"
 breadcrumb-title: ""
 description: Utilizzate le istanze e i grafici secondari del grafico per creare componenti grafici riutilizzabili e flussi di lavoro di materiale modulare.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Istanze e grafici secondari del grafico
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '601'
+source-wordcount: '579'
 ht-degree: 0%
 ---
 
@@ -30,15 +30,11 @@ L’uso delle istanze rende un grafico riutilizzabile più volte in uno o più g
 
 Ogni volta che si duplica una catena di nodi in Designer, è possibile dividere tale catena in un grafico secondario per semplificarne il riutilizzo e l&#39;aggiornamento.
 
->[!NOTE]
->
-> Nella sezione [Grafici di Substance di esempio](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) di questa documentazione è disponibile un file di progetto che illustra una semplice configurazione di un sottografo per un filtro *personalizzato*.
-
 ### Come si crea un’istanza di un grafico?
 
 Trascinare un grafico A da Esplora risorse in un altro grafico B per creare un <b>nodo di istanza</b> che faccia riferimento al grafico A.
 
-I nodi possono essere rapidamente divisi in un nuovo grafico selezionando i nodi e utilizzando &quot;Crea grafico da selezione&quot; nel menu di scelta rapida. Viene quindi richiesto di impostare l&#39;identificatore del nuovo grafico, che deve essere univoco.
+I nodi possono essere rapidamente divisi in un nuovo grafico selezionando i nodi e utilizzando &quot;Crea grafico da selezione&quot; nel menu di scelta rapida. Viene quindi richiesto di impostare l’identificatore del nuovo grafico, che deve essere univoco.
 
 Si noti che se i nodi selezionati erano connessi ad altri nodi nel grafico, è necessario creare anche nodi [Input](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) e [Output](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) nel nuovo grafico per trasferire queste connessioni al grafico secondario.
 
@@ -48,7 +44,7 @@ Infine, dovrai decidere se il grafico secondario deve essere esposto agli utenti
 
 ### Una parola sull&#39;ereditarietà
 
-Un altro vantaggio o l&#39;utilizzo di grafici secondari è che ogni istanza di un grafico secondario può <b>adattarsi al contesto</b> in cui viene utilizzata. In altre parole, due istanze di uno stesso grafico possono avere risoluzioni di output, profondità di bit e modalità di suddivisione in porzioni diverse.
+Un altro vantaggio o l&#39;utilizzo di grafici secondari è che ogni istanza di un grafico secondario può <b>adattarsi al contesto</b> in cui viene utilizzata. In altre parole, due istanze di uno stesso grafico possono avere risoluzioni di output, profondità di bit e modalità di Affiancamento diverse.
 
 Si tratta di un <b>concetto essenziale</b> per lavorare sui grafici e ti consigliamo vivamente di ottenere ulteriori informazioni sull&#39;[ereditarietà nei grafici Substance](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) quando sei pronto per utilizzare le istanze in modo più avanzato.
 
@@ -75,3 +71,9 @@ Fare clic con il pulsante destro del mouse sul nodo per aprire il relativo menu 
 > **Nodi atomici**
 > 
 > I nodi *Atomic* sono implementati direttamente tramite codice nel motore di Substance e sono *non* istanze di grafici, da cui il nome atomic: sono i *blocchi predefiniti più piccoli* per *tutti* gli altri nodi in [grafici di Substance](../../../compositing-graphs/substance-compositing-graphs.md).
+
+### Progetto campione
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

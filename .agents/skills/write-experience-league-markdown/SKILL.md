@@ -1,11 +1,11 @@
 ---
 name: write-experience-league-markdown
 description: |
-  Regole di sintassi, estensioni personalizzate e gotchas per la scrittura di contenuto Markdown pubblicato su Adobe Experience League. Questa competenza è utile per la creazione o la modifica di pagine in help/ in questo repository (o in qualsiasi altro repository di contenuto di Experience League): intestazioni, collegamenti, immagini, tabelle, blocchi di note/avvisi, tag UICONTROL/DNL, incorporamenti video, ancoraggi e insiemi di rendering noti. Fonte: https://experienceleague.adobe.com/it/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+  Regole di sintassi, estensioni personalizzate e gotchas per la scrittura di contenuto Markdown pubblicato su Adobe Experience League. Questa competenza è utile per la creazione o la modifica di pagine in help/ in questo repository (o in qualsiasi altro repository di contenuto di Experience League): intestazioni, collegamenti, immagini, tabelle, blocchi di note/avvisi, tag UICONTROL/DNL, incorporamenti video, ancoraggi e insiemi di rendering noti. Fonte: https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Commenti Experience League di scrittura
@@ -49,10 +49,9 @@ stile di punto elenco invece di introdurne uno diverso.
 file di destinazione `.md`: `[Overview](../../overview.md)`.
 * I riferimenti esterni devono essere **URL assoluti**.
 * Ancoraggi nelle intestazioni/estensioni di un&#39;altra pagina: aggiungi `#anchor-id`, ad esempio
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * Gli ancoraggi interni alla pagina vengono dichiarati come intestazione (con indicazioni automatiche) o come
-`<span id="anchor-id"></span>` esplicito (HTML) / `{: #anchor-id}` (Markdown) immediatamente prima del termine —
-vedere `help/glossary/glossary.md` per il modello utilizzato in questo repository.
+`<span id="anchor-id"></span>` esplicito (HTML) / `{: #anchor-id}` (Markdown) immediatamente prima del termine.
 * Gli ancoraggi di sezione `TOC.md` utilizzano la sintassi `{#section-id}` dopo un&#39;intestazione o un elenco
 etichetta, ad esempio `Getting started{#getting-started}`.
 
@@ -196,7 +195,7 @@ necessario. Le tabelle HTML non possono contenere tabelle nidificate.
 
 * Codice in linea: singoli segni di spunta.
 * Blocchi recintati: triplo backtick, con un linguaggio opzionale per la sintassi
-evidenziazione (` `&#x200B;``python `, ` ``&#x200B;`javascript ` e così via).
+evidenziazione (` ```python `, ` ```javascript ` e così via).
 
 ## Blocchi note/avvisi
 

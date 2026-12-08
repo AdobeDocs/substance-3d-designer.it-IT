@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/home-screen.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/home-screen.html"
+breadcrumb-title: ""
 description: Utilizza la schermata Home in Substance 3D Designer per accedere a progetti, modelli e risorse di apprendimento recenti.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Home screen
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Schermata Home
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '487'
 ht-degree: 2%
-
 ---
-
 
 # Schermata Home
 
@@ -26,12 +24,12 @@ Schermata <b>Home<b> </b></b>ti accoglie all&#39;avvio di Substance 3D Designer.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 Per chiudere la schermata Home, utilizza il pulsante <b>Indietro</b> in alto a sinistra o il pulsante <b>Chiudi schermata Home</b> in basso a sinistra. Una casella di controllo appena sotto consente di attivare/disattivare la visualizzazione automatica della schermata Home dopo l’avvio di Designer.
 
 </td>
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![Pulsante Indietro](home-screen.resources/home-screen-back-icon.jpg "Pulsante Indietro")
 
@@ -39,7 +37,7 @@ Per chiudere la schermata Home, utilizza il pulsante <b>Indietro</b> in alto a s
 </tr>
 </table>
 
-![Sezione Home](home-screen.resources/home-screen-home_1.jpg "Sezione Home"){width="512px"}
+![Sezione Home](home-screen.resources/home-screen-home_1.jpg "Sezione Home"){width="512px" zoomable="yes" align="center"}
 
 ## Home
 
@@ -54,7 +52,7 @@ I file recenti possono essere filtrati utilizzando il campo di input <b>Filtro</
 >
 > Lasciare il cursore su una voce per alcuni secondi per visualizzare il percorso completo del file.
 
-![Sezione Scopri](home-screen.resources/home-screen-learn.jpg "Sezione Scopri"){width="512px"}
+![Sezione Scopri](home-screen.resources/home-screen-learn.jpg "Sezione Scopri"){width="512px" zoomable="yes" align="center"}
 
 ## Impara
 
@@ -68,7 +66,7 @@ Queste risorse sono elencate come collegamenti a schede e raggruppate come segue
   * [Quicktips](https://substance3d.adobe.com/tutorials/courses/Designer-Quicktips/youtube-Q9mEcCWsOQc) è una playlist selezionata di tecniche per la creazione di materiali, pattern, filtri, ecc.;
   * La [documentazione online](../../home/home.md) consente di accedere a questa documentazione.
 
-![Schermata delle novità](home-screen.resources/home-screen-whats-new.jpg "Schermata delle novità"){width="512px"}
+![Schermata delle novità](home-screen.resources/home-screen-whats-new.jpg "Schermata delle novità"){width="512px" zoomable="yes" align="center"}
 
 ## Novità
 
@@ -78,18 +76,29 @@ Il pulsante ![](home-screen.resources/home-screen-whats-new-icon.jpg) <b>Novità
 
 A sinistra della schermata, puoi trovare un elenco di scelte rapide per creare un nuovo grafico in un nuovo pacchetto:
 
-* <b>Nuovo grafico Substance:</b> Apre la finestra [Nuovo grafico Substance](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md);
-* <b>Apri pacchetto:</b> consente di caricare un pacchetto esistente;
-* <b>Importazione AxF:</b> Avvia un [flusso di lavoro di importazione AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md).
+* **Nuovo grafico Substance:** Apre la finestra [Nuovo grafico Substance](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
+* **Apri pacchetto:** consente di caricare un pacchetto esistente
+* **Importazione AxF:** Avvia un [flusso di lavoro di importazione AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
 
-![Informazioni sulla schermata di Substance 3D Designer](home-screen.resources/home-screen-about.jpg "Informazioni sulla schermata di Substance 3D Designer"){width="256px"}
+<table style="border: 0">
+<tr style="border: 0">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Collegamenti
 
 Nella parte inferiore sinistra dello schermo, i collegamenti utili sono elencati come segue:
 
-* <b>Informazioni su Designer:</b> Visualizza la schermata Informazioni su Designer (vedere sopra);
-* <b>Documentazione online:</b> apre una pagina Web per [questa documentazione](../../home/home.md);
-* <b>Sito Web:</b> apre una pagina Web nella [pagina del prodotto](https://www.adobe.com/it/products/substance3d-designer.html) di Substance 3D Designer;
-* <b>Forum:</b> apre una pagina Web per la [community di supporto](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions) di Substance 3D Designer;
-* <b>Risorse della community:</b> Apre una pagina Web per Substance 3D [Risorse della community](https://substance3d.adobe.com/community-assets/).
+* **Informazioni su Designer:** Visualizza la schermata Informazioni su Designer (vedere sopra)
+* **Documentazione online:** apre una pagina Web per [questa documentazione](../../home/home.md)
+* **Sito Web:** apre una pagina Web nella [pagina del prodotto](https://www.adobe.com/products/substance3d-designer.html) di Substance 3D Designer
+* **Forum:** apre una pagina Web nella [community di supporto](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions) di Substance 3D Designer
+* **Risorse della community:** Apre una pagina Web in Substance 3D [Risorse della community](https://substance3d.adobe.com/community-assets/)
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![Informazioni sulla schermata di Substance 3D Designer](home-screen.resources/home-screen-about.jpg "Informazioni sulla schermata di Substance 3D Designer"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

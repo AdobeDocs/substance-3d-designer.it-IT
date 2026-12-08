@@ -1,24 +1,24 @@
 ---
 title: Morphing
 description: Designer > Substance grafici composizione > Nodi di riferimento per i grafici composizione Substance > Libreria nodi > Funzione SDF > Operatore > Morphing
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 1%
+source-wordcount: '104'
+ht-degree: 3%
 ---
 
 # Morphing
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icona morphing](./3d-sdf-op-morph.png "Morphing")
 
-<b>In:</b> Funzione SDF > Operatore
+**In:** Funzione SDF > Operatore
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -28,16 +28,14 @@ Restituisce l&#39;interpolazione lineare tra una forma SDF di base e una forma S
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|  |  |
+| Nome | Descrizione |
 | :--- | :--- |
-| <b>SDF di base</b> *Virgola mobile* | La forma SDF di base. |
-| <b>SDF di destinazione</b> *Virgola mobile* | La forma SDF di destinazione. |
-| <b>Fattore misto</b> *Virgola mobile* | Fattore di mixaggio utilizzato per modificare le forme di input, dove 0 è la forma base e 1 la forma di destinazione. |
+| **SDF di base** *Virgola mobile* | La forma SDF di base. |
+| **SDF di destinazione** *Virgola mobile* | La forma SDF di destinazione. |
+| **Fattore misto** *Virgola mobile* | Fattore di mixaggio utilizzato per modificare le forme di input, dove 0 è la forma base e 1 la forma di destinazione. |

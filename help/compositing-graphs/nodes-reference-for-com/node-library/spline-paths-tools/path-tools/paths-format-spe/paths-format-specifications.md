@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
+breadcrumb-title: ""
 description: Informazioni sulle specifiche di formato dei percorsi e sulla struttura dei dati utilizzata dai nodi di percorso e spline.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Specifiche formato tracciati
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # Specifiche formato tracciati
 
@@ -77,7 +75,7 @@ Se alcuni tracciati sono vuoti, vengono comunque contati qui. Quindi puoi immagi
 
 Dimensione in pixel per il documento (ovvero, esattamente `Float2(1,1) / $size`).
 
-Ciò è utile quando si leggono i percorsi da un [processore pixel](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) o da una [mappa-FX](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), ad esempio, le cui dimensioni di output sono diverse.
+Ciò è utile quando si leggono i percorsi da un [Elaboratore pixel](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) o da una [mappa-FX](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md), ad esempio, le cui dimensioni di output sono diverse.
 
 <b>L</b>
 
@@ -90,11 +88,11 @@ Ciò è utile quando si leggono i percorsi da un [processore pixel](../../../../
 
 L&#39;indirizzo dell&#39;ultimo vertice definito in questo documento. Questo è utile per aggiungere nuovi dati.
 
-Può quindi essere qualsiasi indirizzo maggiore (in ordine di scansione) dell&#39;indirizzo dell&#39;ultimo vertice. Deve trovarsi nell&#39;intervallo &rbrack;0, 1[×]0,.5&lbrack;
+Può quindi essere qualsiasi indirizzo maggiore (in ordine di scansione) dell&#39;indirizzo dell&#39;ultimo vertice. Deve trovarsi nell&#39;intervallo ]0, 1[×]0,.5[
 
 <b>ZW</b>
 
-Non utilizzato, deve essere Float2(0, 1)
+Non utilizzato, deve essere Virgola mobile 2(0, 1)
 
 +++
 
@@ -156,7 +154,7 @@ Formalmente, ogni vertice all&#39;indirizzo `*vert\_addr*` è definito nel modo 
 +++In alto
 <b>XY</b>
 
-Posizione del vertice. Le coordinate possono essere qualsiasi valore float diverso da NaN o ±inf. Non c&#39;è alcun concetto di affiancamento a questo livello (può essere maneggiato o meno dall&#39;implementazione di ogni filtro), quindi i percorsi dovrebbero essere definiti sul piano euclideo.
+Posizione del vertice. Le coordinate possono essere qualsiasi valore float diverso da NaN o ±inf. Non esiste una nozione di Affiancamento a questo livello (può essere gestito o meno dall&#39;implementazione di ogni filtro), quindi i percorsi dovrebbero essere definiti sul piano euclideo.
 
 <b>Z</b>
 
@@ -201,7 +199,7 @@ se |top[vert\_addr].W| = 1, quindi bottom[vert\_addr].ZW = vert\_addr + (0,pixel
 
 Se desiderate creare nodi di elaborazione tracciati personalizzati, avete a disposizione diversi strumenti.
 
-Le nozioni di base sono fornite dai nodi [Paths Vertex Processor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) e [Paths Vertex Processor Simple](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md), che possono essere utilizzati nello stesso modo di un [Pixel Processor](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md).
+Le nozioni di base sono fornite dai nodi [Paths Vertex Processor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) e [Paths Vertex Processor Simple](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md), che possono essere utilizzati in modo analogo a un [Elaboratore pixel](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md).
 
 Se sono necessarie funzionalità che vanno oltre quelle offerte dai nodi del processore vertici percorsi (più texture di input o più vertici precedenti o successivi), la copia dell&#39;implementazione di questo grafico potrebbe essere un buon punto di partenza (supponendo di sostituire il nodo <b>Get(&quot;%perVertex&quot;)</b> con l&#39;elaborazione personalizzata).
 
@@ -273,7 +271,7 @@ Si noti che per semplicità, si presume che <b>Le informazioni sui percorsi veng
 
 
 
-![Utilizzo di case di sample_next nei percorsi di anteprima (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Utilizzo di case di sample_next nei percorsi di anteprima (path_trace)")
+![Utilizzo di case di sample_next nell&#39;anteprima dei tracciati (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Utilizzo di case di sample_next nell&#39;anteprima dei tracciati (path_trace)")
 
 
 
@@ -325,7 +323,7 @@ La soluzione basata su [Fx-Map](../../../../../../compositing-graphs/nodes-refer
 
 Per prima cosa devi acquisire familiarità con Fx-Map. In caso contrario, consulta la [documentazione specifica](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md).
 
-Si consiglia di esaminare l&#39;implementazione di [Anteprima tracciati](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) in <b>*tracciati\_trace.sbs*</b> e [Tracciati poligono](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) in <b>*tracciati\_poligono.sbs*</b> per ottenere un&#39;idea su come leggere e scrivere (rispettivamente) un tracciato utilizzando una mappa Fx.
+Ti consigliamo di esaminare l&#39;implementazione di [Anteprima tracciati](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) in <b>*percorsi\_trace.sbs*</b> e [Poligono tracciati](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) in <b>*percorsi\_polygon.sbs*</b> per ottenere un&#39;idea su come leggere e scrivere (rispettivamente) un percorso utilizzando una mappa Fx.
 
 +++
 
@@ -334,7 +332,7 @@ La soluzione [Elaboratore pixel](../../../../../../compositing-graphs/nodes-refe
 
 Non entreremo nei dettagli, poiché c&#39;è così tanto da dire a seconda del tuo caso d&#39;uso specifico, ma la prima cosa da fare è verificare dove sei:
 
-Sei nella parte superiore ($pos.y &lt; 0.5) o inferiore ($pos.y > 0.5)? Si consiglia di tenere presente che in una variabile dedicata (ad esempio `*isTop*`) e di creare un `*vert.addr*` Float2 tale valore è `*$pos*` per la parte superiore e `$pos - (0,0.5)` per la parte inferiore.
+Sei nella parte superiore ($pos.y &lt; 0.5) o inferiore ($pos.y > 0.5)? Si consiglia di tenere presente che in una variabile dedicata (ad esempio `*isTop*`) e di creare una Virgola mobile `*vert.addr*` il valore `*$pos*` per la parte superiore e `$pos - (0,0.5)` per la parte inferiore.
 
 Che cos&#39;è *vert.addr*? Campionarlo e controllare se c&#39;è qualcosa (W != 0) poi, se c&#39;è, cosa esattamente. Intestazione (W = 0,0625) (controllo con `*Read/is\_header*`) o vertice (controllo con `Read/is\_vertex`)? E se è un&#39;intestazione, è l&#39;intestazione del documento o un&#39;intestazione Percorso? Puoi utilizzare `*Read/current\_pixel\_is\_document\_header*` per verificarlo. Utilizzare una o più delle funzioni di supporto per trovare la soluzione più appropriata.
 

@@ -1,24 +1,24 @@
 ---
 title: Imposta ID materiale
 description: Impostate l’ID materiale di una scena SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '88'
-ht-degree: 2%
+source-wordcount: '90'
+ht-degree: 4%
 ---
 
 # Imposta ID materiale
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icona Imposta ID materiale](set-id.png "Imposta ID materiale")
 
-<b>Ingresso:</b> Funzione 3D > Materiale
+**Ingresso:** Funzione 3D > Materiale
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -32,14 +32,14 @@ Questo valore può quindi essere recuperato per tutte le forme SDF schizzate nel
 
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|                          |                        |
+| Nome | Descrizione |
 |--------------------------|------------------------|
-| <b>Scena SDF</b> *Virgola mobile* | Scena SDF di input. |
-| <b>ID</b> *Numero intero* | ID intero da impostare. |
+| **Scena SDF** *Virgola mobile* | Scena SDF di input. |
+| **ID** *Numero intero* | ID intero da impostare. |
 
 
 

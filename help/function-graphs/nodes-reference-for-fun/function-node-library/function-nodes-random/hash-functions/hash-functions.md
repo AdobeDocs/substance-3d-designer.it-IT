@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
+breadcrumb-title: ""
 description: Usa le funzioni hash nei grafici delle funzioni per generare valori casuali deterministici basati sulle coordinate di input.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library > Random > Hash
@@ -8,28 +8,26 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Funzioni Hash
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 1%
-
+source-wordcount: '156'
+ht-degree: 2%
 ---
-
 
 # Funzioni Hash
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Nodo hash: icon](hash-functions.resources/hash-icon.png "Nodo hash: icon"){width="200px"}
 
 <b>In:</b> Funzioni > Casuale
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -45,7 +43,7 @@ Quando un nodo Hash genera un valore di più componenti, ogni componente ha un v
 
 Versioni disponibili, con tipo di input e tipo di output:
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -72,20 +70,21 @@ Versioni disponibili, con tipo di input e tipo di output:
 
 ## Connettori di ingresso
 
-|  |  |
-| --- | --- |
-| <b>Input</b> | Valore utilizzato come valore di inizializzazione per calcolare l&#39;output pseudo-casuale. |
+| Nome | Descrizione |
+| :-- | :-- |
+| **Input** | Valore utilizzato come valore di inizializzazione per calcolare l&#39;output pseudo-casuale. |
 
 ## Esempi
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![Esempio di hash 14](hash-functions.resources/hash14-example.png "Esempio di hash 14"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![Esempio di hash 32](hash-functions.resources/hash32-example.png "Esempio di hash 32"){zoomable="yes"}
 

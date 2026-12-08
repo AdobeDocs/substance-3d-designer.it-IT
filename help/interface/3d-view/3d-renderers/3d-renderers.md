@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/3d-renderers.html"
+breadcrumb-title: ""
 description: Nella vista 3D, potete scegliere tra i moduli di rendering rasterizzatore e tracciatore, per ottenere diverse prestazioni e qualità di anteprima.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Renderer 3D
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # Renderer 3D
 
 Il vista 3D offre quattro moduli di rendering:
 
-* Due versioni del modulo di rendering 3D interno di Adobe: Rasterizzatore per la visualizzazione in tempo reale con supporto per le ombre e Pathtracer GPU per il rendering accurato di ombre, riflessi, proprietà di materiali complessi e altro ancora.
+* Due versioni del modulo di rendering 3D interno di Adobe: Rasterizzatore per la visualizzazione in tempo reale con supporto per le ombre e tracciatore del percorso GPU per il rendering accurato di ombre, riflessi, proprietà di materiali complessi e altro ancora.
 * Due moduli di rendering di terze parti obsoleti: OpenGL e Iray di NVIDIA.
 
 >[!NOTE]
@@ -33,7 +31,7 @@ Il vista 3D offre quattro moduli di rendering:
 > 
 > I driver sono disponibili qui: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Confronto tra rasterizzatore e tracciatore GPU
++++ Confronto tra rasterizzatore e tracciatore percorso GPU
 
 <table>
   <tr>
@@ -43,7 +41,7 @@ Il vista 3D offre quattro moduli di rendering:
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>Pathtracer GPU</i>
+      <br><i>Tracciatore percorso GPU</i>
     </td>
   </tr>
 </table>
@@ -73,7 +71,7 @@ Grazie alla sua dipendenza dall&#39;USD, può sfruttare il plug-in [USDFileForma
 
 >[!TIP]
 >
-> È possibile selezionare il modulo di rendering utilizzato per impostazione predefinita all&#39;avvio di una nuova visualizzazione 3D nella sezione [&quot;Visualizzazione 3D&quot; delle impostazioni del progetto](../../../interface/preferences-window/project-settings/project-settings.md).
+> È possibile selezionare il modulo di rendering utilizzato per impostazione predefinita all&#39;avvio di un nuovo vista 3D nella sezione [&quot;Visualizzazione 3D&quot; delle impostazioni del progetto](../../../interface/preferences-window/project-settings/project-settings.md).
 
 <a name="rasterizer"></a>
 
@@ -83,15 +81,15 @@ Grazie alla sua dipendenza dall&#39;USD, può sfruttare il plug-in [USDFileForma
 
 |                                                                 |                                                                                                                                                                                                                                                                             |
 |-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Esempi** Mobile | Specifica il numero di campioni di pixel da calcolare prima che l&#39;immagine venga considerata convergente. |
-| **Opacità occlusione ambiente** Mobile | Specifica il valore dell’opacità di occlusione ambientale. |
+| Virgola mobile **Esempi** | Specifica il numero di campioni di pixel da calcolare prima che l&#39;immagine venga considerata convergente. |
+| Virgola mobile **Opacità Occlusione ambientale** | Specifica il valore dell’opacità di occlusione ambientale. |
 | **Attiva spostamento** booleano | Specifica se abilitare lo spostamento. |
-| **Soglia di Spostamento** Mobile | Imposta una soglia per abilitare o disabilitare la tassellatura GPU. |
+| Virgola mobile **soglia Spostamento** | Imposta una soglia per abilitare o disabilitare la tassellatura GPU. |
 | **Abilita eliminazione backface** booleano | Un valore vero consentirà di eliminare le trame triangolari che hanno delle normali orientate in direzione opposta rispetto alla fotocamera. Un valore falso disattiverà l’eliminazione del backface. |
 | **Modalità diagnostica** Numero intero | Determina la modalità diagnostica da renderizzare. |
 | **Modalità ombreggiatura rasterizzatore** Numero intero | Specifica la tecnica da utilizzare per il rendering delle ombre:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Nessuna ombra:</i> Nessuna ombra verrà visualizzata.</li> <li data-preserve-html="true"><i>Voxel ha marciato:</i> ha marciato i raggi delle ombre in una scena voxelizzata.</li> </ul> |
 | **Conteggio campioni ombreggiatura rasterizzatore** Numero intero | Specifica quanti raggi di ombra vengono tracciati per pixel. |
-| **Opacità ombra rasterizzatore** mobile | Consente di specificare l’opacità delle ombre, da 0,0 (nessuna ombra) a 1,0 (ombre complete). |
+| Virgola mobile **Opacità ombra rasterizzatore** | Consente di specificare l’opacità delle ombre, da 0,0 (nessuna ombra) a 1,0 (ombre complete). |
 | **Trasparenza indipendente dall&#39;ordine rasterizzatore abilitata** booleano | Non tiene conto dell&#39;ordine delle superfici trasparenti durante il rendering. In questo modo si sacrifica una certa precisione per un rendering più veloce delle superfici trasparenti. |
 | **Abilita booleano SSS** rasterizzatore | Attiva/disattiva l’effetto di dispersione del sottosuolo. |
 | **Conteggio campioni SSS rasterizzatore** Numero intero | Specifica quanti campioni vengono prelevati per pixel per eseguire il rendering della dispersione sottosuperficie. |
@@ -178,7 +176,7 @@ Per la visualizzazione del height sono disponibili due tecniche:
 
 <b>Tassellatura + Spostamento</b>: suddivide la geometria e sposta i vertici lungo le normali.
 
-L&#39;Adobe Standard Material è documentato in dettaglio in [questa sezione](https://experienceleague.adobe.com/it/docs/substance-3d/general-knowledge/asm/adobe-standard-material) della documentazione.
+L&#39;Adobe Standard Material è documentato in dettaglio in [questa sezione](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) della documentazione.
 
 +++
 
@@ -272,9 +270,9 @@ Per la visualizzazione del height sono disponibili due tecniche:
 
 +++
 
-+++ Lucidità Specular
++++ lucentezza Specular
 
-Materiale PBR standard per il modello di lucidità degli Specular. Usa canali diffusi, Specular e lucidi.
+Materiale PBR standard per il modello di Lucentezza a Specular. Usa canali di Diffusa, Specular e Lucentezza.
 
 Per la visualizzazione del height sono disponibili due tecniche:
 
@@ -286,11 +284,11 @@ Per la visualizzazione del height sono disponibili due tecniche:
 
 +++ Non illuminato
 
-Lo shader di debug non è illuminato per visualizzare le mappe texture senza alcuna illuminazione. Utilizza solo un canale di colore.
+Disattiva shader di debug per visualizzare le mappe texture senza alcuna illuminazione. Utilizza solo un canale di colore.
 
 +++
 
-Designer offre inoltre la possibilità di configurare shader personalizzati per il modulo di rendering OpenGL [utilizzando file GLSLFX](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md).
+Designer offre inoltre la possibilità di configurare ombreggiatori personalizzati per il modulo di rendering OpenGL [utilizzando file GLSLFX](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md).
 
 >[!IMPORTANT]
 > 
