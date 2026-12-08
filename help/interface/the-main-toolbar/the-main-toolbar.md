@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: Scopri la barra degli strumenti principale di Substance 3D Designer per accedere a strumenti e comandi comuni per il tuo flusso di lavoro.
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ La barra degli strumenti principale di Designer nella parte superiore della fine
 | **Accedi/Esci** \* | Consente di accedere/uscire dal tuo account Adobe. |
 | **Schermata Home** | Visualizza la finestra di dialogo [Schermata iniziale](../../interface/home-screen/home-screen.md). |
 | **Novità** | Visualizza una schermata che evidenzia le funzioni aggiunte all’ultima versione di Designer |
-| **Schermata introduttiva** \* | Visualizza la schermata a che guida i nuovi utenti attraverso lo scopo di Designer e la sua posizione nell&#39;[ecosistema Substance 3D](https://helpx.adobe.com/substance-3d.html) |
+| **Schermata introduttiva** \* | Visualizza la schermata a che guida i nuovi utenti attraverso lo scopo di Designer e la sua posizione nell&#39;[ecosistema Substance 3D](https://helpx.adobe.com/it/substance-3d.html) |
 | **Partner** | Consente di accedere alle esclusioni di garanzia e agli avvisi per integrazioni di terze parti dei nostri partner in Designer. |
 | **Informazioni su Substance 3D Designer** | Visualizza informazioni sull&#39;applicazione e i relativi componenti, ad esempio il numero di versione. |
 
-\*: queste opzioni sono disponibili solo nella versione di Designer installata tramite [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), che richiede un abbonamento a [Substance 3D](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).
+\*: queste opzioni sono disponibili solo nella versione di Designer installata tramite [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud), che richiede un abbonamento a [Substance 3D](https://www.adobe.com/it/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar).

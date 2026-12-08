@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource.html"
+helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/resources/vector-graphics-svg-resource.html"
 breadcrumb-title: ""
 description: Importa e utilizza la grafica vettoriale SVG come risorse in Substance 3D Designer per la creazione di materiale procedurale.
 helpx_creative_field: ""
@@ -74,7 +74,7 @@ Le opzioni di esportazione sono leggermente diverse per ogni applicazione:
 
 ### Adobe Illustrator
 
-[Adobe Illustrator](https://www.adobe.com/products/illustrator.html) consente il massimo controllo sulle esportazioni di SVG se presti attenzione alle seguenti opzioni.
+[Adobe Illustrator](https://www.adobe.com/it/products/illustrator.html) consente il massimo controllo sulle esportazioni di SVG se presti attenzione alle seguenti opzioni.
 
 * **Salva con nome**, *non* &#39;Esporta come&#39;!
 * **I tratti** non sono supportati. Utilizzare `Object > Path > Outline Stroke` per visualizzarli in modo affidabile.

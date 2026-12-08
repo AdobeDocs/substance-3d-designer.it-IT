@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] Informazioni su come testare le pagine in tempo reale senza che le pagine siano pubbliche o incluse nel ToC:
   - Pagina: Aggiungi `hold: true` all&#39;argomento principale
   - ToC: Aggiungi tag `{hide-from-toc}` su elementi ToC
-- [X] Esplorare le opzioni di filtro per l&#39;elenco di esempi: Microsito? ([Esempio](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] Esplorare le opzioni di filtro per l&#39;elenco di esempi: Microsito? ([Esempio](https://experienceleague.adobe.com/it/tools/campaign-error-codes))
   - Valutazione della disponibilità di una libreria in-app
 - [ ] Creazione automatica dell&#39;elemento di esempio
   - [ ] Assimila metadati dal file (JSON, YAML, ...) —> Usa informazioni SBS (usa attributi grafico + metadati se presenti)
