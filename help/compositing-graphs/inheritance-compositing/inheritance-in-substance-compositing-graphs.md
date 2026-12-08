@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Scoprite come funziona l’ereditarietà nella composizione dei grafici per Substance gerarchie grafiche e variazioni riutilizzabili.
 helpx_creative_field: ""
@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Ereditarietà nei grafici Substance
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Ereditarietà nei grafici Substance
 
-Questa pagina descrive come l&#39;ereditarietà viene applicata nei [grafici Substance](../../compositing-graphs/substance-compositing-graphs.md) in [Substance 3D Designer](https://www.adobe.com/it/products/substance3d-designer.html) e l&#39;impatto che ha sull&#39;output del grafico.
+Questa pagina descrive come l&#39;ereditarietà viene applicata nei [grafici Substance](../../compositing-graphs/substance-compositing-graphs.md) in [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) e l&#39;impatto che ha sull&#39;output del grafico.
 
-![Metodi di ereditarietà](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Metodi di ereditarietà"){width="1400px"}
+![Metodi di ereditarietà](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Metodi di ereditarietà"){zoomable="yes"}
 
 ## Panoramica
 
 Tutti i nodi in un grafico a Substance possono *ereditare* il valore di alcuni parametri da un&#39;origine. L&#39;ereditarietà indica che la modifica del valore nell&#39;origine *eseguirà la modifica* in tutti i nodi che ereditano da essa. Questo è uno dei concetti fondamentali alla base della potenza di Substance 3D Designer nella generazione di risorse parametriche.
-
->[!NOTE]
->
-> Nella sezione [Grafici di Substance di esempio](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) di questa documentazione è disponibile un file di progetto annotato che dimostra l&#39;ereditarietà.
 
 ### Metodi di ereditarietà
 
@@ -36,7 +32,7 @@ Tutti i nodi in un grafico a Substance possono *ereditare* il valore di alcuni p
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icona per il metodo di ereditarietà &#39;Absolute&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icona per il metodo di ereditarietà &#39;Absolute&#39;"){width="128px"}
+![Icona per il metodo di ereditarietà &#39;Absolute&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icona per il metodo di ereditarietà &#39;Absolute&#39;"){width="128"}
 
 <b>Assoluto</b>
 
@@ -45,7 +41,7 @@ Nessuna ereditarietà. Il valore è definito *arbitrariamente e localmente* per 
 </td>
 <td style="border: 0;" valign="top">
 
-![Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;"){width="128px"}
+![Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;"){width="128"}
 
 <b>Rispetto all&#39;input</b>
 
@@ -54,7 +50,7 @@ Il valore viene ereditato dai dati connessi all&#39;*input primario* del nodo
 </td>
 <td style="border: 0;" valign="top">
 
-![Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;"){width="128px"}
+![Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;"){width="128"}
 
 <b>Rispetto all&#39;elemento padre</b>
 
@@ -64,7 +60,7 @@ Il valore viene ereditato dall&#39;*elemento padre* del nodo o del grafico
 </tr>
 </table>
 
-![Dimostrazione dei metodi di ereditarietà](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Dimostrazione dei metodi di ereditarietà")
+![Dimostrazione dei metodi di ereditarietà](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Dimostrazione dei metodi di ereditarietà"){zoomable="yes"}
 
 I metodi di ereditarietà vengono applicati per i [parametri di base](../../compositing-graphs/graph-parameters/graph-parameters.md) di un nodo, ovvero l&#39;insieme di parametri comuni di tutti i nodi che controllano *aspetti fondamentali* del loro comportamento. Tali parametri includono:
 
@@ -128,7 +124,7 @@ L&#39;elemento padre di un grafico è il *contesto* in cui esiste:
 >[!WARNING]
 >
 > La parentela è *applicata così com&#39;è* quando si pubblica un pacchetto in file di risorse Substance 3D (SBSAR). Ciò significa che l&#39;impostazione di qualsiasi parametro sul metodo di ereditarietà *Assoluto* determinerà il *blocco* di tale parametro sul valore corrente nella risorsa pubblicata.\
-> Anche se ciò è auspicabile per [nodi Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) o [scopi di ottimizzazione](../../best-practices/performance-optimization/performance-optimization-guidelines.md), ad esempio, si consiglia *vivamente* di utilizzare i metodi di ereditarietà *Relativi a...* quando si utilizzano grafici Substance, a meno che non vi sia uno *scopo chiaro* nel fare diversamente.
+> Anche se ciò è auspicabile per [nodi Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) o [scopi di ottimizzazione](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), ad esempio, si consiglia *vivamente* di utilizzare i metodi di ereditarietà *Relativi a...* quando si utilizzano grafici Substance, a meno che non vi sia uno *scopo chiaro* nel fare diversamente.
 
 ### MODIFICA IN CONTESTO
 
@@ -144,7 +140,7 @@ Quando un grafico ha più input, ogni input può ereditare dai suoi dati di inpu
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;"){width="128px"}
+![Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icona per il metodo di ereditarietà &#39;Relativo all&#39;input&#39;"){width="128"}
 
 <b>Rispetto all&#39;input</b>
 
@@ -153,7 +149,7 @@ L’input eredita dai suoi dati di input discreti, indipendentemente dai paramet
 </td>
 <td style="border: 0;" valign="top">
 
-![Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;"){width="128px"}
+![Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icona per il metodo di ereditarietà &#39;Relativo al padre&#39;"){width="128"}
 
 <b>Rispetto all&#39;elemento padre</b>
 
@@ -172,24 +168,26 @@ L’input eredita dal grafico e i dati che riceve vengono adattati di conseguenz
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Colore di input principale/scala di grigi](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![Colore di input primario](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![Colore di input principale/scala di grigi](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Scala di grigi di input primaria](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![Colore di input primario](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Scala di grigi di input primaria](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ L’input eredita dal grafico e i dati che riceve vengono adattati di conseguenz
 È possibile impostare uno degli input come **input principale** del grafico facendo clic su **RMB** nel nodo [Input](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) e selezionando l&#39;opzione **Imposta come input principale** nel menu di scelta rapida.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Tipi di connettori di input](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "Tipi di connettori di input")
+![Tipi di connettori di input](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Tipi di connettori di input"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ Gli altri input impostati su *Rispetto all&#39;elemento padre* erediteranno gli 
 Di seguito sono riportati alcuni esempi relativi a diversi casi di ereditarietà e all’interazione dei metodi di ereditarietà impostati nei seguenti attori, dall’alto verso il basso:
 
 1. Applicazione
-1. Grafico host
-1. Nodo dell&#39;istanza nel grafico host
-1. Sottografo: il grafico a cui fa riferimento il nodo dell&#39;istanza
-1. Nodi nel sottografo
+2. Grafico host
+3. Nodo dell&#39;istanza nel grafico host
+4. Sottografo: il grafico a cui fa riferimento il nodo dell&#39;istanza
+5. Nodi nel sottografo
 
 Il *metodo di ereditarietà* impostato per un attore viene visualizzato in arancione appena sopra di esso. Il *flusso di ereditarietà* alla relativa origine viene visualizzato con linee arancioni.
 
 Le lettere rappresentano *set separati* di parametri di base e dovrebbero aiutare a seguire i dati ereditati da ciascun attore.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ Esempio A
 
-**Esempio A**
+![Diagramma di ereditarietà A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagramma di ereditarietà A"){zoomable="yes" align="center" width="60%"}
 
-![Diagramma di ereditarietà A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Diagramma di ereditarietà A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ Esempio B
 
-**Esempio B**
+![Diagramma di ereditarietà B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagramma di ereditarietà B"){zoomable="yes" align="center" width="60%"}
 
-![Diagramma di ereditarietà B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Diagramma di ereditarietà B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ Esempio C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![Diagramma di ereditarietà C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagramma di ereditarietà C"){zoomable="yes" align="center" width="60%"}
 
-**Esempio C**
++++
 
-![Diagramma di ereditarietà C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Diagramma di ereditarietà C"){zoomable="yes"}
++++ Esempio D
 
-</td>
-<td style="border: 0;" valign="top">
+![Diagramma di ereditarietà D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagramma di ereditarietà D"){zoomable="yes" align="center" width="60%"}
 
-**Esempio D**
++++
 
-![Diagramma di ereditarietà D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Diagramma di ereditarietà D"){zoomable="yes"}
+## Progetto campione
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## Risoluzione dei problemi di ereditarietà
@@ -287,12 +277,12 @@ Se il nodo dispone di più output, è possibile verificarne la risoluzione e la 
 
 Se non vi sono errori e il nodo è un nodo di istanza, è necessario andare più in profondità e aprire il grafico a cui fa riferimento tale nodo di istanza. Ripetete il processo partendo dai nodi di output del grafico e andando a monte.
 
-### UN ESEMPIO COMUNE
+### Un esempio comune
 
 In particolare, il concetto di *input primario* è facilmente *ignorato* e può causare problemi di ereditarietà.
 
 Il nodo [Fusione](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) è molto sensibile a questo problema, in quanto viene utilizzato molto frequentemente. L&#39;input <b>Background</b> è l&#39;input principale.
 
-![Ereditarietà delle dimensioni di output](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "Ereditarietà delle dimensioni di output"){width="512px"}
+![Ereditarietà delle dimensioni di output](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Ereditarietà delle dimensioni di output"){width="512px" zoomable="yes"}
 
 È necessario prestare attenzione all&#39;ordine in cui si fondono i due input: l&#39;input che la risoluzione e la precisione che si desidera mantenere in basso il grafico dovrebbe essere collegato all&#39;input Sfondo, se il metodo di fusione necessario lo rende possibile. In caso contrario, potrebbe essere necessario modificare i parametri di base del nodo Fusione e il relativo metodo di ereditarietà per compensare.

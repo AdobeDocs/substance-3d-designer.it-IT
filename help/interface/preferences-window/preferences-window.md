@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/preferences-window.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window.html"
 breadcrumb-title: ""
 description: Accedete alla finestra Preferenze di Substance 3D Designer per personalizzare le impostazioni e il comportamento dell’applicazione.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Preferenze
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ Ti consigliamo di rivedere tutte queste impostazioni per comprendere meglio come
 
 |  |  |
 | --- | --- |
-| **Scegliere la lingua dell&#39;applicazione** *Impostazione predefinita: System* | Questa impostazione definisce la lingua utilizzata nell&#39;interfaccia dell&#39;applicazione. L&#39;opzione &#39;*Sistema*&#39; rileva automaticamente la lingua dalle impostazioni della lingua di sistema. Le lingue disponibili sono elencate in [Requisiti di sistema](../../getting-started/system-requirements/system-requirements.md).  **Nota:** la modifica di questa impostazione avrà effetto solo dopo il riavvio dell&#39;applicazione. |
+| **Scegliere la lingua dell&#39;applicazione** *Impostazione predefinita: System* | Questa impostazione definisce la lingua utilizzata nell&#39;interfaccia dell&#39;applicazione. L&#39;opzione &#39;*Sistema*&#39; rileva automaticamente la lingua dalle impostazioni della lingua di sistema. Le lingue disponibili sono elencate in [Requisiti di sistema](../../before-you-start/system-requirements/system-requirements.md).  **Nota:** la modifica di questa impostazione avrà effetto solo dopo il riavvio dell&#39;applicazione. |
 
 ### Viste
 
 |  |  |
 | --- | --- |
-| <b>Inverti zoom nelle visualizzazioni</b>  *Impostazione predefinita: deselezionata* | Se selezionata, i controlli di zoom verranno invertiti nei [vista 2D](../../interface/2d-view/2d-view.md), [vista 3D](../../interface/3d-view/3d-view.md) e [grafici](../../interface/the-graph-view/the-graph-view.md). |
+| <b>Inverti zoom nelle visualizzazioni</b><br>Impostazione predefinita: deselezionata | Se selezionata, i controlli di zoom verranno invertiti nei [vista 2D](../../interface/2d-view/2d-view.md), [vista 3D](../../interface/3d-view/3d-view.md) e [grafici](../../interface/the-graph-view/the-graph-view.md). |
 
 ### Percorsi
 
 |  |  |
 | --- | --- |
-| <b>Salva/Esporta percorso</b>  *Impostazione predefinita: ultimo percorso* | Determina se il percorso di salvataggio/esportazione suggerito è l&#39;ultimo percorso selezionato o il percorso del [pacchetto SBS](../../getting-started/overview/overview.md). L’ultimo percorso selezionato viene salvato tra le sessioni. |
+| <b>Salva/Esporta percorso</b>  *Impostazione predefinita: ultimo percorso* | Determina se il percorso di salvataggio/esportazione suggerito è l&#39;ultimo percorso selezionato o il percorso del [pacchetto SBS](../../before-you-start/overview/overview.md). L’ultimo percorso selezionato viene salvato tra le sessioni. |
 | <b>Cartella temporanea</b>  *Impostazione predefinita: percorso a seconda del sistema operativo di sistema* | Quando i dati immagine di un grafico superano il pool di memoria allocato (vedere di seguito <b>Memoria > Cache immagini</b>), i dati in overflow vengono scritti sul disco. Questa impostazione consente di definire la posizione in cui vengono scritti i dati della cache delle immagini in overflow.   Questo percorso viene utilizzato anche per archiviare una copia del pacchetto SBS attualmente aperto con le ultime modifiche dall&#39;ultimo salvataggio manuale. |
 
 ### Memoria
@@ -73,10 +73,10 @@ Potete impostare la dimensione massima della cache allocata alle miniature e all
 
 |  |  |
 | --- | --- |
-| <b>Budget memoria</b>  *Predefinito: Automatico* | Questa allocazione viene calcolata automaticamente su circa il 75% del pool totale di memoria di sistema. Per impostare questo valore manualmente, selezionare l&#39;opzione &#39;*Personalizzato*&#39; e impostare un valore nel campo di input adiacente. |
+| <b>Budget memoria</b><br>Predefinito: automatico | Questa allocazione viene calcolata automaticamente su circa il 75% del pool totale di memoria di sistema. Per impostare questo valore manualmente, selezionare l&#39;opzione &#39;*Personalizzato*&#39; e impostare un valore nel campo di input adiacente. |
 
 Si noti che la scrittura su disco è *più lenta* rispetto alla scrittura nella memoria di sistema. Di conseguenza, il tempo di rendering del grafico *aumenterà in modo esponenziale* poiché i dati in overflow devono essere scritti nella cartella temporanea.\
-Per evitare che ciò accada, si consiglia di esaminare i suggerimenti per la riduzione dell&#39;ingombro di memoria di un grafico nella sezione [Linee guida per l&#39;ottimizzazione delle prestazioni](../../best-practices/performance-optimization/performance-optimization-guidelines.md) della documentazione.
+Per evitare che ciò accada, si consiglia di esaminare i suggerimenti per la riduzione dell&#39;ingombro di memoria di un grafico nella sezione [Linee guida per l&#39;ottimizzazione delle prestazioni](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) della documentazione.
 
 #### Pianificazione lavori
 
@@ -85,7 +85,7 @@ Questa impostazione consente di definire il pool di memoria allocato per *tutti 
 
 |  |  |
 | --- | --- |
-| <b>Budget memoria</b>  *Predefinito: Automatico* | Questa allocazione viene calcolata automaticamente su circa il 10% del pool di memoria di sistema totale. Per impostare questo valore manualmente, selezionare l&#39;opzione &#39;*Personalizzato*&#39; e impostare un valore nel campo di input adiacente. |
+| <b>Budget memoria</b><br>Predefinito: automatico | Questa allocazione viene calcolata automaticamente su circa il 10% del pool di memoria di sistema totale. Per impostare questo valore manualmente, selezionare l&#39;opzione &#39;*Personalizzato*&#39; e impostare un valore nel campo di input adiacente. |
 
 ### Interfaccia utente
 
@@ -109,7 +109,7 @@ Si noti inoltre che i salvataggi automatici devono essere aperti *dopo averli sp
 
 |  |  |
 | --- | --- |
-| <b>Salva sempre il file .sbs durante la pubblicazione in .sbsar o l&#39;invio a un&#39;altra applicazione</b>  *Impostazione predefinita: True* | Controlla il salvataggio automatico del pacchetto SBS quando [lo pubblica](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o lo invia a un&#39;altra applicazione. |
+| <b>Salva sempre il file .sbs durante la pubblicazione in .sbsar o l&#39;invio a un&#39;altra applicazione</b><br>Impostazione predefinita: True | Controlla il salvataggio automatico del pacchetto SBS quando [lo pubblica](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) o lo invia a un&#39;altra applicazione. |
 
 ### Cooker
 
@@ -125,7 +125,7 @@ Si noti inoltre che i salvataggi automatici devono essere aperti *dopo averli sp
 
 >[!NOTE]
 >
-> Si consiglia di esaminare i suggerimenti per ridurre l&#39;ingombro di memoria di un grafico nella sezione [Linee guida per l&#39;ottimizzazione delle prestazioni](../../best-practices/performance-optimization/performance-optimization-guidelines.md) della documentazione.
+> Si consiglia di esaminare i suggerimenti per ridurre l&#39;ingombro di memoria di un grafico nella sezione [Linee guida per l&#39;ottimizzazione delle prestazioni](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) della documentazione.
 
 ## Progetti
 
@@ -137,32 +137,33 @@ Consultare la pagina [Impostazioni progetti](../../interface/preferences-window/
 
 |  |  |
 | --- | --- |
-| <b>Il tasto Tab mostra il menu del nodo</b>  *Impostazione predefinita: selezionata* | Se questa opzione è selezionata, il tasto &#39;Tab&#39; aprirà il menu <b>Nodo</b>, replicando la funzionalità del tasto &#39;Space&#39;. |
-| <b>Abilita la creazione di nodi mediante il trascinamento di connettori</b>  *Impostazione predefinita: selezionata* | Se selezionata, quando fai clic su un connettore, trascina il cursore e rilascia il collegamento creato nello spazio vuoto del grafico per visualizzare il <b>menu Nodo</b>.   Il menu verrà inoltre *filtrato* in base al tipo di connettore su cui si è fatto clic. Ciò significa che verranno visualizzati solo i nodi compatibili con il connettore selezionato. |
-| <b>Visualizzare gli output nella vista 3D all’apertura di un grafico</b>  *Impostazione predefinita: selezionata* | Se questa opzione è selezionata, tutti gli output del grafico vengono applicati automaticamente nel [vista 3D](../../interface/3d-view/3d-view.md) quando il grafico viene aperto.   In questo modo viene eseguito anche il rendering di tutti i nodi che fanno parte di un flusso che conduce a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Il tasto Tab mostra il menu del nodo</b><br>Impostazione predefinita: selezionata | Se questa opzione è selezionata, il tasto &#39;Tab&#39; aprirà il menu <b>Nodo</b>, replicando la funzionalità del tasto &#39;Space&#39;. |
+| <b>Abilita la creazione di nodi mediante il trascinamento di un clic sui connettori</b><br>Impostazione predefinita: selezionata | Se selezionata, quando fai clic su un connettore, trascina il cursore e rilascia il collegamento creato nello spazio vuoto del grafico per visualizzare il <b>menu Nodo</b>.   Il menu verrà inoltre *filtrato* in base al tipo di connettore su cui si è fatto clic. Ciò significa che verranno visualizzati solo i nodi compatibili con il connettore selezionato. |
+| <b>Visualizzare gli output nella vista 3D all’apertura di un grafico</b><br>Impostazione predefinita: selezionata | Se questa opzione è selezionata, tutti gli output del grafico vengono applicati automaticamente nel [vista 3D](../../interface/3d-view/3d-view.md) quando il grafico viene aperto.   In questo modo viene eseguito anche il rendering di tutti i nodi che fanno parte di un flusso che conduce a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Usare colori casuali durante la creazione di nuovi fotogrammi</b><br>Impostazione predefinita: selezionata | Se selezionata, ogni nuovo fotogramma in qualsiasi grafico utilizzerà una tonalità casuale. Se deselezionata, viene utilizzata una tonalità blu predefinita. |
 
 ### Grafici di composizione Substance
 
 |  |  |
 | --- | --- |
-| <b>Calcolo automatico delle miniature di tutti i nodi all&#39;apertura di un grafico</b>  *Impostazione predefinita: selezionata* | Se selezionata, durante il caricamento del grafico viene eseguito automaticamente il rendering di tutte le miniature dei nodi. |
-| <b>Visualizzare l&#39;output in Vista 2D all&#39;apertura di un grafico</b>  *Impostazione predefinita: selezionata* | Se questa opzione è selezionata, il primo output del grafico viene visualizzato automaticamente nel [vista 2D](../../interface/2d-view/2d-view.md) quando il grafico viene aperto. In questo modo viene eseguito anche il rendering di tutti i nodi che fanno parte di un flusso che conduce al nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
-| <b>Visualizza automaticamente il nodo di composizione appena creato</b>  *Impostazione predefinita: selezionata* | Se questa opzione è selezionata, il [vista 2D](../../interface/2d-view/2d-view.md) verrà aggiornato automaticamente per visualizzare l&#39;output di un nodo appena creato. |
-| <b>Inserire automaticamente il nodo di conversione colore/scala di grigi</b>  *Impostazione predefinita: deselezionata* | Se selezionata, risolvi automaticamente le mancate corrispondenze dei tipi di connessione a colori/scala di grigi *posizionando nodi specifici* per eseguire la conversione appropriata.   Quando un output *Scala di grigio* (connettore grigio) è collegato a un input *Colore* (connettore giallo), viene automaticamente inserito un nodo [Mappa sfumatura](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) tra i due connettori.   Quando un output *Color* (connettore giallo) è collegato a un input *Grayscale* (connettore grigio), viene automaticamente inserito un nodo [Conversione in scala di grigi](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) tra i due connettori. |
-| <b>Abilita modifica grafico nel contesto</b>  *Impostazione predefinita: deselezionata* | Per impostazione predefinita, quando si apre un grafico a cui fa riferimento un [nodo di istanza](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) con un clic destro sul nodo e si seleziona <b>Riferimento aperto</b>, tale grafico viene caricato e modificato *in modalità isolamento*.   Se questa opzione è selezionata, è possibile modificare i grafici a cui fanno riferimento le istanze *utilizzando le informazioni passate nell&#39;istanza* dal grafico corrente. A tale scopo, fare clic con il pulsante destro del mouse su un nodo di istanza e selezionare <b>Apri riferimento nel contesto</b> oppure utilizzare la combinazione di tasti Ctrl+E.   Ciò significa che un grafico istanza può essere modificato nel contesto del grafico in cui viene creata l’istanza. Questa funzione è molto utile per visualizzare gli effetti delle modifiche sul grafico su cui si stava lavorando. Vedere l&#39;esempio riportato di seguito.  **Nota:** le schede <b>Anteprima</b> e <b>Predefiniti</b> sono *disabilitate* nelle [proprietà del grafico](../../compositing-graphs/graph-parameters/graph-parameters.md) quando si utilizza la modifica contestuale. |
+| <b>Calcolo automatico delle miniature di tutti i nodi all&#39;apertura di un grafico</b><br>Impostazione predefinita: selezionata | Se selezionata, durante il caricamento del grafico viene eseguito automaticamente il rendering di tutte le miniature dei nodi. |
+| <b>Visualizzare l’output in Vista 2D all’apertura di un grafico</b><br>Impostazione predefinita: selezionata | Se questa opzione è selezionata, il primo output del grafico viene visualizzato automaticamente nel [vista 2D](../../interface/2d-view/2d-view.md) quando il grafico viene aperto. In questo modo viene eseguito anche il rendering di tutti i nodi che fanno parte di un flusso che conduce al nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md). |
+| <b>Visualizza automaticamente il nodo di composizione appena creato</b><br>Impostazione predefinita: selezionata | Se questa opzione è selezionata, il [vista 2D](../../interface/2d-view/2d-view.md) verrà aggiornato automaticamente per visualizzare l&#39;output di un nodo appena creato. |
+| <b>Inserire automaticamente il nodo di conversione colore/scala di grigi</b><br>Impostazione predefinita: deselezionata | Se selezionata, risolvi automaticamente le mancate corrispondenze dei tipi di connessione a colori/scala di grigi *posizionando nodi specifici* per eseguire la conversione appropriata.   Quando un output *Scala di grigio* (connettore grigio) è collegato a un input *Colore* (connettore giallo), viene automaticamente inserito un nodo [Mappa sfumatura](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) tra i due connettori.   Quando un output *Color* (connettore giallo) è collegato a un input *Grayscale* (connettore grigio), viene automaticamente inserito un nodo [Conversione in scala di grigi](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) tra i due connettori. |
+| <b>Abilita modifica grafico nel contesto</b><br>Impostazione predefinita: deselezionata | Per impostazione predefinita, quando si apre un grafico a cui fa riferimento un [nodo di istanza](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) con un clic destro sul nodo e si seleziona <b>Riferimento aperto</b>, tale grafico viene caricato e modificato *in modalità isolamento*.   Se questa opzione è selezionata, è possibile modificare i grafici a cui fanno riferimento le istanze *utilizzando le informazioni passate nell&#39;istanza* dal grafico corrente. A tale scopo, fare clic con il pulsante destro del mouse su un nodo di istanza e selezionare <b>Apri riferimento nel contesto</b> oppure utilizzare la combinazione di tasti Ctrl+E.   Ciò significa che un grafico istanza può essere modificato nel contesto del grafico in cui viene creata l’istanza. Questa funzione è molto utile per visualizzare gli effetti delle modifiche sul grafico su cui si stava lavorando. Vedere l&#39;esempio riportato di seguito.  **Nota:** le schede <b>Anteprima</b> e <b>Predefiniti</b> sono *disabilitate* nelle [proprietà del grafico](../../compositing-graphs/graph-parameters/graph-parameters.md) quando si utilizza la modifica contestuale. |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Modifica contestuale disabilitata](preferences-window.resources/substance3ddesigner_incontext_no.gif "Modifica contestuale disabilitata")
+![Modifica contestuale disabilitata](preferences-window.resources/in-context-editing-disabled.gif "Modifica contestuale disabilitata")
 
 *Apri riferimento*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Modifica contestuale abilitata](preferences-window.resources/substance3ddesigner_incontext_yes.gif "Modifica contestuale abilitata")
+![Modifica contestuale abilitata](preferences-window.resources/in-context-editing-enabled.gif "Modifica contestuale abilitata")
 
 *Apri riferimento nel contesto*
 
@@ -176,8 +177,8 @@ Consultare la pagina [Impostazioni progetti](../../interface/preferences-window/
 
 |  |  |
 | --- | --- |
-| <b>Ambiente nascosto per impostazione predefinita</b>  *Impostazione predefinita: selezionata* | Determina l&#39;impostazione di visibilità predefinita [Ambiente](../../interface/3d-view/3d-view.md). Se nascosto, lo sfondo del vista 3D viene sostituito con un *colore in tinta unita*. |
-| <b>Ridimensionamento del riquadro di visualizzazione</b>  *Predefinito: Automatico* | Consente di controllare il ridimensionamento della risoluzione di rendering del vista 3D quando viene utilizzato il ridimensionamento.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automatico</i>: la risoluzione di rendering si basa sulla risoluzione di visualizzazione <i>ridimensionata</i></li> <li data-preserve-html="true"><i>Nessuno</i>: la risoluzione di rendering si basa sulla risoluzione di visualizzazione <i>nativa</i></li> </ul> |
+| <b>Ambiente nascosto per impostazione predefinita</b><br>Impostazione predefinita: selezionata | Determina l&#39;impostazione di visibilità predefinita [Ambiente](../../interface/3d-view/3d-view.md). Se nascosto, lo sfondo del vista 3D viene sostituito con un *colore in tinta unita*. |
+| <b>Ridimensionamento del riquadro di visualizzazione</b><br>Impostazione predefinita: Automatico | Consente di controllare il ridimensionamento della risoluzione di rendering del vista 3D quando viene utilizzato il ridimensionamento.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Automatico</i>: la risoluzione di rendering si basa sulla risoluzione di visualizzazione <i>ridimensionata</i></li> <li data-preserve-html="true"><i>Nessuno</i>: la risoluzione di rendering si basa sulla risoluzione di visualizzazione <i>nativa</i></li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ Consultare la pagina [Impostazioni progetti](../../interface/preferences-window/
 
 |  |  |
 | --- | --- |
-| <b>Raytracing GPU</b>  *Impostazione predefinita: selezionata* | Se selezionata, il raytracing verrà eseguito sulla GPU per [baker compatibili](https://experienceleague.adobe.com/it/docs/substance-3d/bakers/features/gpu-raytracing).   I seguenti backend Raytracing GPU saranno i predefiniti, a seconda dell’architettura della GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e versioni successive</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Nota:** ulteriori informazioni sui baker basati su GPU sono disponibili nella sezione [Raytracing GPU](https://experienceleague.adobe.com/it/docs/substance-3d/bakers/features/gpu-raytracing) della documentazione [Substance Bakers](https://experienceleague.adobe.com/it/docs/substance-3d/bakers/home).  **Suggerimento:** è possibile utilizzare i seguenti *argomenti della riga di comando* quando si avvia l&#39;applicazione per *forzare* l&#39;utilizzo di un back-end di Raytracing GPU diverso: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forzare l&#39;uso di Optix su Nvidia Turing o GPU più recenti</li> <li data-preserve-html="true"><code>—force-dxr</code> : forzare l&#39;uso dell&#39;DXR sulle GPU Nvidia Pascal</li> </ul> |
+| <b>Raytracing GPU</b><br>Impostazione predefinita: selezionata | Se selezionata, il raytracing verrà eseguito sulla GPU per [baker compatibili](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).   I seguenti backend Raytracing GPU saranno i predefiniti, a seconda dell’architettura della GPU NVIDIA:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Turing e versioni successive</li> <li data-preserve-html="true"><i>Optix</i>: Pascal e Maxwell</li> </ul>  **Nota:** ulteriori informazioni sui baker basati su GPU sono disponibili nella sezione [Raytracing GPU](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing) della documentazione [Substance Bakers](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/home).  **Suggerimento:** è possibile utilizzare i seguenti *argomenti della riga di comando* quando si avvia l&#39;applicazione per *forzare* l&#39;utilizzo di un back-end di Raytracing GPU diverso: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : forzare l&#39;uso di Optix su Nvidia Turing o GPU più recenti</li> <li data-preserve-html="true"><code>—force-dxr</code> : forzare l&#39;uso dell&#39;DXR sulle GPU Nvidia Pascal</li> </ul> |
 
 ## Libreria
 
