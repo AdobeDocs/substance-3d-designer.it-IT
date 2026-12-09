@@ -1,24 +1,24 @@
 ---
 title: Simmetria
 description: Designer > Substance grafici composizione > Nodi riferimento per Substance grafici composizione > Libreria nodi > Funzione SDF > Operatore > Simmetria
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '182'
-ht-degree: 2%
+source-wordcount: '184'
+ht-degree: 3%
 ---
 
 # Simmetria
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icona Simmetria](./3d-sdf-op-symmetry.png "Simmetria")
 
-<b>In:</b> Funzione SDF > Operatore
+**In:** Funzione SDF > Operatore
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -28,18 +28,16 @@ Capovolge e duplica una forma SDF su un piano speculare, quindi restituisce l&#3
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|  |  |
+| Nome | Descrizione |
 | :--- | :--- |
-| <b>SDF</b> *Virgola mobile* | Forma SDF di input. |
-| <b>Posizione del piano di simmetria</b> *Virgola mobile 3* | Posizione dello spazio mondo del centro del piano dello specchio.<br>Questa posizione è condivisa da tutti i piani speculari se la simmetria è applicata su più assi.<br><br><i>Impostazione predefinita: (0, 0, 0)</i> |
-| <b>Asse mirror</b> *Intero3* | Imposta le assi mirrori desiderate.<br><br>Ad esempio, (1, 0, 0) applicherà la simmetria sull&#39;asse X.<br><br><i>Impostazione predefinita: (1, 0, 0)</i> |
-| <b>Capovolgi asse</b> *Intero3* | Imposta gli assi da capovolgere.<br><br>Ad esempio, (1, 0, 0) capovolgerà la direzione della simmetria sull&#39;asse X.<br><br><i>Impostazione predefinita: (0, 0, 0)</i> |
-| <b>Pre-offset</b> *Virgola mobile 3* | Scostamento sugli assi X, Y e Z applicato alla forma prima di applicare l&#39;operatore di simmetria. |
+| **SDF** *Virgola mobile* | Forma SDF di input. |
+| **Posizione del piano di simmetria** *Virgola mobile 3* | Posizione dello spazio mondo del centro del piano dello specchio.<br>Questa posizione è condivisa da tutti i piani speculari se la simmetria è applicata su più assi.<br><br><i>Impostazione predefinita: (0, 0, 0)</i> |
+| **Asse mirror** *Numero intero3* | Imposta le assi mirrori desiderate.<br><br>Ad esempio, (1, 0, 0) applicherà la simmetria sull&#39;asse X.<br><br><i>Impostazione predefinita: (1, 0, 0)</i> |
+| **Capovolgi asse** *Intero3* | Imposta gli assi da capovolgere.<br><br>Ad esempio, (1, 0, 0) capovolgerà la direzione della simmetria sull&#39;asse X.<br><br><i>Impostazione predefinita: (0, 0, 0)</i> |
+| **Pre-offset** *Virgola mobile 3* | Scostamento sugli assi X, Y e Z applicato alla forma prima di applicare l&#39;operatore di simmetria. |

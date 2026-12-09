@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Mappa sfumatura
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -63,19 +62,16 @@ Questa finestra offre controlli per modificare la sfumatura di riferimento utili
 È possibile aprirlo dalle <b>Proprietà</b> del nodo della Mappa sfumatura nei modi seguenti:
 
 * Fai clic su LMB sul pulsante <b>Editore sfumatura</b>.
-* Fate doppio clic su LMB su un segnaposto nella barra della sfumatura. Il segnaposto su cui si fa clic verrà selezionato automaticamente in Editore sfumatura, per consentirvi di modificarne direttamente i valori.
+* Fate doppio clic su LMB su un segnaposto nella barra della sfumatura. Il segnaposto su cui si fa clic verrà selezionato automaticamente nell’editor sfumatura, per consentirvi di modificarne direttamente i valori.
 
-![Editore sfumatura](gradient-map.resources/image2017-2-17-16-13-5.png "Editore sfumatura")
+![Editore sfumatura](gradient-map.resources/gradient_editor.png "Editore sfumatura")
 
 ### Modifica dei segnaposti delle sfumature
 
 I colori e la loro posizione lungo la sfumatura sono controllati dai segnaposti posizionati lungo la barra della sfumatura.
 
-Ogni segnaposto imposta un colore nella sua posizione lungo la sfumatura.
-
+Ogni segnaposto imposta un colore nella sua posizione lungo la sfumatura.\
 Le parti della sfumatura prima e dopo il primo e l’ultimo segnaposto vengono impostate rispettivamente sui colori di tali segnaposti.
-
-![Editore sfumatura - Vista sfumatura](gradient-map.resources/image2017-2-17-17-27-46.png "Editore sfumatura - Vista sfumatura")
 
 Per modificare i segnaposti sono disponibili i seguenti controlli:
 
@@ -92,7 +88,7 @@ Il nuovo segnaposto verrà impostato sul colore della sfumatura in quella posizi
 </td>
 <td style="border: 0;" valign="top">
 
-![Editore sfumatura - Aggiungi segnaposto](gradient-map.resources/move-pin.gif "Editore sfumatura - Aggiungi segnaposto")
+![Editore sfumatura - Aggiungi segnaposto](gradient-map.resources/insertpin.gif "Editore sfumatura - Aggiungi segnaposto")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ Tenete premuto LMB e trascinate i segnaposti selezionati lungo la barra della sf
 
 È inoltre possibile impostare la posizione di un segnaposto con un valore numerico selezionandolo e utilizzando il parametro <b>Posizione</b>. La posizione è un valore nell&#39;intervallo [0;1] in cui 0 rappresenta l&#39;inizio del gradiente e 1 la sua fine.
 
-![Editore sfumatura - Parametro posizione Segnaposto](gradient-map.resources/image2015-8-27-13-56-2.png "Editore sfumatura - Parametro posizione Segnaposto")
+![Editore sfumatura - Parametro posizione Segnaposto](gradient-map.resources/pinposition.png "Editore sfumatura - Parametro posizione Segnaposto")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Editore sfumatura - Sposta segnaposto](gradient-map.resources/movepin2.gif "Editore sfumatura - Sposta segnaposto")
+![Editore sfumatura - Sposta segnaposto](gradient-map.resources/movepin.gif "Editore sfumatura - Sposta segnaposto")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ Riflette le posizioni dei segnaposti selezionati sulla sfumatura.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editore sfumatura: inverti posizioni](gradient-map.resources/invert.gif "Editore sfumatura: inverti posizioni")
+![Editore sfumatura - Inverti posizioni](gradient-map.resources/invert.gif "Editore sfumatura - Inverti posizioni")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ Rimuove tutti i segnaposti dalla barra della sfumatura.
 </td>
 <td style="border: 0;" valign="top">
 
-![Editore sfumatura - Cancella tutto](gradient-map.resources/remove.gif "Editore sfumatura - Cancella tutto")
+![Editore sfumatura - Cancella tutto](gradient-map.resources/clearall.gif "Editore sfumatura - Cancella tutto")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ Questo pulsante desatura i colori impostati sui segnaposti selezionati.
 ### Modalità di interpolazione
 
 Una volta impostati i segnaposti, puoi controllare la transizione dei colori da un segnaposto all’altro utilizzando le modalità di interpolazione disponibili:
+
+![Editore sfumatura - Modalità di interpolazione](gradient-map.resources/interpolationmodes.gif "Editore sfumatura - Modalità di interpolazione")
 
 +++Lineare
 Modalità di interpolazione predefinita: applica una semplice interpolazione lineare tra ciascun segnaposto, in modo che la sfumatura avanzi in modo uniforme.
@@ -215,9 +213,9 @@ In questo modo si ottengono passaggi graduali tra i colori e sulla sfumatura son
 
 +++
 
-### selettore colore
+### Selettore colore
 
-![Editore sfumatura - Selettore colore](gradient-map.resources/image2017-2-17-18-21-29.png "Editore sfumatura - Selettore colore")
+![Editore sfumatura - Selettore colore](gradient-map.resources/colorpicker.png "Editore sfumatura - Selettore colore")
 
 Il Selettore colore consente di impostare un colore in diversi modi:
 
@@ -251,7 +249,7 @@ Il Selettore colore consente di impostare un colore in diversi modi:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Selettore colore - Cursori RGB, HSV e Alpha](gradient-map.resources/image2017-2-17-18-31-41.png "Selettore colore - Cursori RGB, HSV e Alpha")
+  ![Selettore colore - Cursori RGB, HSV e Alpha](gradient-map.resources/sliders.png "Selettore colore - Cursori RGB, HSV e Alpha")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ Nella metà inferiore viene visualizzato il colore utilizzato in precedenza. Fat
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Selettore colore - Ripristina colore](gradient-map.resources/image2015-8-27-14-40-39.png "Selettore colore - Ripristina colore")
+![Selettore colore - Ripristina colore](gradient-map.resources/revertcolor.png "Selettore colore - Ripristina colore")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ Inoltre, sotto la miniatura a colori, sono disponibili come pulsanti le seguenti
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Selettore colore - Pulsanti](gradient-map.resources/invert2.gif "Selettore colore - Pulsanti")
+![Selettore colore - Pulsanti](gradient-map.resources/colorthumb_buttons.gif "Selettore colore - Pulsanti")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ Inoltre, sotto la miniatura a colori, sono disponibili come pulsanti le seguenti
 
 Il contagocce Sfumatura è una delle funzioni più utili offerte da questo nodo, in quanto potete creare sfumature complesse disegnando una linea su un&#39;immagine di riferimento.
 
-![Editore sfumatura - Selettore sfumatura](gradient-map.resources/pickgradient.gif "Editore sfumatura - Selettore sfumatura")
+![Editore sfumatura - Selettore sfumatura](gradient-map.resources/gradient_eyedropper.gif "Editore sfumatura - Selettore sfumatura")
 
 Il cursore <b>Precisione</b> ti aiuterà a regolare la sfumatura appena creata aumentando o diminuendo il numero di tasti: più bassi sono i valori, più precisa sarà la sfumatura a corrispondere ai valori selezionati.
 

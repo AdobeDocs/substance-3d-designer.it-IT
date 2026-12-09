@@ -1,22 +1,20 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
-breadcrumb-title: ''
-description: Utilizzare il nodo Anteprima percorsi per visualizzare i dati dei percorsi nella vista 2D per il debug e la verifica.
+breadcrumb-title: ""
+description: Utilizzare il nodo di anteprima Percorsi per visualizzare i dati dei percorsi nel Vista 2D per il debug e la verifica.
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Anteprima tracciati
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 2%
-
 ---
-
 
 # Anteprima tracciati
 
@@ -58,7 +56,7 @@ Otterrai un risultato simile all&#39;output <b>Anteprima</b> di [Maschera nei tr
 |:---|:---|
 | <b>Mostra angoli</b> <i>Booleano</i> | Visualizza un quadratino su ciascun vertice contrassegnato come angolo (fusione additiva). |
 | <b>Mostra vertici</b> <i>Booleano</i> | Visualizza una forma circolare su ciascun vertice (fusione additiva). Gli angoli vengono ancora visualizzati come quadrati. |
-| <b>Thickness segmenti (px)</b> <i>Mobile</i> | Regola il thickness di segmenti sottoposti a rendering in pixel. |
+| <b>Thickness segmenti (px)</b> <i>Virgola mobile</i> | Regola il thickness di segmenti sottoposti a rendering in pixel. |
 
 ## Esempi
 

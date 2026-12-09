@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Esposizione di un parametro
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
@@ -20,7 +20,7 @@ ht-degree: 4%
 
 L’esposizione dei parametri è uno degli strumenti più potenti ed è fondamentale per aprire i tuoi grafici ad altre applicazioni quali Substance 3D Painter, Substance 3D Sampler e Substance Integrazioni for Maya e 3DS Max.
 
-Questa pagina spiega tutti i concetti necessari per iniziare a esporre. Prima di continuare su questa pagina, ti consigliamo di [sapere cos&#39;è un&#39;istanza di Graph](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md). È inoltre utile conoscere[la differenza tra Publish ed Exporting, nonché i tipi di file interessati.](../../../getting-started/overview/overview.md)
+Questa pagina spiega tutti i concetti necessari per iniziare a esporre. Prima di continuare su questa pagina, ti consigliamo di [sapere cos&#39;è un&#39;istanza di Graph](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md). È inoltre utile conoscere[la differenza tra Publish ed Exporting, nonché i tipi di file interessati.](../../../before-you-start/overview/overview.md)
 
 ![Esposizione dei parametri semplificata](exposing-a-parameter.resources/parameters-5.png "Esposizione dei parametri semplificata")
 
@@ -102,7 +102,7 @@ Ci sono alcune limitazioni legate all&#39;esposizione dei parametri, come elenca
 | --- | --- |
 | [Gradient Ramp](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [Curve Editor](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [Font](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [Istogramma Livelli](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | Richiedi widget che non sono disponibili per i parametri creati dall&#39;utente. |
 
-Un&#39;altra limitazione significativa è correlata a [parametri statici](../../../glossary/glossary.md). Non è possibile modificare queste impostazioni in una [risorsa Substance 3D pubblicata (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+Un&#39;altra limitazione significativa è correlata a [parametri statici](../../../learning-tutorials/essentials/glossary/glossary.md#s). Non è possibile modificare queste impostazioni in una [risorsa Substance 3D pubblicata (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
 
 I parametri statici, a differenza dei parametri dinamici, *non possono essere modificati al volo* dopo che il grafico è stato *elaborato*, ovvero elaborato per eseguire l&#39;algoritmo in modo rapido ed efficiente. La cottura avviene in Designer ogni volta che il grafico viene *modificato* o *pubblicato*.
 

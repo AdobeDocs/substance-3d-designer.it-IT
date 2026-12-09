@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Potete creare il nodo da zero o rilasciando un file SVG nella vista Grafico.
 |  |  |
 | --- | --- |
 | <b>Metodo colore</b> *Booleano* | Determina il tipo di output del nodo da restituire a colori o in scala di grigio. |
-| <b>Colore di sfondo</b> *Colore/Scala di grigi* | Imposta il colore di sfondo dell&#39;immagine di output da utilizzare nelle aree non coperte da una forma vettoriale.   *È sottoposto a override dall&#39;input &#39;[Background](#inputs)&#39; quando l&#39;input è connesso.* |
+| <b>Colore di sfondo</b> *Colore/Scala di grigi* | Imposta il colore di sfondo dell&#39;immagine di output da utilizzare nelle aree non coperte da una forma vettoriale.   *È sottoposto a override dall&#39;input &#39;[Background](#input-connectors)&#39; quando l&#39;input è connesso.* |
 | <b>Percorso risorsa PKG</b> *Stringa* | Percorso della risorsa [SVG](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) a cui fa riferimento il nodo.   Si consiglia di non digitare manualmente ma di copiare una risorsa dall&#39;elenco delle cartelle e incollarla nel campo di testo del parametro oppure di trascinare una risorsa bitmap direttamente da [Esplora risorse](../../../../interface/the-explorer-window/the-explorer-window.md) nel nodo SVG del grafico. |
 
 ## Strumenti di modifica vettoriale

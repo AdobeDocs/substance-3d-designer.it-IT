@@ -1,24 +1,24 @@
 ---
 title: Imposta materiale
 description: Impostate il colore di base, la ruvidità e la metallizzazione del materiale di una scena SDF.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '111'
-ht-degree: 5%
+source-wordcount: '113'
+ht-degree: 7%
 ---
 
 # Imposta materiale
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Imposta icona materiale](set-material.png "Imposta materiale")
 
 <b>Ingresso:</b> Funzione 3D > Materiale
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -32,13 +32,13 @@ Questi valori possono quindi essere recuperati per tutte le forme SDF suddivise 
 
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|                            |                                  |
+| Nome | Descrizione |
 |----------------------------|----------------------------------|
-| <b>Scena SDF</b> *Virgola mobile* | Scena SDF di input. |
-| <b>Colore di base</b> *Virgola mobile 3* | Il valore del colore di base di RGB da impostare. |
-| <b>Metallicità</b> *Virgola mobile* | Valore di metallizzazione da impostare. |
-| <b>Rugosità</b> *Virgola mobile* | Valore di rugosità da impostare. |
+| **Scena SDF** *Virgola mobile* | Scena SDF di input. |
+| **Colore di base** *Virgola mobile 3* | Il valore del colore di base di RGB da impostare. |
+| **Metallicità** *Virgola mobile* | Valore di metallizzazione da impostare. |
+| **Rugosità** *Virgola mobile* | Valore di rugosità da impostare. |

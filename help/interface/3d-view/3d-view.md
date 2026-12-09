@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Visualizzazione 3D
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
-source-wordcount: '3549'
+source-wordcount: '3559'
 ht-degree: 1%
 ---
 
@@ -22,7 +22,7 @@ Il vista 3D consente di visualizzare e comprendere i materiali con trame persona
 
 La vista 3D fornisce anche due metodi principali per il rendering dei materiali nelle scene 3D:
 * Visualizzazione rapida in tempo reale con i moduli di rendering **Rasterizer** e **OpenGL**
-* Rendering con ray tracing di alta qualità con renderer **Pathtracer GPU**
+* Rendering con ray tracing di alta qualità con **tracciamento del percorso GPU**
 
 Ulteriori informazioni qui: [moduli di rendering 3D](3d-renderers/3d-renderers.md)
 
@@ -78,7 +78,7 @@ Potete interagire con le trame direttamente nella finestra della vista:
 
 <b>Premete F per concentrarvi su una trama selezionata</b>. Mettendo a fuoco una trama, la videocamera si sposta per creare un fotogramma e muoversi attorno ad essa.
 
-<b>Fare clic su RMB mentre è selezionata una trama</b> per accedere alle sue [azioni materiali](#material-actions) in un menu di scelta rapida.
+<b>Fare clic su RMB mentre è selezionata una trama</b> per accedere alle relative azioni materiali in un menu di scelta rapida.
 
 <b>Premere Esc per deselezionare.</b> Non è necessario che il cursore si trovi sulla trama.
 
@@ -157,13 +157,13 @@ Potete visualizzare qualsiasi singolo output grafico espandendo la risorsa grafi
 Designer offre una dozzina di trame predefinite. Queste trame hanno coordinate UV uniformi e utilizzabili e servono la maggior parte degli scenari per texture Affiancamenti. È anche possibile importare e visualizzare le proprie trame 3D.\
 Scegliete una delle trame predefinite dal menu a discesa <b>Scena</b> nella barra superiore.
 
-Per le scene 3D personalizzate, consulta la sezione [Utilizzo delle scene 3D](../../working-with-3d-scenes/working-with-3d-scenes.md).
+Per le scene 3D personalizzate, consulta la sezione [Utilizzo delle scene 3D](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Modifica delle proprietà dei materiali](3d-view.resources/3d-materials.gif "Modifica delle proprietà dei materiali")
 
 ## Modifica proprietà shader
 
-In Designer sono disponibili alcuni [shader](../../glossary/glossary.md) diversi per impostazione predefinita e ogni shader ha opzioni che vanno oltre i semplici canali di texture. Possono essere configurati singolarmente.
+In Designer sono disponibili alcuni [shader](../../learning-tutorials/essentials/glossary/glossary.md#s) diversi per impostazione predefinita e ogni shader ha opzioni che vanno oltre i semplici canali di texture. Possono essere configurati singolarmente.
 
 Tieni presente che gli ombreggiatori differiscono tra i [moduli di rendering 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) di Designer e che al passaggio di un modulo di rendering verranno mantenute solo le impostazioni contrassegnate con un&#39;etichetta &quot;Comune&quot;.
 
@@ -180,14 +180,14 @@ Gli ombreggiatori possono essere ripristinati mediante le azioni &quot;Ripristin
 > La tassellatura di una trama può essere regolata utilizzando il parametro **Fattore di tassellatura** nella finestra a comparsa [Spostamento](displacement/displacement.md#tessellation).
 > La proprietà specifica controllata da tale parametro varia in base al modulo di rendering 3D corrente:
 > 
-> * **Rasterizzatore/Pathtracer GPU:** proprietà per oggetto denominata **Livello di perfezionamento**. Selezionare un oggetto `Mesh` nell&#39;[Visualizzatore scene](scene-browser/scene-browser.md) per visualizzarne le proprietà e modificarne direttamente le impostazioni.
+> * **Tracciatore percorso rasterizzatore/GPU:** proprietà per oggetto denominata **Livello di perfezionamento**. Selezionare un oggetto `Mesh` nell&#39;[Visualizzatore scene](scene-browser/scene-browser.md) per visualizzarne le proprietà e modificarne direttamente le impostazioni.
 > * **OpenGL:** proprietà per materiale denominata **Fattore di tassellatura**. Vai alle [proprietà dei materiali](#change-shader-properties) per modificarle direttamente.
 
 ![Esportazione della scena](3d-view.resources/3d-view-export-scene.gif "Esportazione della scena")
 
 ## Esporta scena
 
-Informazioni sull&#39;esportazione di scene 3D in [questa pagina](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Informazioni sull&#39;esportazione di scene 3D in [questa pagina](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Esportare trame tassellate (solo per il modulo di rendering OpenGL)
 
@@ -220,7 +220,7 @@ Per esportare la trama di vista 3D, vai a <b>Scena > Esporta trama tassellata...
 >
 > **TDR (solo Windows)**
 > 
-> Per questa funzione è necessario che <b>Rilevamento e ripristino del timeout</b> corrisponda ai valori consigliati nella [pagina](https://experienceleague.adobe.com/it/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) della documentazione, come indicato nei [Requisiti tecnici](../../getting-started/system-requirements/system-requirements.md) di Designer.
+> Per questa funzione è necessario che <b>Rilevamento e ripristino del timeout</b> corrisponda ai valori consigliati nella [pagina](https://experienceleague.adobe.com/it/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) della documentazione, come indicato nei [Requisiti tecnici](../../before-you-start/system-requirements/system-requirements.md) di Designer.
 
 ## Barra dei menu
 
@@ -269,18 +269,18 @@ Il menu <b>Scena</b> riguarda la geometria (risorsa 3D) visualizzata e gli stati
 
 <b>Crea risorsa 3D dalla scena corrente...:</b> Crea una nuova [risorsa scena 3D](../../resources/3d-scene-resource/3d-scene-resource.md) in un pacchetto esterno alla scena corrente.
 
-<b>Carica file di stato...: </b>Carica un [file di stato scena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvato esternamente (\*.sbsscn). Non sostituisce la trama 3D, carica solo le impostazioni per il modulo di rendering 3D, la videocamera e le luci.
+<b>Carica file di stato...: </b>Carica un [file di stato scena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) salvato esternamente (\*.sbsscn). Non sostituisce la trama 3D, carica solo le impostazioni per il modulo di rendering 3D, la videocamera e le luci.
 
-<b>Carica file di stato con trama...:</b> Carica un [file di stato scena](../../working-with-3d-scenes/working-with-3d-scenes.md) salvato esternamente (\*.sbsscn). Carica le impostazioni per il modulo di rendering 3D, la videocamera, le luci e la scena 3D di riferimento. .
+<b>Carica file di stato con trama...:</b> Carica un [file di stato scena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) salvato esternamente (\*.sbsscn). Carica le impostazioni per il modulo di rendering 3D, la videocamera, le luci e la scena 3D di riferimento. .
 
-<b>Salva file di stato...: </b>Salva lo stato corrente della vista 3D in un [file di stato della scena](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Salva file di stato...: </b>Salva lo stato corrente della vista 3D in un [file di stato della scena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Salva stato corrente come predefinito: </b>Imposta lo stato corrente della vista 3D come [file di stato della scena](../../working-with-3d-scenes/working-with-3d-scenes.md) da utilizzare per impostazione predefinita durante la creazione di nuove viste 3D. Questo file viene caricato ogni volta che la vista 3D viene ripristinata o inizializzata e può essere impostato nelle [impostazioni del progetto](../../interface/preferences-window/project-settings/project-settings.md).
+<b>Salva stato corrente come predefinito: </b>Imposta lo stato corrente della vista 3D come [file di stato della scena](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) da utilizzare per impostazione predefinita durante la creazione di nuove viste 3D. Questo file viene caricato ogni volta che la vista 3D viene ripristinata o inizializzata e può essere impostato nelle [impostazioni del progetto](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Esporta scena:</b> *(Solo per i renderer con rasterizzatore e Pathtracer GPU)* Esporta la scena corrente come [scena appiattita](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), in cui viene scritta solo la scena del risultato e vengono persi eventuali riferimenti alla scena originale. Il contenuto della scena esportata dipende dalle funzioni supportate dal formato di esportazione selezionato.\
+<b>Esporta scena:</b> *(Solo per i moduli di rendering di Rasterizer/GPU path tracer)* Esporta la scena corrente come [scena con un unico livello](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), in cui viene scritta solo la scena del risultato e vengono persi eventuali riferimenti alla scena originale. Il contenuto della scena esportata dipende dalle funzioni supportate dal formato di esportazione selezionato.\
 Formati disponibili: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Esporta scena con livelli:</b> *(solo per rendering di rasterizzatori/Pathtracer GPU)*Esporta la scena corrente come [scena con livelli](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), in cui tutte le modifiche alla scena originale vengono salvate in file separati in un flusso di lavoro non distruttivo. Questa opzione è disponibile solo per i formati di file USD.\
+<b>Esporta scena con livelli:</b> *(solo per i moduli di rendering di Rasterizer/GPU path tracer)*Esporta la scena corrente come [scena a più livelli](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), in cui tutte le modifiche alla scena originale vengono salvate in file separati in un flusso di lavoro non distruttivo. Questa opzione è disponibile solo per i formati di file USD.\
 I formati disponibili sono: USDC, USD, USDA.
 
 <b>Esporta geometria tassellata:</b> *(solo per il modulo di rendering OpenGL)* Esporta la scena corrente con tassellatura come geometria non elaborata, consultate la sezione Esporta scena.
@@ -300,19 +300,19 @@ Il menu Materiali presenta un elenco di tutti i materiali assegnati a una trama 
 
 <b>Modifica</b> - Modificare le impostazioni del materiale corrente nella finestra Proprietà.
 
-<b>Elenco shader</b> - Tutti i [shader](../../glossary/glossary.md) disponibili per il [modulo di rendering 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) corrente.
+<b>Elenco shader</b> - Tutti i [shader](../../learning-tutorials/essentials/glossary/glossary.md#s) disponibili per il [modulo di rendering 3D](../../interface/3d-view/3d-renderers/3d-renderers.md) corrente.
 
 <b>Carica definizione...: </b>(solo per il modulo di rendering OpenGL) Consente di caricare [shader GLSLFX personalizzato.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) Lo shader viene aggiunto all’elenco precedente.
 
-<b>Reimposta parametri comuni:</b> Reimposta tutti i parametri comuni tra gli shader. Ad esempio, quando si passa dal modulo di rendering Rasterizzatore/Pathtracer GPU a quello OpenGL, vengono riportati diversi valori di parametro nell&#39;[Adobe Standard Material](https://experienceleague.adobe.com/it/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
+<b>Reimposta parametri comuni:</b> Reimposta tutti i parametri comuni tra gli shader. Ad esempio, quando si passa dal tracciatore del percorso Rasterizer/GPU al rendering OpenGL e viceversa, vengono riportati diversi valori di parametro nell&#39;[Adobe Standard Material](https://experienceleague.adobe.com/it/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
 <b>Rinomina:</b> Modificare l&#39;etichetta per questo materiale.
 
 <b>Ripristina materiale:</b> ripristina tutti i parametri di shader sui valori predefiniti. Se le texture sono collegate a uno qualsiasi dei campionatori dello shader, vengono scollegate.
 
-<b>Ripristina lo stato della scena per il materiale: </b>*(solo per i moduli di rendering Rasterizzatore e Pathtracer GPU)* Ripristina tutte le proprietà di [materiali sostituiti](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) ai valori originali della scena, inclusa l&#39;eventuale texture originale.
+<b>Ripristina il materiale allo stato della scena: </b>*(solo per i moduli di rendering di Rasterizer/GPU path tracer)* Ripristina tutte le proprietà di [materiali sostituiti](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) ai valori originali della scena, inclusa l&#39;eventuale texture originale.
 
-<b>Aggiungi: </b>Aggiunge un nuovo materiale all&#39;elenco. Non viene utilizzato per impostazione predefinita e potrebbe essere [connesso a un materiale della scena](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) utilizzando il [browser della scena](../../interface/3d-view/scene-browser/scene-browser.md).
+<b>Aggiungi: </b>Aggiunge un nuovo materiale all&#39;elenco. Non viene utilizzato per impostazione predefinita e potrebbe essere [connesso a un materiale della scena](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) utilizzando il [browser della scena](../../interface/3d-view/scene-browser/scene-browser.md).
 
 +++
 
@@ -382,7 +382,7 @@ Il menu di visualizzazione consente di attivare/disattivare le modalità di visu
 
 <b>Tempo di rendering:</b> tempo necessario per calcolare un campione per l&#39;intera immagine.
 
-<b>Campioni:</b> la quantità di campioni di pixel calcolati per l&#39;anti-alias di accumulo (rasterizzatore) o il tracciamento dei percorsi (tracciatore dei percorsi GPU).
+<b>Campioni:</b> la quantità di campioni di pixel calcolati per l&#39;anti-alias di accumulo (rasterizzatore) o il tracciamento del percorso (tracciatore del percorso GPU).
 
 <b>Eliminazione sfondo:</b> disattivando questa opzione è possibile visualizzare una trama da *entrambi i lati*. L’opzione funziona in combinazione con Wireframi
 
@@ -477,7 +477,7 @@ Visualizza le impostazioni del modulo di rendering corrente nel dock [Proprietà
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width="24" /> <b>Abilita Tracciatore</b>
 
-Attiva/disattiva la selezione del modulo di rendering [Pathtracer GPU](3d-renderers/3d-renderers.md#gpu-pathtracer).
+Attiva/disattiva la selezione del modulo di rendering [Tracciamento percorso GPU](3d-renderers/3d-renderers.md#gpu-path-tracer).
 
 <br>
 
@@ -489,7 +489,7 @@ Attiva/disattiva il rendering delle ombre in tempo reale nel modulo di rendering
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width="24" /> <b>Abilita piano terreno</b>
 
-Attiva/disattiva il rendering del piano terreno nei moduli di rendering [Rasterizzatore](3d-renderers/3d-renderers.md#rasterizer) e [Pathtracer GPU](3d-renderers/3d-renderers.md#gpu-pathtracer).
+Attiva/disattiva il rendering del piano terreno nei moduli di rendering [Rasterizzatore](3d-renderers/3d-renderers.md#rasterizer) e [Tracciamento percorso GPU](3d-renderers/3d-renderers.md#gpu-path-tracer).
 
 <br>
 
@@ -560,10 +560,10 @@ Per impostazione predefinita, la barra degli strumenti <b>Visualizzazione</b>, d
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p>È possibile visualizzare <a href="../../glossary/glossary.md#aov">AOV</a> diversi utilizzando il pulsante <img src="./3d-view.resources/aov/aov-icon.png" alt="Icona AOV rendering 3D" style="padding-left: 5px; padding-right: 5px" /> <b>AOV di rendering 3D</b>.</p>
+            <p>È possibile visualizzare <a href="../../learning-tutorials/essentials/glossary/glossary.md#a">AOV</a> diversi utilizzando il pulsante <img src="./3d-view.resources/aov/aov-icon.png" alt="Icona AOV rendering 3D" style="padding-left: 5px; padding-right: 5px" /> <b>AOV di rendering 3D</b>.</p>
             <p>I file AOV consentono di ispezionare separatamente le informazioni sulla trama e sul materiale per il lavoro mirato e il debug.</p>
             <p>Alcuni valori AOV includono <i>valori HDR</i> che sono bloccati a 1 (bianco puro) o 0 (nero puro) nella finestra della vista.<br>Per ispezionare l'intero intervallo di valori, è possibile esportare un rendering 3D dell'AOV in un formato di file di immagine che supporti i valori HDR, ad esempio <code>.exr</code>.<br>Utilizzare l'opzione di menu <code>Camera > Save render...</code> per esportare l'AOV corrente.</p>
-            <p><i>Nota:</i> gli AOV sono disponibili solo quando si utilizzano il rasterizzatore e i <a href="./3d-renderers/3d-renderers.md">moduli di rendering 3D</a> del Pathtracer GPU.</p>
+            <p><i>Nota:</i> gli AOV sono disponibili solo quando si utilizzano il rasterizzatore e il tracciatore del percorso GPU <a href="./3d-renderers/3d-renderers.md">renderer 3D</a>.</p>
         </td>
         <td style="width: 33%; border: 0">
             <img src="3d-view.resources/aov/aov-composited.jpg" alt="AOV di rendering 3D composti" />

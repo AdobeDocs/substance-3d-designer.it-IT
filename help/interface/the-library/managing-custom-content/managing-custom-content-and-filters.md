@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Scopri come gestire contenuti e filtri personalizzati nella Libreria di Substance 3D Designer per l'accesso alle risorse organizzate.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Gestione di contenuti e filtri personalizzati
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # Gestione di contenuti e filtri personalizzati
 
@@ -42,7 +40,7 @@ Ciò significa che con uno o più file di Project è possibile impostare le cart
 
 ## Attributi del grafico
 
-I grafici contenuti nei file [SBS](../../../getting-started/overview/overview.md) e [SBSAR](../../../getting-started/overview/overview.md) possono essere *filtrati e cercati* nella libreria utilizzando il set di dati nella sezione [Attributi](../../../compositing-graphs/graph-parameters/graph-parameters.md) delle proprietà del grafico. Alcuni di questi attributi possono essere impostati anche su altri [tipi di risorse](../../../resources/resources.md).
+I grafici contenuti nei file [SBS](../../../before-you-start/overview/overview.md) e [SBSAR](../../../before-you-start/overview/overview.md) possono essere *filtrati e cercati* nella libreria utilizzando il set di dati nella sezione [Attributi](../../../compositing-graphs/graph-parameters/graph-parameters.md) delle proprietà del grafico. Alcuni di questi attributi possono essere impostati anche su altri [tipi di risorse](../../../resources/resources.md).
 
 ## Filtri e cartelle personalizzati
 
@@ -97,8 +95,8 @@ Per poter utilizzare i filtri di **Filtri**, in genere è necessario configurare
 
 * La regola generale per la libreria predefinita è <b>Folder</b> elencata nell&#39;attributo <b>Category</b>, mentre il nome <b>Filter</b> è determinato dall&#39;attributo <b>Tag</b>
 * Non creare nodi personalizzati che si mescolano con la libreria predefinita, a meno che non lo desideri *esplicitamente*. I nodi *verranno* visualizzati nei filtri predefiniti se corrispondono, quindi sarà necessario utilizzare un *diverso sistema di assegnazione/denominazione* per evitare che ciò si verifichi
-* Utilizza gli identificatori *univoci*, *per progetto*. Possono essere inserite ovunque desiderate (ad esempio <b>Descrizione</b>, <b>Categoria</b> o <b>Dati utente</b>), a condizione di essere *coerenti* tra tutti i progetti. Ciò semplifica notevolmente la ricerca e il filtraggio del contenuto *per progetto*
-* Utilizzare l&#39;attributo <b>Author</b> per tenere traccia della persona inizialmente responsabile del contenuto, senza dover scorrere i record del controllo della versione
+* Utilizza *identificatori univoci*, *per progetto*. Possono essere inserite ovunque desiderate (ad esempio <b>Descrizione</b>, <b>Categoria</b> o <b>Dati utente</b>), a condizione di essere *coerenti* tra tutti i progetti. Ciò semplifica notevolmente la ricerca e il filtraggio del contenuto *per progetto*
+* Utilizza l&#39;attributo <b>Autore</b> per tenere traccia della persona inizialmente responsabile del contenuto, senza dover scorrere i record del Controllo versione
 * Un modo efficace di creare <b>icone</b> consiste nell&#39;utilizzare l&#39;opzione <b>Genera</b> dell&#39;attributo grafico [Icona](../../../compositing-graphs/graph-parameters/graph-parameters.md) oppure creare un grafico [modello](../../../interface/preferences-window/project-settings/project-settings.md) per la generazione. In questo modo puoi garantire coerenza e risparmiare il lavoro sulla creazione. Tutte le icone di libreria predefinite sono state create in Designer in questo modo.
 
 ### Gestione di contenuti di ambito variabile

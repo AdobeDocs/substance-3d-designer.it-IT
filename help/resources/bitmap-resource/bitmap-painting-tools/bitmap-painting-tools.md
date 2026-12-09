@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Usate gli strumenti di pittura bitmap in Substance 3D Designer per creare pitture direttamente sulle risorse bitmap per la modifica delle texture.
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Strumenti di pittura Bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # Strumenti di pittura Bitmap
 
@@ -28,7 +26,7 @@ Questa pagina descrive gli strumenti di pittura disponibili nel pannello [vista 
 
 Il pannello [vista 2D](../../../interface/2d-view/2d-view.md) offre strumenti di base per la pittura delle bitmap che consentono di creare o modificare le immagini *manualmente* direttamente nell&#39;applicazione. Questi strumenti sono particolarmente utili, ad esempio, per colorare rapidamente *maschere*.
 
-Gli strumenti supportano l&#39;input penna, inclusa la *pressione della penna*. Per sfruttare le visualizzazioni a penna, puoi [disancorare](../../../interface/customizing-your-wor/customizing-your-workspace.md) il pannello [Visualizzazione 2D](../../../interface/2d-view/2d-view.md), quindi posizionarlo e ridimensionarlo in qualsiasi configurazione più adatta per la pittura.
+Gli strumenti supportano l&#39;input penna, inclusa la *pressione della penna*. Per sfruttare le visualizzazioni a penna, puoi [disancorare](../../../interface/customizing-your-wor/customizing-your-workspace.md) il pannello [Vista 2D](../../../interface/2d-view/2d-view.md), quindi posizionarlo e ridimensionarlo in qualsiasi configurazione più adatta per la pittura.
 
 Le modifiche possono essere *annullate singolarmente* e tutte le altre funzioni del pannello vista 2D sono ancora *disponibili* mentre modificate l&#39;immagine, ad esempio il pannello [Istogramma](../../../interface/2d-view/2d-view.md), [Visualizzazione affiancata](../../../interface/2d-view/2d-view.md) e [Immagine di sfondo](../../../interface/2d-view/2d-view.md).
 
@@ -50,7 +48,7 @@ Gli strumenti di pittura verranno attivati automaticamente nel pannello [Vista 2
 
 * La bitmap è una risorsa [nuova o importata](../../../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
 * La bitmap ha una precisione di *8 bit*
-* La bitmap viene visualizzata nel pannello [Visualizzazione 2D](../../../interface/2d-view/2d-view.md)
+* La bitmap viene visualizzata nel pannello [Vista 2D](../../../interface/2d-view/2d-view.md)
 
 È possibile creare *nuove* bitmap nei modi seguenti:
 
@@ -69,13 +67,13 @@ Verrà aperta la finestra <b>Nuova bitmap</b>, che consente di impostare il *nom
 
 ## Barre degli strumenti
 
-Gli strumenti e le opzioni di pittura sono disposti in *barre degli strumenti* all&#39;interno del pannello [vista 2D](../../../interface/2d-view/2d-view.md). Queste barre degli strumenti possono essere riposizionate su *qualsiasi lato* del pannello o come *barra degli strumenti mobile*, facendo clic e tenendo premuto <b>LMB</b> sulla relativa *maniglia*, visualizzata come tripla riga, quindi rilasciando <b>LMB</b> nella posizione desiderata.
+Gli strumenti e le opzioni di pittura sono disposti in *barre degli strumenti* nel pannello [Vista 2D](../../../interface/2d-view/2d-view.md). Queste barre degli strumenti possono essere riposizionate su *qualsiasi lato* del pannello o come *barra degli strumenti mobile*, facendo clic e tenendo premuto <b>LMB</b> sulla relativa *maniglia*, visualizzata come tripla riga, quindi rilasciando <b>LMB</b> nella posizione desiderata.
 
-Quando sono attivati gli strumenti di disegno, vengono visualizzate due barre degli strumenti: la [barra degli strumenti di selezione degli strumenti](#bitmappaintingtools-toolselectiontoolbar) e la barra degli strumenti Opzioni degli strumenti, descritte di seguito.
+Quando sono attivati gli strumenti di disegno, vengono visualizzate due barre degli strumenti: la [barra degli strumenti di selezione degli strumenti](#tool-selection-toolbar) e la barra degli strumenti Opzioni degli strumenti, descritte di seguito.
 
 ## Barra degli strumenti Selezione strumenti
 
-Gli strumenti di pittura si trovano nella **barra degli strumenti di selezione degli strumenti**, che per impostazione predefinita si trova sul *lato sinistro* del pannello [vista 2D](../../../interface/2d-view/2d-view.md). Le scelte rapide da tastiera consentono di accedere rapidamente a questi strumenti e sono contrassegnate di seguito tra parentesi dopo il nome dello strumento/funzione:
+Gli strumenti di pittura si trovano nella **barra degli strumenti di selezione degli strumenti**, che per impostazione predefinita si trova sul *lato sinistro* del pannello [Vista 2D](../../../interface/2d-view/2d-view.md). Le scelte rapide da tastiera consentono di accedere rapidamente a questi strumenti e sono contrassegnate di seguito tra parentesi dopo il nome dello strumento/funzione:
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-secondary.png) <b>Selezione colore</b> <b>miniature:</b> Consente di definire un colore *primario* e *secondario*. Fate clic su una di queste miniature per visualizzare la finestra <b>Editor colori</b> e definire un colore. Gli strumenti utilizzeranno il colore *primario*. I colori primario e secondario possono essere *scambiati* (<b>X</b>) in qualsiasi momento
 
@@ -89,7 +87,7 @@ Gli strumenti di pittura si trovano nella **barra degli strumenti di selezione d
 
 ## Barra degli strumenti Opzioni
 
-Le opzioni per gli strumenti disponibili nella [barra degli strumenti di selezione degli strumenti](#bitmappaintingtools-toolselectiontoolbar) si trovano nella barra degli strumenti Opzioni strumenti, che per impostazione predefinita si trova sul *lato superiore* del pannello [Visualizzazione 2D](../../../interface/2d-view/2d-view.md).
+Le opzioni per gli strumenti disponibili nella [barra degli strumenti di selezione degli strumenti](#tool-selection-toolbar) si trovano nella barra degli strumenti Opzioni strumenti, che per impostazione predefinita si trova sul *lato superiore* del pannello [Vista 2D](../../../interface/2d-view/2d-view.md).
 
 <table>
 <tr style="border: 0;">

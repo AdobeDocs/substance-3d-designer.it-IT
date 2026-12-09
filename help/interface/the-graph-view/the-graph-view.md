@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Vista Grafico
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 4b938349fed501f5f6b3e3a70a1006519749e4e1
+source-git-commit: a4c2e2345b8c0a83ad95ebf3a88dedb2867e878c
 workflow-type: tm+mt
-source-wordcount: '3558'
+source-wordcount: '3778'
 ht-degree: 0%
 ---
 
@@ -28,13 +28,19 @@ La vista grafico viene utilizzata per tutti i tipi di grafico, ma differisce leg
 
 Per spostarsi all’interno del grafico è possibile effettuare le seguenti operazioni:
 
-* <b>Panning:</b> MB/Ctrl+RMB
-* <b>Zoom:</b> rotellina del mouse / Alt + RMB
++++ Panning
 
-Utilizzo di un trackpad (solo macOS)
+Usa <b>MMB / Ctrl+RMB</b> per visualizzare la vista del grafico. Su un trackpad (solo macOS), utilizza <b>Scorrimento con due dita</b>.
 
-* <b>Panning: </b>Scorrimento con due dita
-* <b>Zoom:</b> pizzicare con due dita/scorrere con due dita mentre si tiene premuto Cmd
+![Panning nella vista grafico](the-graph-view.resources/navigating-pan.gif "Panning nella vista grafico"){width="512px"}
+
++++
+
++++ Zoom
+
+Usa <b>rotellina del mouse / Alt + RMB</b> per ingrandire la posizione del cursore nella vista del grafico. Su un trackpad (solo macOS), utilizza <b>Pizzica con due dita/Scorri con due dita tenendo premuto Cmd</b>.
+
+![Zoom nella visualizzazione grafico](the-graph-view.resources/navigating-zoom.gif "Zoom nella visualizzazione grafico"){width="512px"}
 
 >[!NOTE]
 >
@@ -47,11 +53,24 @@ Utilizzo di un trackpad (solo macOS)
 > 
 > La direzione dello zoom può essere invertita nelle [Preferenze](../../interface/preferences-window/preferences-window.md).
 
-![Navigazione viewport](the-graph-view.resources/navigating.gif "Navigazione viewport")
++++
 
-<b>focalizza</b> sui nodi selezionati o sull&#39;intero grafico se non è selezionato nulla, con il tasto F.
++++ Messa a fuoco
 
-È possibile eseguire la navigazione anche utilizzando <b>segnaposti di navigazione </b>e la chiave F2, vedere [elementi del grafico](#graph-items) di seguito[.](../../interface/the-graph-view/graph-items/graph-items.md)
+Concentrarsi sui nodi selezionati o sull&#39;intero grafico se non è selezionato nulla, con la <b>chiave F</b>.
+I collegamenti vengono ignorati: nell&#39;inquadratura vengono considerati solo i nodi.
+
+![Attivazione nella visualizzazione Grafico](the-graph-view.resources/navigating-focus.gif "Attivazione nella visualizzazione Grafico"){width="512px"}
+
++++
+
++++ Segnaposti di navigazione
+
+È possibile passare alle parti chiave del grafico utilizzando <b>segnaposti di navigazione </b> con <b>F2 chiave</b>. Consulta [elementi del grafico](#graph-items) di seguito[.](../../interface/the-graph-view/graph-items/graph-items.md)
+
+![Utilizzo dei segnaposti di navigazione nella visualizzazione Grafico](the-graph-view.resources/navigating-pins.gif "Utilizzo dei segnaposti di navigazione nella visualizzazione Grafico"){width="512px" zoomable="yes"}
+
++++
 
 ## Spostamento degli oggetti
 
@@ -66,13 +85,10 @@ Per impostazione predefinita, durante lo spostamento gli oggetti vengono <b>alli
 
 Sono disponibili diversi oggetti di supporto per organizzare e navigare nel grafico, soprattutto quando si sviluppa in una rete complessa di nodi che può essere difficile da leggere:
 
-<b>I nodi punto</b> consentono di reindirizzare e unire le connessioni e possono essere utilizzati come <b>portali</b> per nascondere connessioni lunghe o inefficienti;
-
-<b>Fotogrammi</b> consente di raggruppare i nodi con un titolo e un colore visibili;
-
-<b>I commenti</b> consentono di tenere traccia dello scopo di un nodo o di un gruppo di nodi e di creare eventuali altre annotazioni utili.
-
-I <b>segnaposti di navigazione</b> consentono di passare rapidamente ai punti di interesse nel grafico.
+* <b>I nodi punto</b> consentono di reindirizzare e unire le connessioni e possono essere utilizzati come <b>portali</b> per nascondere connessioni lunghe o inefficienti;
+* <b>Fotogrammi</b> consente di raggruppare i nodi con un titolo e un colore visibili;
+* <b>I commenti</b> consentono di tenere traccia dello scopo di un nodo o di un gruppo di nodi e di creare eventuali altre annotazioni utili.
+* I <b>segnaposti di navigazione</b> consentono di passare rapidamente ai punti di interesse nel grafico.
 
 >[!NOTE]
 >
@@ -82,81 +98,105 @@ I <b>segnaposti di navigazione</b> consentono di passare rapidamente ai punti di
 
 Quando si fa clic su RMB in uno spazio vuoto del grafico, viene visualizzato un menu di scelta rapida che può includere le seguenti opzioni:
 
-<b>Aggiungi nodo:</b> Aprire il menu Nodo per aggiungere un nodo nel grafico;
-
-<b>Aggiungi commento:</b> Aggiungi un oggetto grafico [Commento](../../interface/the-graph-view/graph-items/graph-items.md) senza elementi padre;
-
-<b>Aggiungi fotogramma:</b> Aggiungere un oggetto grafico [Fotogramma](../../interface/the-graph-view/graph-items/graph-items.md);
-
-<b>Aggiungi segnaposto:</b> Aggiungere un oggetto grafico [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md);
-
-<b>Aggiungi nodo punto:</b> Aggiungere un nodo [punto](../../interface/the-graph-view/graph-items/graph-items.md);
-
-<b>Visualizzare gli output nella vista 3D:</b> Assegnare tutti gli output del grafico a un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) abbinando gli usi, vedere [Interagire con la vista 3D](#interacting-with-the-3d-view) di seguito;
-
-<b>Reimposta e visualizza gli output nella vista 3D:</b> Reimposta un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) e assegna tutti gli output del grafico a tale materiale corrispondendo agli usi. Consulta [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito;
-
-<b>Visualizza output in Vista 2D:</b> Visualizza uno degli output del grafico in [Vista 2D](../../interface/2d-view/2d-view.md). Vedere [Interazione con il Vista 2D](#interacting-with-the-2d-view) di seguito.
-
-<b>Calcola miniature nodi:</b> Attiva il calcolo del risultato di tutti i nodi nel grafico, che verranno memorizzati nella [cache immagini](../../interface/preferences-window/preferences-window.md), e utilizza il primo output come miniatura.
-
-<b>Cancella miniature nodi:</b> Cancella la [cache immagini](../../interface/preferences-window/preferences-window.md) contenente il risultato di tutti i nodi nel grafico, che a sua volta cancella le miniature del nodo;
-
-<b>Salva pacchetto:</b> Salva il pacchetto che contiene questo grafico;
-
-<b>Incolla:</b> Incolla i nodi attualmente copiati negli Appunti, incluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista.
-
-<b>Incolla senza collegamento:</b> Incolla i nodi attualmente copiati negli Appunti, escluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista.
-
-<b>Seleziona tutti:</b> Seleziona tutti i nodi nel grafico;
-
-<b>segnaposto precedente:</b> passare all&#39;oggetto [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md) precedente nel grafico;
-
-<b>segnaposto successivo:</b> passare all&#39;oggetto [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md) successivo nel grafico;
-
-<b>Copia selezione:</b> Copia negli Appunti i nodi, le connessioni e i valori dei parametri selezionati;
-
-<b>Elimina selezione:</b> Elimina i nodi selezionati;
-
-<b>Eliminare e ricollegare:</b> eliminare i nodi selezionati e sostituirli mediante connessioni dirette dai nodi upstream ai nodi downstream, se possibile;
-
-<b>Selezione duplicata:</b> duplicare i nodi selezionati nello stesso grafico, incluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista.
-
-<b>Duplica la selezione senza collegamento:</b> duplica i nodi selezionati nello stesso grafico, escludendo le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista.
-
-<b>Selezionare i nodi upstream:</b> Selezionare tutti i nodi upstream dei nodi selezionati;
-
-<b>Selezionare i nodi a valle:</b> Selezionare tutti i nodi a valle dei nodi selezionati;
-
-<b>Scambia collegamenti\*:</b> Scambia le connessioni tra la coppia di connettori di input e output selezionata;
-
-<b>Disabilita nodo/selezione:</b> Disabilita i nodi selezionati in modo che non influiscano sul risultato del flusso. Vedere <b>Disabilitazione dei nodi</b> di seguito.
-
-<b>\*:</b> Disponibile solo quando la selezione include due collegamenti o tre nodi in cui due dei nodi sono connessi agli input dello stesso terzo nodo.
+| Opzione | Descrizione |
+|---|---|
+| **Aggiungi nodo** | Apri il menu Nodo per aggiungere un nodo al grafico. |
+| **Aggiungi commento** | Aggiungi un oggetto grafico [Comment](../../interface/the-graph-view/graph-items/graph-items.md) senza elementi padre. |
+| **Aggiungi fotogramma** | Aggiungi un oggetto grafico [Fotogramma](../../interface/the-graph-view/graph-items/graph-items.md). |
+| **Aggiungi segnaposto** | Aggiungi un oggetto grafico [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md). |
+| **Aggiungi nodo punto** | Aggiungere un nodo [Punto](../../interface/the-graph-view/graph-items/graph-items.md). |
+| **Visualizzare gli output nella vista 3D** | Assegna tutti gli output del grafico a un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) mediante usi corrispondenti. Consulta [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito. |
+| **Reimpostare e visualizzare gli output nella vista 3D** | Reimpostate un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) e assegnate tutti gli output del grafico a tale materiale mediante usi corrispondenti. Consulta [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito. |
+| **Visualizza output in Vista 2D** | Visualizza uno degli output del grafico in [Vista 2D](../../interface/2d-view/2d-view.md). Consulta [Interazione con il Vista 2D](#interacting-with-the-2d-view) di seguito. |
+| **Calcolare le miniature dei nodi** | Attiva il calcolo del risultato di tutti i nodi nel grafico, che verrà archiviato nella [cache delle immagini](../../interface/preferences-window/preferences-window.md), e utilizza il primo output come miniatura. |
+| **Cancella miniature nodi** | Cancella la [cache delle immagini](../../interface/preferences-window/preferences-window.md) contenente il risultato di tutti i nodi nel grafico, che a sua volta cancella le miniature del nodo. |
+| **Salva pacchetto** | Salva il pacchetto che contiene questo grafico. |
+| **Incolla** | Incollare i nodi copiati negli Appunti, incluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista. |
+| **Incolla senza collegamento** | Incollare i nodi attualmente copiati negli Appunti, escluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista. |
+| **Seleziona tutto** | Selezionate tutti i nodi nel grafico. |
+| **segnaposto precedente** | Passa all&#39;oggetto [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md) precedente nel grafico. |
+| **segnaposto successivo** | Passa al successivo oggetto [Segnaposto](../../interface/the-graph-view/graph-items/graph-items.md) nel grafico. |
+| **Copia selezione** | Copia negli Appunti i nodi selezionati, le connessioni e i valori dei parametri. |
+| **Elimina selezione** | Elimina i nodi selezionati. |
+| **Elimina e ricollega** | Eliminare i nodi selezionati e sostituirli con connessioni dirette dai relativi nodi upstream ai relativi nodi downstream, se possibile. |
+| **Duplica selezione** | Duplica i nodi selezionati nello stesso grafico, incluse le relative connessioni upstream, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista. |
+| **Duplica selezione senza collegamento** | Duplica i nodi selezionati nello stesso grafico, escludendo le relative connessioni a monte, nella posizione del cursore. Se il cursore non si trova nella finestra della vista Grafico, i nodi vengono posizionati al centro della finestra della vista. |
+| **Selezionare i nodi upstream** | Selezionare tutti i nodi a monte dei nodi selezionati. |
+| **Selezionare nodi downstream** | Selezionare tutti i nodi a valle dei nodi selezionati. |
+| **Scambia collegamenti** | Scambiare i collegamenti tra la coppia di connettori di input e di output selezionata.<br><br>Disponibile solo se la selezione include due collegamenti o tre nodi in cui due nodi sono connessi a input dello stesso terzo nodo. |
+| **Disabilita nodo/selezione** | Disabilitare i nodi selezionati in modo che non abbiano alcun impatto sul risultato del flusso. Vedere **Disabilitazione dei nodi** di seguito. |
 
 ## Utilizzo dei nodi
 
 I grafici sono principalmente vasi per nodi che possono assimilare, generare e modificare i dati, quindi produrli come risultato del grafico. L&#39;utilizzo dei nodi comporta i concetti e le azioni seguenti.
 
-### Creazione E GESTIONE DEI NODI
+### Creazione e gestione dei nodi
 
 I nodi possono essere inseriti nei grafici in 5 modi, indipendentemente dal tipo di grafico:
 
-* Fare clic o trascinare da un&#39;icona sulla barra degli strumenti del nodo (vedere di seguito). Solo [nodi atomici](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) possono essere posizionati in questo modo.
-* Fare clic con il pulsante destro del mouse su un&#39;area vuota del grafico e scegliere <b>Aggiungi nodo</b>. Solo [nodi atomici](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) possono essere posizionati in questo modo.
-* Trascinate una miniatura dalla vista Libreria alla vista del grafico. Questo metodo funziona per [tutti i tipi di nodi, incluse le istanze dei nodi](../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md).
-* Premi <b>Barra spaziatrice</b> per accedere al <b>menu Nodo</b>. Vedi di seguito.
-* Utilizzo della scelta rapida da tastiera da tastiera associata a un nodo. Mapping eseguito nella [finestra Preferenze](../../interface/preferences-window/preferences-window.md).
++++ Dalla barra degli strumenti del nodo
 
-![Inserimento di nodi](the-graph-view.resources/nodecreation.gif "Inserimento di nodi")
+Fare clic o trascinare da un&#39;icona sulla barra degli strumenti <b>nodo</b>. Solo [nodi atomici](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) possono essere posizionati in questo modo.
+
+![Creazione di nodi atomici dalla barra degli strumenti](the-graph-view.resources/node-creation-toolbar.gif "Creazione di nodi atomici dalla barra degli strumenti"){width="512px" zoomable="yes"}
+
++++
+
++++ Azione Aggiungi nodo
+
+Fai clic con il pulsante destro del mouse su un&#39;area vuota del grafico e scegli <b>Aggiungi nodo</b>. Solo [nodi atomici](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) possono essere posizionati in questo modo.
+
+![Creazione di nodi atomici facendo clic con il pulsante destro del mouse sul grafico](the-graph-view.resources/node-creation-rightclick.gif "Creazione di nodi atomici facendo clic con il pulsante destro del mouse sul grafico"){width="512px" zoomable="yes"}
+
++++
+
++++ Dalla libreria
+
+Trascinare una miniatura dalla <b>visualizzazione Libreria</b> nella visualizzazione Grafico. Questo metodo funziona per [tutti i tipi di nodi, incluse le istanze dei nodi](../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md).
+
+![Creazione di nodi dalla libreria](the-graph-view.resources/node-creation-library.gif "Creazione di nodi dalla libreria"){width="512px" zoomable="yes"}
+
++++
+
++++ Menu Nodo
+
+Premi <b>Barra spaziatrice</b> per accedere al menu <b>Nodo</b>.
+
+![Creazione di nodi con il menu della barra spaziatrice](the-graph-view.resources/node-creation-spacebar.gif "Creazione di nodi con il menu della barra spaziatrice"){width="512px" zoomable="yes"}
+
++++
+
++++ Scelte rapide da tastiera
+
+Utilizza la <b>scelta rapida da tastiera da tastiera</b> mappata a un nodo. Mapping eseguito nella [finestra Preferenze](../../interface/preferences-window/preferences-window.md).
+
+Il nodo viene creato in corrispondenza della posizione del cursore nella vista Grafico.\
+Se il cursore si trova all&#39;esterno della finestra della vista, il nodo viene creato al centro della finestra della vista.
+
+![Creazione di nodi con scelte rapide da tastiera](the-graph-view.resources/node-creation-shortcuts.gif "Creazione di nodi con scelte rapide da tastiera"){width="512px"}
+
++++
 
 Se viene inserito un nodo quando viene selezionato un altro nodo, Designer tenterà di connettere automaticamente il nuovo nodo al nodo precedente.\
 Questa connessione automatica posiziona sempre il nuovo nodo *dopo* quello precedente nel flusso.
 
 La rimozione dei nodi può essere eseguita in due modi, a seconda di come si desidera che un collegamento perso venga trattato:
 
-* Selezionare un nodo e premere Canc oppure fare clic con il pulsante destro del mouse e scegliere <b>Elimina selezione</b>. In questo modo vengono interrotte tutte le connessioni esistenti, con conseguente potenziale interruzione delle funzionalità.
-* Selezionare un nodo e premere Backspace oppure fare clic con il pulsante destro del mouse e scegliere <b>Elimina e ricollega</b>. In questo modo si tenta di mantenere i collegamenti quando possibile, evitando funzionalità interrotte.
++++ Elimina
+
+Selezionare un nodo e premere <b>Elimina</b> oppure fare clic con il pulsante destro del mouse e scegliere <b>Elimina selezione</b>. In questo modo vengono interrotte tutte le connessioni esistenti, con conseguente potenziale interruzione delle funzionalità.
+
+![Eliminazione di un nodo](the-graph-view.resources/node-deletion-delete.gif "Eliminazione di un nodo"){width="512px"}
+
++++
+
++++ Elimina e ricollega
+
+Selezionare un nodo e premere <b>Backspace</b> oppure fare clic con il pulsante destro del mouse e scegliere <b>Elimina e ricollega</b>. In questo modo si tenta di mantenere i collegamenti quando possibile, evitando funzionalità interrotte.
+
+![Eliminazione e ricollegamento di un nodo](the-graph-view.resources/node-deletion-backspace.gif "Eliminazione e ricollegamento di un nodo"){width="512px" zoomable="yes"}
+
++++
 
 <table>
 <tr style="border: 0;">
@@ -192,62 +232,65 @@ Per selezionare un *singolo* nodo, posizionare il cursore sul nodo e fare clic s
 
 Per selezionare *più* nodi, sono disponibili diversi metodi:
 
-* <b>Uno a uno:</b> tenere premuto Ctrl, quindi fare clic su LMB sui nodi. I nodi non selezionati sono *aggiunti* alla selezione, mentre i nodi selezionati sono *rimossi* dalla selezione;
-* <b>Casella di selezione:</b> Fare clic su LMB in uno spazio vuoto del grafico, *tenere premuto, quindi trascinare* il cursore per disegnare una casella di selezione. I nodi *almeno parzialmente inclusi* nella casella vengono selezionati al momento del rilascio di LMB;
-* <b>Upstream:</b> Fare clic su RMB su un nodo e selezionare l&#39;opzione <b>Seleziona nodi upstream</b>: il nodo e tutti i nodi che fanno parte dei flussi connessi ai *input* del nodo sono selezionati;
-* <b>Downstream:</b> Fare clic su RMB su un nodo e selezionare l&#39;opzione <b>Seleziona nodi downstream</b>: il nodo e tutti i nodi che fanno parte dei flussi connessi agli *output* del nodo sono selezionati.
++++ Uno a uno
 
-![Selezione dei nodi](the-graph-view.resources/graph-selecting-nodes.gif "Selezione dei nodi")
+![Selezione dei nodi uno ad uno](the-graph-view.resources/node-selection-onebyone.gif "Selezione dei nodi uno ad uno"){width="512px"}
+
+Tieni premuto <b>Ctrl</b> e fai clic su <b>LMB</b> sui nodi. I nodi non selezionati sono *aggiunti* alla selezione, mentre i nodi selezionati sono *rimossi* dalla selezione.
+
++++
+
++++ Casella di selezione
+
+Fai clic su <b>LMB</b> in uno spazio vuoto del grafico, *tieni premuto, quindi trascina* il cursore per disegnare una casella di selezione. I nodi *almeno parzialmente inclusi* nella casella vengono selezionati quando si rilascia LMB.
+
+![Selezione di nodi con una casella di selezione](the-graph-view.resources/node-selection-box.gif "Selezione di nodi con una casella di selezione"){width="512px" zoomable="yes"}
+
++++
+
++++ A monte 
+
+Fare clic su <b>RMB</b> in un nodo e selezionare l&#39;opzione <b>Seleziona nodi upstream</b>: il nodo e tutti i nodi che fanno parte di flussi connessi ai *input* del nodo sono selezionati;
+
+![Selezione di nodi upstream](the-graph-view.resources/node-selection-upstream.gif "Selezione di nodi upstream"){width="512px" zoomable="yes"}
+
++++
+
++++ A valle
+
+Fare clic su <b>RMB</b> in un nodo e selezionare l&#39;opzione <b>Seleziona nodi downstream</b>: il nodo e tutti i nodi che fanno parte dei flussi connessi agli *output* del nodo sono selezionati.
+
+![Selezione di nodi downstream](the-graph-view.resources/node-selection-downstream.gif "Selezione di nodi downstream"){width="512px" zoomable="yes"}
+
++++
 
 ### Menu contestuale nodo
 
 Quando si fa clic su RMB in un nodo, viene visualizzato un menu contestuale che può includere le seguenti opzioni:
 
-<b>Visualizza output in Vista 2D:</b> Visualizza uno degli output del nodo in [Vista 2D](../../interface/2d-view/2d-view.md). Vedere [Interazione con il Vista 2D](#interacting-with-the-2d-view) di seguito.
-
-<b>Visualizzazione nella vista 3D</b>: assegnare tutti gli output del nodo a un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) mediante utilizzi corrispondenti. Vedere [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito;
-
-<b>Reimposta e visualizza nella vista 3D:</b> Reimposta un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) e assegna tutti gli output del nodo a tale materiale corrispondendo agli usi. Vedere [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito;
-
-<b>Visualizza output nella vista 3D\*:</b> Assegna un output nodo specifico a un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) mediante utilizzi corrispondenti;
-
-<b>Aggiungi commento:</b> Crea un oggetto grafico [Comment](../../interface/the-graph-view/graph-items/graph-items.md) e lo padre in questo nodo;
-
-<b>Aggiungi fotogramma:</b> Creare un oggetto grafico [Fotogramma](../../interface/the-graph-view/graph-items/graph-items.md) e adattarlo ai nodi selezionati;
-
-<b>Copia informazioni negli Appunti:</b> Copia l&#39;identificatore univoco (UID) del nodo negli Appunti;
-
-<b>Parametri di esposizione:</b> Visualizzare la finestra di dialogo [Parametri del nodo di esposizione](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) per questo nodo;
-
-<b>Crea\*:</b> Crea nodi di input e/o output per ogni input e/o output del nodo;
-
-<b>Apri riferimento\*:</b> Caricare il grafico [a cui fa riferimento questo nodo](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) come scheda separata della visualizzazione Grafico;
-
-<b>Apri riferimento nel contesto\*\*:</b> Carica il grafico [a cui fa riferimento questo nodo](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nel contesto del grafico corrente, come percorso nella scheda Vista grafico esistente.
-
-<b>Crea un grafico dalla selezione:</b> Copia i nodi selezionati in un nuovo grafico;
-
-<b>Copia selezione:</b> Copia negli Appunti i nodi, le connessioni e i valori dei parametri selezionati;
-
-<b>Elimina selezione:</b> Elimina i nodi selezionati;
-
-<b>Eliminare e ricollegare:</b> eliminare i nodi selezionati e sostituirli mediante connessioni dirette dai nodi upstream ai nodi downstream, se possibile;
-
-<b>Duplica selezione:</b> duplica i nodi selezionati nello stesso grafico, incluse le relative connessioni upstream;
-
-<b>Duplica la selezione senza collegamento:</b> duplica i nodi selezionati nello stesso grafico escludendo le relative connessioni upstream;
-
-<b>Selezionare i nodi upstream:</b> Selezionare tutti i nodi upstream dei nodi selezionati;
-
-<b>Selezionare i nodi a valle:</b> Selezionare tutti i nodi a valle dei nodi selezionati;
-
-<b>Scambia collegamenti\*\*\*:</b> Scambia le connessioni tra la coppia di connettori di input e output selezionata;
-
-<b>Disabilitare nodo/selezione:</b> Disabilitare il nodo o i nodi selezionati in modo che non influiscano sul risultato del flusso. Vedere <b>Disabilitazione dei nodi</b> di seguito.
-
-<b>\*</b>: disponibile solo per i nodi [istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md).\
-<b>\*\*:</b> Disponibile solo per i nodi [dell&#39;istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) e se l&#39;opzione <b>Abilita modifica in contesto</b> è selezionata in [Preferenze](../../interface/preferences-window/preferences-window.md).\
-<b>\*\*\*:</b> Disponibile solo quando la selezione include due collegamenti o tre nodi in cui due dei nodi sono connessi agli input dello stesso terzo nodo.
+| Opzione | Descrizione |
+|---|---|
+| **Visualizza output in Vista 2D** | Visualizzare uno degli output del nodo in [Vista 2D](../../interface/2d-view/2d-view.md). Consulta [Interazione con il Vista 2D](#interacting-with-the-2d-view) di seguito. |
+| **Visualizza nella vista 3D** | Assegnare tutti gli output del nodo a un materiale in [vista 3D](../../interface/3d-view/3d-view.md) mediante utilizzi corrispondenti. Consulta [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito. |
+| **Reimposta e visualizza nella vista 3D** | Reimpostare un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) e assegnare tutti gli output del nodo a tale materiale mediante utilizzi corrispondenti. Consulta [Interazione con la vista 3D](#interacting-with-the-3d-view) di seguito. |
+| **Visualizza output nella vista 3D** | Assegna un output nodo specifico a un materiale nella [vista 3D](../../interface/3d-view/3d-view.md) mediante usi corrispondenti.<br><br>Disponibile per i nodi [dell&#39;istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md). |
+| **Aggiungi commento** | Creare un oggetto grafico [Comment](../../interface/the-graph-view/graph-items/graph-items.md) e crearlo padre in questo nodo. |
+| **Aggiungi fotogramma** | Creare un oggetto grafico [Fotogramma](../../interface/the-graph-view/graph-items/graph-items.md) e adattarlo ai nodi selezionati. |
+| **Copia informazioni negli Appunti** | Copiare l&#39;identificatore univoco (UID) del nodo negli Appunti. |
+| **Esporre i parametri** | Visualizza la finestra di dialogo [Esporta parametri nodo](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) per questo nodo. |
+| **Crea** | Crea nodi di input e/o output per ogni input e/o output del nodo.<br><br>Disponibile per i nodi [dell&#39;istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md). |
+| **Apri riferimento** | Caricare il grafico [a cui fa riferimento questo nodo](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) come scheda separata della visualizzazione Grafico.<br><br>Disponibile per i nodi [dell&#39;istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md). |
+| **Apri riferimento nel contesto** | Caricare il grafico [a cui fa riferimento questo nodo](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nel contesto del grafico corrente, come percorso nella scheda Visualizzazione grafico esistente.<br><br>Disponibile per i nodi [dell&#39;istanza del grafico](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) quando **Abilita modifica in contesto** è archiviato in [Preferenze](../../interface/preferences-window/preferences-window.md). |
+| **Crea un grafico dalla selezione** | Copia i nodi selezionati in un nuovo grafico. |
+| **Copia selezione** | Copia negli Appunti i nodi selezionati, le connessioni e i valori dei parametri. |
+| **Elimina selezione** | Elimina i nodi selezionati. |
+| **Elimina e ricollega** | Eliminare i nodi selezionati e sostituirli con connessioni dirette dai relativi nodi upstream ai relativi nodi downstream, se possibile. |
+| **Duplica selezione** | Duplica i nodi selezionati nello stesso grafico, incluse le relative connessioni upstream. |
+| **Duplica selezione senza collegamento** | Duplica i nodi selezionati nello stesso grafico, escludendo le relative connessioni upstream. |
+| **Selezionare i nodi upstream** | Selezionare tutti i nodi a monte dei nodi selezionati. |
+| **Selezionare nodi downstream** | Selezionare tutti i nodi a valle dei nodi selezionati. |
+| **Scambia collegamento** | Scambiare i collegamenti tra la coppia di connettori di input e di output selezionata.<br><br>Disponibile se la selezione include due collegamenti. |
+| **Disabilita nodo/selezione** | Disabilitare il nodo o i nodi selezionati in modo che non influiscano sul risultato del flusso. Vedere **Disabilitazione dei nodi** di seguito. |
 
 >[!IMPORTANT]
 >
@@ -266,18 +309,39 @@ Il *connettore di output* di un nodo A può essere connesso al *connettore di in
 > * per un connettore *input*: il nodo torna a un valore predefinito impostato per tale input;
 > * per un connettore *output*: i dati vengono ignorati e scartati durante l&#39;elaborazione del grafico.
 
-![Connessione dei nodi](the-graph-view.resources/links.gif "Connessione dei nodi")
+Puoi <b>creare</b> un nuovo collegamento facendo clic su LMB su ciascuno di questi connettori, in *qualsiasi ordine*.
 
-Puoi <b>creare</b> un nuovo collegamento facendo clic su LMB su ciascuno di questi connettori, in *qualsiasi ordine*.\
+![Connessione dei nodi](the-graph-view.resources/links-create.gif "Connessione dei nodi"){width="512px" zoomable="yes"}
+
 Inoltre, se viene creato un nodo B mentre è selezionato un nodo A, il *primo output* del nodo A verrà automaticamente connesso all&#39;*input primario* del nodo B.
+
+![Connessione automatica all&#39;input principale](the-graph-view.resources/links-primaryinput.gif "Connessione automatica all&#39;input principale"){width="512px" zoomable="yes"}
 
 Le seguenti operazioni possono essere eseguite sui collegamenti *esistenti*:
 
-<b>Eliminare:</b> Per eliminare i collegamenti, fare clic su LMB sul collegamento e premere *Elimina*<b>, </b> oppure fare clic su una connessione con collegamenti tenendo premuto il tasto Alt. Se si fa clic su Alt, tutti i collegamenti della connessione vengono eliminati;
++++ Elimina
 
-<b>Duplica:</b> Per duplicare i collegamenti, tenere premuto Ctrl, fare clic su LMB su un connettore e trascinare il cursore. Fai clic su LMB su un altro connettore per collegare il collegamento;
+Per eliminare i collegamenti, fai clic su <b>LMB</b> sul collegamento e premi *Elimina*<b>, </b>oppure fai clic su una connessione che contiene collegamenti tenendo premuto il tasto Alt. Facendo clic su Alt vengono eliminati tutti i collegamenti della connessione.
 
-<b>Sposta:</b> è possibile selezionare e spostare i collegamenti da un connettore a un altro tenendo premuto Maiusc, facendo clic su LMB su un connettore e trascinando il cursore. Fai clic su LMB su un altro connettore per collegare il collegamento.
+![Eliminazione dei collegamenti](the-graph-view.resources/links-delete.gif "Eliminazione dei collegamenti"){width="512px"}
+
++++
+
++++ Duplica
+
+Per duplicare i collegamenti, tieni premuto <b>Ctrl</b>, fai clic su <b>LMB</b> su un connettore e trascina il cursore. Fai clic su LMB su un altro connettore per collegare il collegamento.
+
+![Collegamenti duplicati](the-graph-view.resources/links-duplicate.gif "Collegamenti duplicati"){width="512px"}
+
++++
+
++++ Sposta
+
+Per selezionare e spostare i collegamenti da un connettore a un altro, tieni premuto <b>Maiusc</b>, fai clic su <b>LMB</b> su un connettore e trascina il cursore. Fai clic su <b>LMB</b> su un altro connettore per collegare il collegamento.
+
+![Spostamento dei collegamenti](the-graph-view.resources/links-move.gif "Spostamento dei collegamenti"){width="512px"}
+
++++
 
 ### Disabilitazione dei nodi
 
@@ -289,7 +353,7 @@ I nodi possono essere disattivati in modo che non abbiano *alcun effetto* nel gr
 
 I nodi disabilitati hanno il seguente comportamento:
 
-* Vengono visualizzati con il badge ![](the-graph-view.resources/graph-badge-disabled.png) <b>Disattivato</b>*,* una *struttura tratteggiata* e un collegamento interno *reindirizzamento* anziché una miniatura;
+* Vengono visualizzati con il badge ![](the-graph-view.resources/graph-badge-disabled.png) <b>Disattivato</b>, un *contorno tratteggiato* e un collegamento interno *reindirizzamento* anziché una miniatura;
 * I nodi eseguiranno l&#39;output dei dati ricevuti nell&#39;*input principale*;
 * I nodi disabilitati possono essere *concatenati* insieme;
 * Le proprietà e le connessioni sono *non modificate*;
@@ -297,6 +361,8 @@ I nodi disabilitati hanno il seguente comportamento:
 * Durante la pubblicazione in SBSAR, il file risultante tiene *conto* dello stato disabilitato dei nodi, ovvero quello che viene visualizzato è quello che viene ottenuto.
 
 È possibile disattivare un nodo o un gruppo di nodi selezionati utilizzando la sequenza di tasti <b>Maiusc+D</b> oppure facendo clic con il pulsante destro del mouse sul grafico e selezionando l&#39;elemento <b>Disattiva nodo/Disattiva selezione</b> nel menu di scelta rapida.
+
+![Disabilitazione dei nodi](the-graph-view.resources/node-disabling.gif "Disabilitazione dei nodi"){width="512px"}
 
 >[!IMPORTANT]
 >
@@ -306,8 +372,6 @@ I nodi disabilitati hanno il seguente comportamento:
 > * Il nodo ha solo *un output*
 > * I *tipi* dell&#39;input principale e dell&#39;output devono *corrispondere*, ovvero da scala di grigi a scala di grigi, da colore a colore
 > * Tutti i nodi selezionati devono avere lo *stesso stato*, ovvero tutti devono essere abilitati e per abilitarli vale la stessa regola
-
-![Disabilitazione dei nodi](the-graph-view.resources/graph-disable-node.gif "Disabilitazione dei nodi"){width="512px"}
 
 ## Interazione con il Vista 2D
 
@@ -339,78 +403,78 @@ Per applicare l&#39;output di un nodo nella [vista 3D](../../interface/3d-view/3
 
 La barra degli strumenti principale si trova in ogni tipo di grafico e fornisce funzioni generali, nonché interruttori per la visibilità delle altre barre degli strumenti. Sono disponibili le seguenti funzioni:
 
-![](the-graph-view.resources/image2020-6-26-16-25-57.png) <b>Selezione elemento attivo</b> (F)\
+![](the-graph-view.resources/graphtools-focusselection.png) **Selezione elemento attivo** (F)\
 Attiva la vista sulla selezione o l’intera scena se la selezione è vuota.
 
-![](the-graph-view.resources/image2020-6-26-16-26-8.png) <b>Ripristina zoom</b> (Z)\
+![](the-graph-view.resources/graphtools-resetzoom.png) **Ripristina zoom** (Z)\
 Ripristina lo stato predefinito del livello di zoom corrente e centra la vista al centro del grafico. Può voler dire ingrandire o ridurre la visualizzazione.
 
-![](the-graph-view.resources/image2020-6-26-16-26-26.png) <b>Esporta visualizzazione grafico\
+![](the-graph-view.resources/graphtools-exportview.png) **Esporta visualizzazione grafico**\
 </b>Esporta l&#39;intero grafico con una risoluzione 1:1 come immagine. Utile per condividere uno screenshot dell&#39;intero grafico.
 
-![](the-graph-view.resources/image2020-6-26-16-26-37.png) <b>Informazioni sul nodo\
-</b>*- Visualizza nome connettore:* Attiva/disattiva la visualizzazione del nome di ogni singolo connettore su un nodo.\
+![](the-graph-view.resources/graphtools-nodeinfo.png) **Informazioni sul nodo**\
+*- Visualizza nome connettore:* Attiva/disattiva la visualizzazione del nome di ogni singolo connettore su un nodo.\
 *- Visualizza i badge del nodo:* Attiva/disattiva i badge del nodo in tutti i nodi.\
 *- Visualizza dimensioni nodo:* Attiva/disattiva la visualizzazione della risoluzione del nodo ([Substance grafico](../../compositing-graphs/substance-compositing-graphs.md)).\
 *- Intervalli visualizzazione:* Attiva/disattiva la visualizzazione degli intervalli di millisecondi per ogni nodo ([Substance grafico](../../compositing-graphs/substance-compositing-graphs.md)).\
 *- Limitare il ridimensionamento del testo quando si esegue lo zoom out:* Mantiene il testo di [elementi del grafico](../../interface/the-graph-view/graph-items/graph-items.md) a dimensioni dello schermo costanti oltre la soglia di zoom, mantenendo il testo chiaramente visibile quando si esegue lo zoom out.
 
-Ricerca nodo ![](the-graph-view.resources/image2020-6-26-16-26-52.png)<b></b> (CTRL+F)\
+![](the-graph-view.resources/image2020-6-26-16-26-52.png) **Ricerca nodi** (CTRL+F)\
 Consente a uno strumento di trovare nodi, parametri esposti e altre variabili nel grafico. Ulteriori informazioni nella [pagina dedicata](../../interface/the-graph-view/node-finder/node-finder.md).
 
-![](the-graph-view.resources/image2020-6-26-16-27-43.png) <b>Flusso evidenziazione\
-</b>Evidenziare tutti i nodi connessi prima o dopo il nodo attualmente selezionato. Ideale per tracciare un percorso complesso di nodi.
+![](the-graph-view.resources/graphtools-highlightflow.png) **Flusso evidenziazione**\
+Evidenziare tutti i nodi connessi prima o dopo il nodo attualmente selezionato. Ideale per tracciare un percorso complesso di nodi.
 
-![](the-graph-view.resources/image2020-6-26-16-28-30.png) <b>Palette dei nodi\
-</b>Mostra o nasconde la barra degli strumenti del nodo, vedere di seguito.
+![](the-graph-view.resources/graphtools-nodepalette.png) **Palette dei nodi**\
+Mostra o nasconde la barra degli strumenti del nodo, vedere di seguito.
 
-![](the-graph-view.resources/image2020-6-26-16-32-33.png) <b>Collegamenti rettangolari\
-</b>Consente di passare da un nodo all&#39;altro con collegamenti arrotondati o rettangolari. Non disponibile per [FX-Maps.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
+![](the-graph-view.resources/graphtools-rectanglelinks.png) **Collegamenti rettangolari**\
+Consente di passare da un nodo all&#39;altro con collegamenti arrotondati o rettangolari. Non disponibile per [FX-Maps.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
 
-![](the-graph-view.resources/image2020-6-26-16-38-2.png) <b>Strumenti di allineamento dei nodi\
-</b>Consente agli strumenti di disporre i nodi selezionati nel grafico. Ulteriori informazioni nella [pagina dedicata](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md).
+![](the-graph-view.resources/graphtools-nodealignment.png) **Strumenti di allineamento dei nodi**\
+Abilita gli strumenti per disporre i nodi selezionati nel grafico. Ulteriori informazioni nella [pagina dedicata](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md).
 
-Solo su [Substance grafici](../../compositing-graphs/substance-compositing-graphs.md):
+#### Substance solo grafici
 
-![](the-graph-view.resources/image2020-6-26-16-29-6.png) <b>Dimensione padre\
-</b>Attiva/disattiva la visualizzazione delle impostazioni del controllo Risoluzione principale, vedere di seguito.
+![](the-graph-view.resources/graphtools-parentsize.png) **Dimensione padre**\
+Attiva/disattiva la visualizzazione delle impostazioni del controllo Risoluzione principale, vedere di seguito.
 
-![](the-graph-view.resources/image2020-6-26-16-31-15.png) <b>Modalità di creazione del collegamento</b> (1, 2, 3)\
+![](the-graph-view.resources/graphtools-linkmodes.png) **Modalità di creazione del collegamento** (1, 2, 3)\
 Scegliere tra le modalità di creazione dei collegamenti Standard (1), Materiale (2) e Materiale compatto (3) per collegare i connettori dei nodi singolarmente o in batch. Ulteriori informazioni nella [pagina dedicata](../../interface/the-graph-view/link-creation-modes/link-creation-modes.md).
 
-![](the-graph-view.resources/image2020-6-26-16-33-35.png) <b>Controllo intervalli\
-</b>Consente di reimpostare tutti i nodi e tutti gli intervalli.
+![](the-graph-view.resources/graphtools-timing.png) **Controllo intervalli**\
+Consente di ripristinare tutti i nodi e tutti gli intervalli.
 
-![](the-graph-view.resources/image2020-6-26-16-34-12.png) <b>Strumenti\
-</b>*- Pulizia:* Rimuove tutti i nodi che fanno parte di un flusso non connesso a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).\
+![](the-graph-view.resources/graph-cleaner.jpg) **Strumenti**\
+*- Pulizia:* Rimuove tutti i nodi che fanno parte di un flusso non connesso a un nodo [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md).\
 *- Esporta output:* Apre l&#39;[interfaccia di esportazione bitmap](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md).\
 *- Esporta nuovamente gli output:* Esegue nuovamente l&#39;operazione di esportazione precedente.\
 *- Esportazione PSD:* Apre l&#39;interfaccia [Esportazione PSD](../../compositing-graphs/exporting-psd-files/exporting-psd-files.md).
 
-![](the-graph-view.resources/image2020-6-26-16-37-16.png) <b>Cache immagini nodo\
+![](the-graph-view.resources/graphtools-cache.png) **Cache immagini nodo**\
 </b>Attiva/disattiva la visualizzazione della cache delle immagini del nodo, vedere di seguito.
 
-![](the-graph-view.resources/graph-cleaner.jpg) Rimozione dei nodi inutilizzati\
+![](the-graph-view.resources/graph-cleaner.jpg) **Rimuovi nodi inutilizzati**\
 </b>Visualizza le opzioni per la rimozione dei nodi inutilizzati nei grafici, vedere di seguito.
 
 ### Palette dei nodi
 
 La barra degli strumenti del nodo varia a seconda del tipo di grafico:
 
-[![Palette dei nodi](the-graph-view.resources/image2020-6-26-16-45-31.png)](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md)<br>
+[![Palette dei nodi](the-graph-view.resources/graphtools-nodepalette-substance.png)](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md)<br>
 <b>[Substance grafici](../../compositing-graphs/substance-compositing-graphs.md):</b> vedere [nodi atomici](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md) e [elementi del grafico](../../interface/the-graph-view/graph-items/graph-items.md).
 
 
-![Tavolozza degli elementi del grafico](the-graph-view.resources/image2020-6-26-16-46-32.png "Tavolozza degli elementi del grafico")<br>
+![Tavolozza degli elementi del grafico](the-graph-view.resources/graphtools-nodepalette-function.png "Tavolozza degli elementi del grafico")<br>
 <b>[Substance grafici delle funzioni](../../function-graphs/function-graphs.md):</b> vedere [elementi del grafico](../../interface/the-graph-view/graph-items/graph-items.md).
 
 
-![Tavolozza FX-Map](the-graph-view.resources/image2020-6-26-16-48-4.png "Tavolozza FX-Map")<br>
+![Tavolozza FX-Map](the-graph-view.resources/graphtools-nodepalette-fxmap.png "Tavolozza FX-Map")<br>
 <b>[Grafici FX-Map](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md):</b> vedi [elementi del grafico.](../../interface/the-graph-view/graph-items/graph-items.md)
 
 ### Dimensione principale
 
-![Barra degli strumenti dimensioni principale](the-graph-view.resources/image2020-6-26-17-0-48.png "Barra degli strumenti dimensioni principale")
+![Barra degli strumenti dimensioni principale](the-graph-view.resources/graphtools-parentsize.png "Barra degli strumenti dimensioni principale")
 
 Questa barra degli strumenti è disponibile solo in [grafici a Substance](../../compositing-graphs/substance-compositing-graphs.md) e imposta la [dimensione di output](../../compositing-graphs/output-size/output-size.md) del *elemento padre* del grafico, che influisce sulla dimensione di output del grafico se utilizza il *metodo di ereditarietà [relativo al elemento padre*.](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
 

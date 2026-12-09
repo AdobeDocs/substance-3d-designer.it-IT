@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Gestisci i parametri
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
 source-wordcount: '709'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 
 Quando è necessario controllare i parametri in modo diverso dalla regolazione diretta, Designer offre diverse azioni utili per:
 
-* [Copiare e incollare](#copy-paste-parameters) i valori di tutti i parametri di un nodo
+* [Copiare e incollare](#copy-and-paste-parameters) i valori di tutti i parametri di un nodo
 * Salvare i valori o tutti i parametri di un nodo in un [file predefinito](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md), per riutilizzarli in seguito
 * [Esporre i parametri](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dei nodi per renderli accessibili e collegarli
 * [Nascondere o mostrare i parametri](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) in base ai valori di altri parametri
@@ -53,7 +53,7 @@ Quando le proprietà di un nodo vengono visualizzate nel Dock proprietà, i para
 Le azioni di questo menu influiranno su *tutti* i parametri elencati in quella sezione:
 
 * <b>Parametri di esposizione:</b> Apre la finestra di dialogo &#39;Parametri di esposizione batch&#39;. Per ogni parametro esposto, l’azione crea un nuovo input grafico e imposta automaticamente una funzione utilizzando tale input. Ulteriori informazioni sull&#39;esposizione dei parametri in [questa pagina dedicata](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
-* <b>Copia parametri:</b> Vedere la sezione [Copia e incolla parametri](#copy-paste-parameters) riportata di seguito.
+* <b>Copia parametri:</b> Vedere la sezione [Copia e incolla parametri](#copy-and-paste-parameters) riportata di seguito.
 * <b>Incolla parametri:</b> Vedere la sezione [Copia e incolla parametri](../../compositing-graphs/manage-parameters/manage-parameters.md) seguente.
 * <b>Salva i parametri come file di predefiniti:</b> Ulteriori informazioni sui predefiniti dei parametri in [questa pagina dedicata](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
 * <b>Applicare i parametri da un file di predefiniti:</b> Ulteriori informazioni sui predefiniti dei parametri in [questa pagina dedicata](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
@@ -139,7 +139,7 @@ Alcune funzionalità non sono disponibili per alcuni [nodi atomici](../../compos
 
 Queste azioni...
 
-* [Copia/Incolla parametri](#copy-paste-parameters)
+* [Copia/Incolla parametri](#copy-and-paste-parameters)
 * [Salva/Applica file predefinito](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...non sono disponibili per questi nodi atomici:

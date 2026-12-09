@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Scoprite come personalizzare il vostro spazio di lavoro in Substance 3D Designer per ottimizzare il flusso di lavoro e le preferenze di layout.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Personalizzazione dell’area di lavoro
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # Personalizzazione dell’area di lavoro
 
 In questa pagina sono illustrati i modi per disporre i pannelli nell&#39;interfaccia utente di [Adobe Substance 3D Designer](https://www.adobe.com/it/products/substance3d-designer.html) e sfruttarne le funzionalità per migliorare i flussi di lavoro.
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## Menu Windows
 
 Questo menu consente di gestire i principali elementi dell’interfaccia utente di Designer. Ciascuna opzione è descritta nella sezione <b>Windows</b> di [questa pagina](../the-main-toolbar/the-main-toolbar.md) sulla barra degli strumenti principale. Qui forniremo ulteriori concetti relativi a questo menu.
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### Visualizzare/nascondere una vista
 
@@ -44,27 +42,31 @@ Le opzioni <b>Nuovo Explorer</b>, <b>Nuova visualizzazione 3D</b> e <b>Nuova vis
 * Se i dock vuoti sono *non* disponibili, viene creato un *nuovo dock* per contenere la nuova visualizzazione
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Menu Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu Windows")
+![Menu Windows](customizing-your-workspace.resources/windows-menu-1.png "Menu Windows"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## Ridimensionamento dei dock
++++ Ridimensionamento dei dock
 
 È possibile ridimensionare i banchi spostandone i bordi. Gli altri dock verranno ridimensionati dinamicamente per adattarsi.
 
 ![Ridimensionamento dei dock](customizing-your-workspace.resources/interface-customisation-resize.gif "Ridimensionamento dei dock")
 
-## Spostamento dei dock
++++
+
++++ Spostamento dei dock
 
 È possibile spostare qualsiasi ancoraggio nella finestra principale utilizzando la relativa *barra del titolo*. A seconda della posizione in cui viene spostato l’ancoraggio, verrà ridimensionato per adattarlo.
 
 ![Spostamento dei dock](customizing-your-workspace.resources/interface-customisation-move.gif "Spostamento dei dock")
 
-## Ancoraggi a schede
++++
+
++++ Ancoraggi a schede
 
 I dock possono essere impilati in schede. Questo è utile per salvare la visualizzazione di immobili o aggregare le visualizzazioni che sono in qualche modo correlate tra loro.
 
@@ -72,7 +74,9 @@ I dock possono essere impilati in schede. Questo è utile per salvare la visuali
 
 ![Ancoraggi di tabulazione](customizing-your-workspace.resources/interface-customisation-tab.gif "Ancoraggi di tabulazione")
 
-## Disancoraggio
++++
+
++++ Disancoraggio
 
 Un ancoraggio può essere disancorato in una *finestra mobile* che può essere ridimensionata e spostata fuori dalla finestra principale, anche in un altro schermo.
 
@@ -81,9 +85,12 @@ Questo può essere fatto in due modi:
 * Spostamento dell&#39;ancoraggio utilizzando la relativa *barra del titolo* e posizionandolo *fuori dalla finestra principale* o su un&#39;area della finestra principale che è *non un ancoraggio*. Puoi ancorare nuovamente questo ancoraggio spostandolo su un altro ancoraggio *nella finestra principale* o facendo clic sul pulsante <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Riancoraggio</b>;
 * Fare clic sul pulsante <b>![](customizing-your-workspace.resources/dock-icons-undock.png) Disancora</b>. Un ancoraggio disancorato con questo metodo può essere riancorato *solo* facendo clic sul pulsante <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Riancoraggio</b>.
 
+
 ![Disancoraggio](customizing-your-workspace.resources/interface-customisation-undock.gif "Disancoraggio")
 
-## Ingrandimento dei dock
++++
+
++++ Ingrandimento dei dock
 
 È possibile ingrandire qualsiasi ancoraggio per adattarlo all&#39;area o alla *finestra padre*:
 
@@ -109,20 +116,22 @@ I dock ingranditi possono essere ridotti al minimo nelle dimensioni e nella posi
 >
 > Quando un dock è ingrandito, alcuni comportamenti dell’interfaccia possono differire:
 > 
-> * I dock che appaiono o si aggiornano automaticamente lo fanno in background (ad esempio Proprietà, vista 2D)
+> * I dock che appaiono o si aggiornano automaticamente lo fanno in background (ad esempio Proprietà, Vista 2D)
 > * Le voci di menu sono *disabilitate* nel menu **Windows**
 > * I pulsanti sono *disabilitati* nella barra del titolo del dock
 > * Un ancoraggio ingrandito nella finestra principale *non può essere spostato* utilizzando la barra del titolo
 
 ![Ingrandimento dei dock](customizing-your-workspace.resources/interface-customisation-maximise.gif "Ingrandimento dei dock")
 
-## Blocco dei dock
++++
+
++++ Blocco dei dock
 
 L&#39;aggiunta di un ancoraggio *impedisce che venga popolato* con altro contenuto o una visualizzazione diversa.
 
 Quando un ancoraggio è bloccato, qualsiasi contenuto futuro che dovrebbe essere visualizzato nel relativo verrà invece *creato un nuovo ancoraggio* per ospitarlo. Questo nuovo dock non verrà bloccato e quindi può aggiornare e ospitare nuovi contenuti.
 
-Per bloccare un ancoraggio, fai clic sul relativo pulsante ![](customizing-your-workspace.resources/dock-icons-pin.png) <b>Pin</b>. Puoi quindi *sbloccarlo* utilizzando il pulsante ![](customizing-your-workspace.resources/dock-icons-pinned.png) <b>Sblocca</b> per renderlo nuovamente *disponibile* per ospitare nuovi contenuti.
+Per eseguire il segnaposto di un ancoraggio, fare clic sul relativo pulsante ![](customizing-your-workspace.resources/dock-icons-pin.png) <b>Segnaposto</b>. Puoi quindi *sbloccarlo* utilizzando il pulsante ![](customizing-your-workspace.resources/dock-icons-pinned.png) <b>Sblocca</b> per renderlo nuovamente *disponibile* per ospitare nuovi contenuti.
 
 *È possibile bloccare più ancoraggi* alla volta, inclusi più ancoraggi dello *stesso tipo*.
 
@@ -134,7 +143,9 @@ L’aggiunta di dock consente di avere le seguenti capacità:
 
 ![Blocco dei dock](customizing-your-workspace.resources/interface-customisation-pin.gif "Blocco dei dock")
 
-## Chiusura dei bacini
++++
+
++++ Chiusura dei bacini
 
 È possibile chiudere qualsiasi ancoraggio facendo clic sul relativo pulsante ![](customizing-your-workspace.resources/dock-icons-close.png) <b>Chiudi</b>.
 
@@ -145,3 +156,5 @@ L’aggiunta di dock consente di avere le seguenti capacità:
 Anche lo stato di visualizzazione verrà reimpostato, ovvero i dock chiusi potrebbero essere *riaperti* (ad esempio, vista 3D) e quelli visualizzati potrebbero essere *chiusi* (ad esempio, console, gestione dipendenze, dock creati da plug-in).
 
 ![Ripristina layout](customizing-your-workspace.resources/interface-customisation-reset.gif "Ripristina layout")
+
++++

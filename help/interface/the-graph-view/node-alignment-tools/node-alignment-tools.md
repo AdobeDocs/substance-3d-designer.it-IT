@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/the-graph-view/node-alignment-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilizza gli strumenti di allineamento dei nodi per organizzare e allineare i nodi nella vista del grafico per grafici più nitidi e leggibili.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The graph view > Node alignment tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Strumenti di allineamento dei nodi
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: a43ec663c271976e3f472d62026083a04333a401
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '519'
 ht-degree: 1%
-
 ---
-
 
 # Strumenti di allineamento dei nodi
 
@@ -32,7 +30,7 @@ Agiscono solo sui <b>nodi attualmente selezionati</b>.
 > 
 > Alcune azioni dispongono di scelte rapide da tastiera per un accesso rapido: H, V e S. Vengono visualizzate tra parentesi nell&#39;elenco di azioni seguente.
 > 
-> Si noti che queste scelte rapide da tastiera sostituiranno qualsiasi [scelta rapida da tastiera assegnata ai nodi](../../../interface/preferences-window/preferences-window.md).
+> Si noti che tali impostazioni sostituiranno qualsiasi [scelta rapida da tastiera da tastiera assegnata ai nodi](../../../interface/preferences-window/preferences-window.md).
 
 ## Allineamenti
 
@@ -46,26 +44,23 @@ I nodi possono essere allineati orizzontalmente e verticalmente, con tre modalit
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) Destra:</b> Allineare il lato destro dei nodi selezionati al lato destro del nodo più a destra.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: a sinistra](node-alignment-tools.resources/node-alignment-left.gif "Strumenti di allineamento dei nodi: a sinistra"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: a sinistra](node-alignment-tools.resources/node-alignment-left.gif "Strumenti di allineamento dei nodi: a sinistra"){zoomable="yes"}\
 *Sinistra*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: center](node-alignment-tools.resources/node-alignment-center.gif "Strumenti di allineamento dei nodi: center"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: center](node-alignment-tools.resources/node-alignment-center.gif "Strumenti di allineamento dei nodi: center"){zoomable="yes"}\
 *Centro*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: a destra](node-alignment-tools.resources/node-alignment-right.gif "Strumenti di allineamento dei nodi: a destra"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: a destra](node-alignment-tools.resources/node-alignment-right.gif "Strumenti di allineamento dei nodi: a destra"){zoomable="yes"}\
 *Destra*
 
 </td>
@@ -80,26 +75,23 @@ I nodi possono essere allineati orizzontalmente e verticalmente, con tre modalit
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) In basso:</b> Allineare il lato inferiore dei nodi selezionati al lato inferiore del nodo inferiore.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: top](node-alignment-tools.resources/node-alignment-top.gif "Strumenti di allineamento dei nodi: top"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: top](node-alignment-tools.resources/node-alignment-top.gif "Strumenti di allineamento dei nodi: top"){zoomable="yes"}\
 *Primi*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: mezzo](node-alignment-tools.resources/node-alignment-middle.gif "Strumenti di allineamento dei nodi: mezzo"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: mezzo](node-alignment-tools.resources/node-alignment-middle.gif "Strumenti di allineamento dei nodi: mezzo"){zoomable="yes"}\
 *Centro*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: in basso](node-alignment-tools.resources/node-alignment-bottom.gif "Strumenti di allineamento dei nodi: in basso"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: in basso](node-alignment-tools.resources/node-alignment-bottom.gif "Strumenti di allineamento dei nodi: in basso"){zoomable="yes"}\
 *Inferiore*
 
 </td>
@@ -112,7 +104,7 @@ L&#39;<b>opzione ![](node-alignment-tools.resources/node-alignment-stack.png) de
 
 Quando questa opzione è attivata, i nodi verranno spostati il più possibile nella posizione di riferimento fino a quando non entreranno in conflitto con un altro nodo nella selezione. In questo modo, vengono impilati nell&#39;asse selezionato con un margine di una cella della griglia media tra ogni nodo.
 
-![Strumenti di allineamento dei nodi: stacking](node-alignment-tools.resources/node-alignment-stacking.gif "Strumenti di allineamento dei nodi: stacking"){zoomable="yes"}
+![Strumenti di allineamento dei nodi: stacking](node-alignment-tools.resources/node-alignment-stacking.gif "Strumenti di allineamento dei nodi: stacking"){width="80%" zoomable="yes"}
 
 ## Distribuzioni
 
@@ -128,35 +120,33 @@ Quando più nodi hanno i loro centri perfettamente allineati sull&#39;asse selez
 
 Quando la dimensione totale dei nodi selezionati è maggiore dello spazio disponibile sull&#39;asse selezionato, è possibile che si verifichi una sovrapposizione.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: distribuzione orizzontale](node-alignment-tools.resources/node-alignment-distribute-h.gif "Strumenti di allineamento dei nodi: distribuzione orizzontale"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: distribuzione orizzontale](node-alignment-tools.resources/node-distribution-h.gif "Strumenti di allineamento dei nodi: distribuzione orizzontale"){zoomable="yes"}\
 *Orizzontalmente*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Strumenti di allineamento dei nodi: distribuzione verticale](node-alignment-tools.resources/node-alignment-distribute-v.gif "Strumenti di allineamento dei nodi: distribuzione verticale"){zoomable="yes"}
-
+![Strumenti di allineamento dei nodi: distribuzione verticale](node-alignment-tools.resources/node-distribution-v.gif "Strumenti di allineamento dei nodi: distribuzione verticale"){zoomable="yes"}\
 *Verticalmente*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Aggancio alla griglia
 
 L&#39;azione <b>Aggancia (S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> sposta ciascun nodo selezionato in modo che il relativo angolo superiore sinistro si trovi sul punto più vicino sulla griglia media.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Strumenti di allineamento dei nodi: aggancio alla griglia](node-alignment-tools.resources/node-alignment-snapping.gif "Strumenti di allineamento dei nodi: aggancio alla griglia"){zoomable="yes"}
 

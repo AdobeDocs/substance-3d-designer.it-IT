@@ -1,24 +1,24 @@
 ---
 title: Capovolgi
 description: Designer > Substance grafici composizione > Nodi riferimento per Substance grafici composizione > Libreria nodi > Funzione SDF > Trasforma > Capovolgi
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '119'
-ht-degree: 3%
+source-wordcount: '121'
+ht-degree: 4%
 ---
 
 # Capovolgi
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Inverti icona](./3d-sdf-transform-flip.png "Inverti")
 
-<b>In:</b> Funzione SDF > Trasforma
+**In:** Funzione SDF > Trasforma
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -28,16 +28,14 @@ Applica un Trasforma speculare alla forma SDF di input.<br>Esegue essenzialmente
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|  |  |
+| Nome | Descrizione |
 | :--- | :--- |
-| <b>SDF</b> *Virgola mobile* | Forma SDF di input. |
-| <b>Asse mirror</b> *Intero3* | Utilizzare un valore Integer3 per impostare l&#39;asse mirror desiderata.<br>Ad esempio (1, 0, 0) rifletterà l&#39;asse X.<br><br><i>Impostazione predefinita: (1, 0, 0)</i> |
-| <b>P</b> *Virgola mobile 3* | La posizione Trasforma nello spazio mondiale. Utilizza questo input per applicare trasformazioni aggiuntive utilizzando i nodi <b>Offset P</b> e <b>Rotazione P</b>.<br><br><i>Impostazione predefinita: la posizione dello spazio globale non trasformata.</i> |
+| **SDF** *Virgola mobile* | Forma SDF di input. |
+| **Asse mirror** *Numero intero3* | Utilizzare un valore Integer3 per impostare l&#39;asse mirror desiderata.<br>Ad esempio (1, 0, 0) rifletterà l&#39;asse X.<br><br><i>Impostazione predefinita: (1, 0, 0)</i> |
+| **P** *Virgola mobile 3* | La posizione Trasforma nello spazio mondiale. Utilizza questo input per applicare trasformazioni aggiuntive utilizzando i nodi <b>Offset P</b> e <b>Rotazione P</b>.<br><br><i>Impostazione predefinita: la posizione dello spazio globale non trasformata.</i> |

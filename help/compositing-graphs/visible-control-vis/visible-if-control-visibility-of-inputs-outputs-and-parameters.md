@@ -67,7 +67,7 @@ input["identifier"]
 
 I campi &quot;Visible if&quot; accettano i seguenti parametri:
 
-* Input Boolean, Float e Integer.
+* Input booleani, Virgole mobili e interi.
 * Valori `true` e `false` (con distinzione tra maiuscole e minuscole, senza maiuscole)
 * `.x`: accesso al sottoparametro
 * `&&`<b> </b>: e

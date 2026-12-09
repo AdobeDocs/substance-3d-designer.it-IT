@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/release-notes/version-12-3.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Consulta le note sulla versione per Substance 3D Designer versione 12.3 per informazioni sulle nuove funzioni, i miglioramenti e le correzioni di bug.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 12.3
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Versione 12.3
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: ba25885fb45039d7cbdc79af4792a1fa0f83564a
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1098'
 ht-degree: 0%
-
 ---
-
 
 # Versione 12.3
 
@@ -57,13 +55,13 @@ Grazie ai grafici secondari e ai parametri esposti, puoi creare risorse compless
 
   ![](version-12-3.resources/visibleif.gif){width="600px"}
 
-* <b>Nuovi nodi dedicati all&#39;edizione curva\
-  </b>Questa versione introduce alcuni nuovi nodi dedicati all&#39;edizione della curva: <b>Curva inversa</b> scambia le due estremità di una curva, <b>Suddivisione della curva</b> aggiunge più vertici sui segmenti in base a due metodi, <b>La curva di arrotondamento </b>smussa tutti gli angoli su una curva 2D e infine <b>La curva di scostamento</b> gonfia o sgonfia una curva 2D, come illustrato di seguito.<b>
+* <b>Nuovi nodi dedicati all&#39;edizione curva</b>
+Questa versione introduce alcuni nuovi nodi dedicati all&#39;edizione della curva: <b>Curva inversa</b> scambia le due estremità di una curva, <b>Suddivisione della curva</b> aggiunge più vertici sui segmenti in base a due metodi, <b>La curva di arrotondamento </b>smussa tutti gli angoli su una curva 2D e infine <b>La curva di scostamento</b> gonfia o sgonfia una curva 2D, come illustrato di seguito.<b>
 
-  </b>
+
 
   ![](version-12-3.resources/curve-offset-4.gif){width="600px"}
-* <b>Nuova finestra del grafico </b>\
+* <b>Nuova finestra del grafico</b>\
   La finestra <b>Nuovo grafico del modello Substance</b> è ora disponibile anche per i grafici del modello Substance. Potete aggiungere i vostri modelli o selezionarne uno predefinito, quindi immettere direttamente il nome del grafico e selezionare il pacchetto a cui verrà aggiunto il grafico.
 
   ![](version-12-3.resources/image2022-10-5-15-25-42.png){width="600px"}
@@ -116,14 +114,14 @@ Questi due pannelli sono accessibili anche dal menu Aiuto.
 * [Modello Substance] Aggiungere l&#39;azione &quot;Apri riferimento&quot; nel menu di scelta rapida di un nodo di variante
 * [Substance modello] Aggiungere un&#39;azione &quot;Visualizza in 3DView&quot; nel menu contestuale dei nodi che possono essere inviati a 3DView
 * [Substance modello] Visualizza automaticamente le proprietà di un nodo dopo averlo esposto
-* [Modello Substance] Finestra Crea &quot;Nuovo grafico modello Substance&quot; con elenco modelli
-* [UI] Migliorare la coerenza delle opzioni di salvataggio delle immagini in Vista 2D e Vista 3D
+* [Substance modello] Finestra Crea &quot;Grafico nuovo modello Substance&quot; con elenco dei modelli
+* [UI] Migliorare la coerenza delle opzioni di salvataggio delle immagini in vista 2D e vista 3D
 * [UI] Rinomina &quot;Collega > Trama 3D&quot; in &quot;Collega > Scena 3D&quot; nel menu di scelta rapida di Explorer
 * [UI] Il ripristino del layout ora si applica a tutte le finestre mobili
-* [UI] Usa l&#39;etichetta &quot;Visualizza output in vista 3D&quot; nei menu contestuali per i grafici
-* [Library] Supporta i grafici dei modelli di Substance non atomici
+* [UI] Usa l’etichetta &quot;Visualizza output in vista 3D&quot; nei menu di scelta rapida per i grafici
+* [Library] Supporta i grafici non atomici dei modelli Substance
 * [SBSAR] Descrizione dei grafici di supporto nella SBSAR
-* [Shader] Impostate il valore predefinito del fattore di tassellatura su 1 per tutti gli shader
+* [Shader] Imposta il valore predefinito del fattore di tassellatura su 1 per tutti gli shader
 * [UI] Esporre il widget a 2 pulsanti per i parametri booleani
 * [Engine] Aggiornamento alla versione 8.6.4
 * [Steam] Versione ottimizzata per chipset Apple Silicon (Apple M1 / M2)
@@ -131,16 +129,16 @@ Questi due pannelli sono accessibili anche dal menu Aiuto.
 **Corretto:**
 
 * [UI] Risoluzione dei problemi di ridimensionamento per schermi ad alto DPI
-* [UI] Modello &#39;$(udim)&#39; mancante dall&#39;elenco nella finestra di cottura
+* [UI] Modello &#39;$(udim)&#39; mancante dall&#39;elenco nella finestra di esegue i baking
 * [UI] Arresto anomalo durante la visualizzazione del menu Nodo sul bordo destro dello schermo (solo macOS)
 * [UI] Il pulsante dell’estensione nel menu della vista 3D non è visibile
 * [UI] Il menu dell&#39;estensione della barra degli strumenti Grafico è incompleto
 * [UI] Valore del widget del parametro errato dopo aver annullato l’attivazione dell’intervallo rigido
-* [Vista 3D] L&#39;impostazione dello shader non predefinita viene persa su Iray da una sessione a un&#39;altra
-* [Bakers] Arresto anomalo durante il caricamento della finestra di cottura con una scena senza trame
-* [Funzione] Arresto anomalo quando si copia un’istanza nel grafico a cui fa riferimento
+* [Vista 3D] Le impostazioni di shader non predefinite vengono perse su Iray da una sessione a un&#39;altra
+* [Baker] Arresto anomalo durante il caricamento di una finestra eseguita i baking con una scena senza trame
+* [Function] Arresto anomalo durante la copia di un&#39;istanza nel grafico a cui fa riferimento
 * [Funzione] Correggere un possibile arresto anomalo durante la manipolazione dei nodi
 * [Globalizzazione] Il corsivo non è sempre disabilitato correttamente in giapponese, coreano e cinese
-* [Grafico] Identificatore fallback errato per i nuovi grafici MDL e Substance modelli
+* [Grafico] identificatore di fallback errato per i nuovi grafici MDL e Substance
 * [Grafico] I parametri ereditati guidati da valori a volte vengono calcolati in modo errato
 * [GraphRender] Arresto anomalo durante il cambio di motore durante l&#39;elaborazione del grafico ad alta risoluzione (solo macOS)

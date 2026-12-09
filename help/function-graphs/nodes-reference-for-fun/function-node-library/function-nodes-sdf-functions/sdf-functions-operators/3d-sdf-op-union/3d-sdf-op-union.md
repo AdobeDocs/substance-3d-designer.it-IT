@@ -1,24 +1,24 @@
 ---
 title: Unione
 description: Designer > Substance grafici composizione > Nodi di riferimento per i grafici composizione Substance > Libreria nodi > Funzione SDF > Operatore > Unione
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 5%
+source-wordcount: '69'
+ht-degree: 8%
 ---
 
 # Unione
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icona Unione](./3d-sdf-op-union.png "Unione")
 
-<b>In:</b> Funzione SDF > Operatore
+**In:** Funzione SDF > Operatore
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Descrizione
 
@@ -28,15 +28,13 @@ Restituisce i volumi aggiunti di due forme SDF.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../working-with-sdf-functions.md)
+> Per ulteriori informazioni sui concetti e i flussi di lavoro relativi alla Funzione SDF, consulta la pagina dedicata: [Utilizzo della Funzione SDF](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Input
 
-|  |  |
+| Nome | Descrizione |
 | :--- | :--- |
-| <b>SDF 1</b> *Virgola mobile* | La prima forma SDF. |
-| <b>SDF 2</b> *Virgola mobile* | La seconda forma SDF. |
+| **SDF 1** *Virgola mobile* | La prima forma SDF. |
+| **SDF 2** *Virgola mobile* | La seconda forma SDF. |

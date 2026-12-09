@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Tutte le modifiche
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 323708f930162cdc9f1a8df90f191e447e888797
+source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
 workflow-type: tm+mt
-source-wordcount: '32210'
+source-wordcount: '32856'
 ht-degree: 0%
 ---
 
@@ -20,9 +20,86 @@ ht-degree: 0%
 
 ## Versione 16
 
+### 16.1.0
+
+*(Rilasciato L&#39;8 Dicembre 2026)*
+
+**Aggiunto:**
+
+* [vista 3D] Tenete la scena sotto il cursore del mouse durante il panning della fotocamera
+* [vista 3D] Carica i file di scena con materiali di OpenPBR invece di ASM
+* [vista 3D] Rinominare &quot;Pathtracer GPU&quot; in &quot;Tracciatore percorso GPU&quot;
+* [Bitmap] Aggiungi opzioni di ridimensionamento al nodo Bitmap (metodo di ridimensionamento, allineamento, colore di riempimento)
+* [Bitmap] Aggiornamento delle descrizioni dei parametri dei nodi bitmap
+* [Engine] Aggiornamento alla versione 9.7.0
+* [Esporta] Esporta grafici Substance come MaterialX
+* [Esporta] Nascondi casella combinata spazio colore
+* [Esporta] Rinomina la scheda &quot;Batch&quot; in &quot;texture batch&quot;
+* [Esporta] Rinomina la scheda &quot;Dal grafico&quot; in &quot;Texture&quot;
+* [Grafico] Modernizza l&#39;aspetto e le interazioni dei grafici
+* [Grafico] Aggiornare l&#39;aspetto del grafico Substance
+* [Grafico] Aggiorna l&#39;aspetto del grafico delle funzioni
+* [Grafico] Aggiornare l&#39;aspetto grafico FX-Map
+* [Grafico] Aggiungere nodi nella posizione del cursore quando si utilizzano le scelte rapide
+* [Grafico] Consenti di utilizzare un colore casuale (tonalità) durante la creazione di fotogrammi
+* [Grafico] Visualizza il colore dello stato completo degli elementi quando è ingrandito
+* [Grafico] Visualizza i nodi posizionati al passaggio del mouse sugli altri
+* [Grafico] Non includere fotogrammi nelle caselle di selezione tenendo premuto Alt
+* [Grafico] Evidenzia elementi al passaggio del mouse
+* [Grafico] Ignora le connessioni selezionate durante l&#39;inquadratura degli oggetti con il tasto &quot;F&quot;
+* [Grafico] Barra di ricerca sempre visibile in alto a destra
+* [Grafico] Abilita l’opzione per visualizzare le informazioni del grafico &quot;Nomi dei connettori&quot; per i grafici FX-Map
+* [Import] Importare file .ai di Illustrator e rasterizzare le tavole da disegno nei nodi Bitmap
+* [Importa] Usa il formato del nodo durante il rendering di una tavola da disegno di Illustrator
+* [Import] Rendete coerenti le risorse bitmap di collegamento nell&#39;interfaccia utente
+* [Importazione] Estende l’impostazione &quot;Mostra livelli nei documenti Photoshop&quot; alle tavole da disegno di Illustrator
+* [Importa] Miglioramento del layout di Esplora risorse per le risorse principali/secondarie (livelli di Photoshop, tavole da disegno di Illustrator)
+* [Importa] Ricarica automaticamente la tavola da disegno di Illustrator e le risorse dei livelli di Photoshop quando il file sorgente cambia
+* [Parametri] Consenti pulsanti affiancati per i parametri enum
+* [Player] Risorse di supporto per Illustrator
+* [Proprietà] Aggiungi descrizione all&#39;icona del grafico per un&#39;anteprima più grande
+* [Proprietà] Genera icone di grafici con il nuovo modulo di rendering vista 3D
+* [Properties] Rinominare l&#39;attributo Spazio colore &#39;NormalXYZ&#39; in &#39;DirectX/OpenGL&#39;
+* [Cerca] Rendi gli strumenti di ricerca sempre visibili nel grafico
+* [SVG] Feedback sul cursore per il gizmo della trasformazione
+* [SVG] Generatore di percorsi avanzato
+* [SVG] Generatore di forme avanzato
+* [SVG] Supporto completo per il blocco delle proporzioni delle forme
+* [ThirdParty] Aggiornamento a Qt 6.8.9
+* [Esportazione USD] Utilizza l’origine delle texture per denominare le texture esportate anziché un nome generico
+
+**Corretto:**
+
+* [vista 2D] L&#39;opzione &quot;Mantieni zoom&quot; non è ripristinata correttamente
+* [vista 2D] Arresto anomalo durante il cambio di UDIM per un set di bitmap non disponibile
+* [vista 3D] I valori di &quot;Migliora livello&quot; di 0 e 1 producono risultati identici
+* [vista 3D] Arresto anomalo alla chiusura di Designer
+* [vista 3D] Le scene GLB/GLTF esportate sono interrotte
+* [vista 3D] Le risorse create da &quot;Crea risorsa 3D dalla scena corrente&quot; non vengono inserite in &quot;&lt;pkg>/Resources&quot;
+* [vista 3D] La finestra della vista viene disegnata con il Garbage di memoria durante l&#39;inizializzazione in un caso specifico
+* [Accessibilità] Messaggio di stato non annunciato automaticamente nella finestra di dialogo Esporta output (solo Windows)
+* [Accessibilità] Al pulsante del menu accanto a &quot;Pattern&quot; manca un&#39;etichetta nella finestra di dialogo Esporta output (solo Windows)
+* [Content] Height Extrude: tipo di editor del parametro &#39;Normal format&#39; errato
+* [Arresto anomalo] arresto anomalo di avvio durante l’importazione di moduli predefiniti Python (solo Windows)
+* [Engine] Nodo Fusione: la maschera HDR è bloccata sui motori GPU con area di ritaglio modificata
+* [Explorer] &#39;New &lt;resource>&#39; crea la risorsa in &#39;Resources&#39; indipendentemente dalla cartella selezionata
+* [Export] La finestra di dialogo &quot;Esporta output&quot; visualizza il messaggio &quot;Caricamento non riuscito&quot; quando viene aperta
+* [Grafico] Risultato errato sul nodo bitmap con potenza di due risorse quando il metodo di ridimensionamento è &#39;Più vicino&#39;
+* [Grafico] L’annullamento della ridenominazione potrebbe attivare la finestra di dialogo aggiorna tracciato sull’istanza fantasma
+* [I/O] Nessuna miniatura per i file .webp e .surface nella finestra di dialogo &#39;Seleziona immagini&#39;
+* [Importazione] Le miniature non sono centrate nella finestra di dialogo &quot;Seleziona immagini&quot; (solo macOS)
+* [Library] arresto anomalo casuale durante il calcolo delle miniature dei grafici
+* [PSD] I file con estensione .PSD (maiuscolo) non vengono importati come file .psd
+* [Risorse] Il collegamento di un pacchetto come risorsa collega anche il contenuto
+* [Cerca] Risolvere i problemi di ricerca fuzzy
+* [SVG] L&#39;anteprima del disegno di forme e tracciati ignora i colori di riempimento e traccia correnti
+* [UI] La finestra di dialogo &quot;Gestione plug-in&quot; non contiene la barra del titolo e non può essere spostata (solo macOS)
+* [UI] I tasti curva sono bloccati durante la modifica nel contesto
+
+
 ### 16.0.7
 
-*(Rilasciato l&#39;8 ottobre 2026)*
+*(Rilasciato L&#39;8 Ottobre 2026)*
 
 **Aggiunto:**
 
@@ -41,7 +118,7 @@ ht-degree: 0%
 
 ### 16.0.6
 
-*(Rilasciato il 4 settembre 2026)*
+*(Rilasciato Il 4 Settembre 2026)*
 
 **Corretto:**
 
@@ -53,7 +130,7 @@ ht-degree: 0%
 
 ### 16.0.5
 
-*(Rilasciato il 26 agosto 2026)*
+*(Rilasciato Il 26 Agosto 2026)*
 
 **Aggiunto:**
 
@@ -86,7 +163,7 @@ ht-degree: 0%
 
 ### 16.0.4
 
-*(Rilasciato il 2 luglio 2026)*
+*(Rilasciato Il 2 Luglio 2026)*
 
 **Aggiunto:**
 
@@ -127,7 +204,7 @@ ht-degree: 0%
 
 **Corretto:**
 
-* [vista 3D] Perdita di VRAM nel tracciato GPU quando lo spostamento è attivato
+* [vista 3D] Perdita di VRAM nel Pathtracer GPU quando è attivato lo spostamento
 * [vista 3D] Il thread principale rimane occupato quando il vista 3D esiste
 * [vista 3D]&#x200B;[OpenPBR] OpenGL: i widget &quot;Spessore&quot; sembrano bloccati ma accettano valori non compresi nell’intervallo consentito
 * [Arresto anomalo] Arresto anomalo durante lo spostamento dell&#39;input di riferimento in più posizioni alla volta
@@ -3849,7 +3926,7 @@ ht-degree: 0%
 * [Explorer] Il pacchetto è contrassegnato come salvato subito dopo l&#39;apertura
 * [vista 3D] Il riflesso della Diffusa IBL è troppo forte
 * [vista 3D] Arresto anomalo quando si trascina un&#39;immagine a 8 bit da explorer a vista 3D
-* Arresti anomali di applicazioni dal 1° gennaio 2016
+* Arresti anomali di applicazione dal 2016 gennaio 1
 
 ### 5.3.3
 

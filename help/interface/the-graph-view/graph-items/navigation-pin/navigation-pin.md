@@ -1,22 +1,20 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
-breadcrumb-title: ''
-description: Utilizzate i perni di navigazione nella vista del grafico per passare rapidamente tra diverse posizioni nei grafici di Substance 3D Designer.
+breadcrumb-title: ""
+description: Utilizzate i segnaposti di navigazione nella vista del grafico per passare rapidamente tra posizioni diverse nei grafici di Substance 3D Designer.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Graph view > Graph items > Pin
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Puntina
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 01adf91721f742481a84e22a1fa0c22e5e0de887
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: a1a8bdb1edb8783023191adc10e4351c7e510782
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '234'
 ht-degree: 1%
-
 ---
-
 
 # Puntina
 
@@ -24,12 +22,12 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Icona del pin di navigazione](navigation-pin.resources/graphatomic-pin_1.png "Icona del pin di navigazione")
+![Elemento grafico: segnaposto di navigazione](../graph-items.resources/graphatomic_pin.png "Elemento grafico: segnaposto di navigazione"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
-Un perno è un supporto che ti consente di passare rapidamente a posizioni specifiche nei grafici.
+Un Segnaposto è un assistente che ti consente di passare rapidamente a posizioni specifiche nei grafici.
 
 È possibile impostare un&#39;etichetta personalizzata utilizzando la relativa proprietà <b>Descrizione</b>.
 
@@ -37,45 +35,50 @@ Un perno è un supporto che ti consente di passare rapidamente a posizioni speci
 </tr>
 </table>
 
-## Creazione di perni
+## Creazione di segnaposti
 
-I perni possono essere creati in uno dei modi seguenti:
+I segnaposti possono essere creati in uno dei modi seguenti:
 
-+++Menu Nodo
-Premi <b>Barra spaziatrice</b> nella vista Grafico per aprire il <b>menu Nodo</b> e seleziona la voce &quot;Pin&quot; nell&#39;elenco.
++++ Menu Nodo
 
-Digita &quot;pin&quot; nel campo di ricerca per posizionare la superficie dell&#39;elemento e trovarlo più rapidamente.
+Premi **Barra spaziatrice** nella vista Grafico per aprire il **menu Nodo** e seleziona la voce &#39;Segnaposto&#39; nell&#39;elenco.
 
-+++
-
-+++Scelta rapida
-Se una scelta rapida da tastiera è associata all&#39;elemento &#39;Pin&#39; nelle [Preferenze](../../../../interface/preferences-window/preferences-window.md), premi la scelta rapida quando la visualizzazione Grafico è attiva.
+Digita &quot;segnaposto&quot; nel campo di ricerca per evidenziare l’elemento e trovarlo più rapidamente.
 
 +++
 
-+++Menu contestuale
-Nella vista Grafico, premi <b>RMB</b> in uno spazio vuoto e seleziona l&#39;opzione <b>Aggiungi perno</b>.
++++ Scelta rapida
+
+Se una scelta rapida da tastiera da tastiera è mappata all&#39;elemento &#39;Segnaposto&#39; nelle [Preferenze](../../../../interface/preferences-window/preferences-window.md), premere la scelta rapida da tastiera quando è attiva la visualizzazione Grafico.
 
 +++
 
-+++Barra degli strumenti Grafico
-Nella barra degli strumenti Visualizzazione grafico fare clic sul pulsante &#39;Pin&#39; nella <b>Palette dei nodi</b>.
++++ Menu contestuale
+
+Nella vista Grafico, premi **RMB** in uno spazio vuoto e seleziona l&#39;opzione **Aggiungi Segnaposto**.
 
 +++
 
-+++Libreria
-Nella libreria, seleziona la categoria <b>Elementi del grafico</b>, quindi trascina l’elemento &quot;Pin&quot; nella vista Grafico.
++++ Barra degli strumenti Grafico
+
+Nella barra degli strumenti Visualizzazione grafico fare clic sul pulsante &#39;Segnaposto&#39; nella **Palette dei nodi**.
+
++++
+
++++ Libreria
+
+Nella libreria, seleziona la categoria **Elementi del grafico**, quindi trascina l’elemento &quot;Segnaposto&quot; nella vista Grafico.
 
 +++
 
 >[!TIP]
 >
-> Quando viene creato un perno, la sua proprietà &quot;Descrizione&quot; diventa automaticamente attiva in modo da poter modificare immediatamente il testo del perno.
+> Quando viene creato un segnaposto, la relativa proprietà &quot;Descrizione&quot; diventa automaticamente attiva per consentire la modifica immediata del testo del segnaposto.
 
-## Passaggio ai perni
+## Passaggio ai segnaposti
 
-In qualsiasi tipo di grafico, premendo il <b>F2</b> si scorrono tutti i perni del grafico in ordine di creazione.
+In qualsiasi tipo di grafico, premendo il **F2** si scorrono tutti i segnaposti del grafico in ordine di creazione.
 
-I perni verranno inquadrati nella finestra della vista al livello di zoom corrente.
+I segnaposti verranno inquadrati nella finestra della vista al livello di zoom corrente.
 
-![Pin: passaggio ai pin](navigation-pin.resources/graph-pin_jumping.gif "Pin: passaggio ai pin")
+![Segnaposti: passaggio a segnaposti](navigation-pin.resources/graph-pin_jumping.gif "Segnaposti: passaggio a segnaposti"){width="80%" zoomable="yes" align="center"}

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/interface.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Scoprite l’interfaccia dell’area di lavoro di Substance 3D Designer, inclusi viste, pannelli e opzioni di personalizzazione.
 helpx_creative_field: ""
 helpx_description: Designer > Workspace
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Spazio di lavoro
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 65a0ec6dc38e7595406c0c531be72ad1670dfb86
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 68f4e265ed6bfff47965698b9cee1dfe444bc5b6
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '528'
 ht-degree: 1%
-
 ---
-
 
 # Spazio di lavoro
 
@@ -24,35 +22,7 @@ L&#39;area di lavoro è suddivisa in aree separate denominate <b>ancoraggi</b>, 
 
 Ecco il layout di ancoraggio predefinito di Designer:
 
-![Finestra principale di Substance 3D Designer](interface.resources/interface-overview.jpg "Finestra principale di Substance 3D Designer")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-Menu principale e barra degli strumenti di <b>1</b>
-
-Esplora risorse <b>2</b>
-
-Visualizzazione grafico <b>3</b>
-
-</td>
-<td style="border: 0;" valign="top">
-
-Proprietà <b>4</b>
-
-<b>5</b> vista 2D
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>6</b> vista 3D
-
-Libreria <b>7</b>
-
-</td>
-</tr>
-</table>
+![Finestra principale di Substance 3D Designer](interface.resources/interface-main-window.jpg "Finestra principale di Substance 3D Designer")
 
 >[!NOTE]
 >
@@ -60,7 +30,7 @@ Libreria <b>7</b>
 > 
 > Designer acquisisce la scala specifica degli elementi dell&#39;interfaccia utente *dal sistema operativo*. Pertanto, qualsiasi regolazione del ridimensionamento dell&#39;interfaccia utente deve essere effettuata nelle impostazioni di visualizzazione del sistema operativo.
 > 
-> Per garantire che le impostazioni di visualizzazione vengano applicate correttamente in Designer, *esci* dalla sessione utente del sistema operativo ed effettua nuovamente l&#39;accesso dopo aver modificato queste impostazioni.
+> Per i sistemi Windows: per garantire che le impostazioni di visualizzazione siano applicate correttamente in Designer, *esci* dalla sessione utente del sistema operativo e accedi di nuovo dopo aver modificato queste impostazioni.
 
 <table>
 <tr style="border: 0;">
@@ -73,7 +43,7 @@ La barra degli strumenti principale consente di accedere a menu aggiuntivi, come
 </td>
 <td style="border: 0;" valign="top">
 
-![Menu principale e barra degli strumenti](interface.resources/mainmenu-1.png "Menu principale e barra degli strumenti")
+![Menu principale e barra degli strumenti](interface.resources/interface-main-toolbar.png "Menu principale e barra degli strumenti")
 
 </td>
 </tr>
@@ -85,38 +55,100 @@ La barra degli strumenti principale consente di accedere a menu aggiuntivi, come
 * <b>Windows:</b> consente di nascondere o visualizzare le finestre (alcune sono nascoste per impostazione predefinita) e di ripristinare il layout predefinito.
 * <b>Guida: </b>Fornisce l&#39;accesso a informazioni aggiuntive e risorse online, ad esempio Accademia Substance o questo sito Web della documentazione.
 
+## Menu principale e barra degli strumenti
+
+![Menu principale e barra degli strumenti](interface.resources/interface-main-toolbar.png "Menu principale e barra degli strumenti")
+
+La barra degli strumenti principale è il punto di accesso per diverse funzioni, impostazioni e informazioni, ad esempio [Preferenze](../interface/preferences-window/preferences-window.md).
+
+Offre inoltre alcuni pulsanti per le funzioni di base:
+* Crea un nuovo grafico a Substance
+* Caricare un pacchetto
+* Salva tutti i pacchetti
+* Annullare e ripristinare le azioni con stack di cronologia a discesa
+
+>[!NOTE]
+>
+>In **macOS**, il menu principale viene spostato nella barra dei menu di macOS.
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## Explorer
 
-[La finestra Esplora risorse](the-explorer-window/the-explorer-window.md) è il modo principale di interagire con qualsiasi tipo di file e risorsa. Offre più opzioni rispetto al menu File nella barra degli strumenti principale.
+![Esplora risorse](interface.resources/interface-explorer.png "Esplora risorse"){zoomable="yes"}
 
-![Esplora risorse](interface.resources/explorer-4.png "Esplora risorse")
+La finestra Esplora risorse rappresenta il modo principale di gestire [pacchetti](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md) e le relative [risorse](../resources/resources.md). È qui che ogni sessione di lavoro inizia e finisce.
 
-## Vista Grafico
+[Ulteriori informazioni →](the-explorer-window/the-explorer-window.md)
 
-[L&#39;ancoraggio della vista Grafico](../interface/the-graph-view/the-graph-view.md) è la finestra più importante di Substance 3D Designer. Visualizza le reti nodali di qualsiasi tipo di grafico disponibile in Designer ([Grafici a Substance](../compositing-graphs/substance-compositing-graphs.md), [Grafici a funzione Substance](../function-graphs/function-graphs.md), [Grafici FX-Map](../function-graphs/fxmaps/fxmaps.md)) e consente di crearli e modificarli.
-
-![Visualizzazione grafico](interface.resources/graph-6.png "Visualizzazione grafico")
-
-## Proprietà
-
-[Ancoraggio proprietà](properties/properties.md) è la finestra più tecnica. È sempre sensibile al contesto e presenterà cursori, menu a discesa e altri elementi che modificano il comportamento di una risorsa o di un nodo selezionato.
-
-![Proprietà](interface.resources/properties-15.jpg "Proprietà")
-
-## Vista 2D
-
-[Il vista 2D](../interface/2d-view/2d-view.md) è lo strumento di anteprima più semplice. Funziona a stretto contatto con il grafico: facendo doppio clic su qualsiasi nodo nella vista Grafico, il risultato visivo verrà visualizzato nel vista 2D.
-
-![vista 2D](interface.resources/2d-view-1.jpg "vista 2D")
-
-## Vista 3D
-
-[Il vista 3D](../interface/3d-view/3d-view.md) è la finestra di anteprima più interattiva e avanzata. A differenza del vista 2D, utilizza una serie di mappe di output diverse per eseguire il rendering di un materiale completo. Ciò significa che sono rappresentati tutti i canali, ad esempio Colore di base, Normale e Rugosità.
-
-![vista 3D](interface.resources/3dview-3.jpg "vista 3D")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## Libreria
 
-[Il dock della libreria](../interface/the-library/the-library.md) consente di accedere a tutti i contenuti inclusi nella libreria di Designer per impostazione predefinita, nonché ai [contenuti personalizzati](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+![Libreria](interface.resources/interface-library.png "Libreria"){zoomable="yes"}
 
-![Libreria](interface.resources/library-3.jpg "Libreria")
+L&#39;ancoraggio della libreria fornisce l&#39;accesso a tutti i contenuti inclusi nella libreria di Designer per impostazione predefinita, nonché ai [contenuti personalizzati](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+
+[Ulteriori informazioni →](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## Vista Grafico
+
+L’area di ancoraggio della vista Grafico è la finestra più importante di Substance 3D Designer. Visualizza le reti nodali di qualsiasi tipo di grafico disponibile in Designer ([Grafici a Substance](../compositing-graphs/substance-compositing-graphs.md), [Grafici a funzione Substance](../function-graphs/function-graphs.md), [Grafici FX-Map](../function-graphs/fxmaps/fxmaps.md)) e consente di crearli e modificarli.
+
+[Ulteriori informazioni →](the-graph-view/the-graph-view.md)
+
+![Visualizzazione grafico](interface.resources/interface-graph-view.png "Visualizzazione grafico")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## Vista 2D
+
+Il vista 2D è una finestra della vista che consente di visualizzare l&#39;output dei nodi e delle risorse bitmap. Offre diverse modalità di visualizzazione e strumenti di ispezione.
+
+[Ulteriori informazioni →](2d-view/2d-view.md)
+
+![vista 2D](interface.resources/interface-2d-view.png "vista 2D"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## Vista 3D
+
+La vista 3D ospita la visualizzazione di una scena 3D per l’anteprima dei materiali, con ambienti sostituibili per diverse condizioni di illuminazione. È dotato dei nostri moduli di rendering 3D interni.
+
+[Ulteriori informazioni →](3d-view/3d-view.md)
+
+![vista 3D](interface.resources/interface-3d-view.png "vista 3D"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## Proprietà
+
+L’ancoraggio delle proprietà è un elenco sensibile al contesto di attributi, parametri regolabili e dati raw per esaminare e modificare le proprietà del contenuto in Esplora risorse, nella vista Grafico e nella vista 3D.
+
+[Ulteriori informazioni →](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Proprietà](interface.resources/interface-properties.png "Proprietà"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

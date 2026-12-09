@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Popup vista 3D - Spostamento
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -67,11 +67,11 @@ per trama o per materiale.
 
 ### Per trama
 
-Quando si utilizza il modulo di rendering [Rasterizzatore](../3d-renderers/3d-renderers.md#rasterizer) o [Pathtracer GPU](../3d-renderers/3d-renderers.md#gpu-pathtracer), ogni oggetto Trama nella scena ha un *oggetto separato*
+Quando si utilizza il modulo di rendering [Rasterizzatore](../3d-renderers/3d-renderers.md#rasterizer) o [Tracciamento percorso GPU](../3d-renderers/3d-renderers.md#gpu-path-tracer), ogni oggetto Trama nella scena ha un *oggetto separato*
 valore di suddivisione.
 
 La suddivisione è contestuale: è ottimizzata in modo che solo le superfici con un *valore height non uniforme* o
-una *mappa di height non piatta* verrà suddivisa, indipendentemente dal valore del parametro.
+una *mappa di altezza non piatta* verrà suddivisa, indipendentemente dal valore del parametro.
 
 >[!TIP]
 >
@@ -93,7 +93,7 @@ Valore height o texture.
 È possibile visualizzare il risultato della tassellatura controllando il **wireframe** della trama.<br>
 Di seguito sono descritti i passaggi per visualizzare il wireframe per ogni renderer:
 
-### Rasterizzatore/Pathtracer GPU
+### Rasterizzatore/Tracciatore percorso GPU
 
 Utilizzare la <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **Impostazioni rendering**
  quindi, nel Dock proprietà, passa a **Impostazioni rendering > Modalità diagnostica** e seleziona **Wireframe

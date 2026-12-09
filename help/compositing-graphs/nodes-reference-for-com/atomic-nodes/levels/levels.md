@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Livelli
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ Il nodo offre due interfacce per regolarne i valori: istogramma e cursori. Puoi 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-Il pulsante giallo evidenziato alterna l’interfaccia tra i cursori dei valori dell’istogramma (in alto) (in basso)
+Il pulsante incorniciato alterna l’interfaccia tra i cursori dei valori dell’istogramma (in alto) (in basso).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Guardate questa panoramica video del nodo Livelli e del relativo editor di istog
 
 Nella barra di intestazione &quot;Parametri specifici&quot;, potete trovare dei pulsanti per accedere alle funzioni più comode dell’istogramma:
 
-![Azioni rapide nodo Livelli](levels.resources/levels-2.png "Azioni rapide nodo Livelli")
+![Azioni rapide nodo Livelli](levels.resources/specific_params.png "Azioni rapide nodo Livelli")
 
 <b>1 - Inverti:</b> scambia i valori dei parametri &#39;Livello in uscita basso&#39; e &#39;Livello in uscita alto&#39;.
 
@@ -100,7 +99,7 @@ Nella barra di intestazione &quot;Parametri specifici&quot;, potete trovare dei 
 
 L’editor di istogrammi è destinato a regolazioni visive e rapide, in cui non sono realmente necessari valori accurati e l’esposizione dei parametri non è importante. In genere è il modo più rapido e facile di lavorare con i livelli.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 A seconda del tipo di input (a colori o in scala di grigi), potete utilizzare il menu a discesa sopra l’istogramma per scegliere il canale da modificare.
 

@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/it/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor-simple.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Utilizzate il nodo Semplice processore vertici tracciati per elaborare i vertici dei tracciati con opzioni di trasformazione semplificate.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Vertex Processor Simple
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Processore vertici tracciati semplice
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '327'
 ht-degree: 1%
-
 ---
-
 
 # Processore vertici tracciati semplice
 
@@ -36,7 +34,7 @@ ht-degree: 1%
 Applica una trasformazione alla posizione dei vertici dei <b>tracciati</b> di input.
 
 1. Modificare la funzione del parametro <b>Per vertex function</b>;
-1. Utilizzare un nodo <b>Get Float2</b> per la variabile *vertex.pos*;
+1. Utilizzare un nodo <b>Get Virgola mobile2</b> per la variabile *vertex.pos*;
 1. Eseguire alcune operazioni su questo valore (ad esempio, moltiplicarlo per ridimensionare i tracciati);
 1. Imposta il risultato del calcolo come output.
 
