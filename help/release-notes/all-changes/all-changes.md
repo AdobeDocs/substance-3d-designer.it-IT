@@ -10,15 +10,24 @@ helpx_tags: ""
 title: Tutte le modifiche
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # Tutte le modifiche
 
 ## Versione 16
+
+### 16.1.2
+
+*(Versione 18 Dicembre 2026)*
+
+**Corretto:**
+
+* [Grafico] Il tipo di grafico e gli attributi del Modello di materiale non vengono salvati correttamente se modificati in Proprietà
+* [Grafico] Frequenza dei fotogrammi ridotta durante il panning o lo zoom nei grafici a funzioni con circa 50 o più nodi visibili
 
 ### 16.1.1
 
